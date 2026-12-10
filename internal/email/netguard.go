@@ -28,9 +28,18 @@ var errBlockedAddress = errors.New("that mail server address is not allowed")
 // loopback, link-local and other non-public targets, checked against the address
 // actually connected to (so a DNS answer that changes between checks cannot bypass it).
 type netGuard struct {
-	allowPrivate bool
+	allowPrivate    bool
+	trustedHost     string
+	trustedDialHost string
 	// rootCAs overrides the system pool (tests only).
 	rootCAs *x509.CertPool
+}
+
+func (g *netGuard) resolveDialHost(host string) (string, bool) {
+	if g.trustedHost != "" && g.trustedDialHost != "" && strings.EqualFold(strings.TrimSpace(host), g.trustedHost) {
+		return g.trustedDialHost, true
+	}
+	return host, false
 }
 
 // publicAddr reports whether ip is a public unicast address: the one list netsafe keeps
@@ -54,8 +63,12 @@ func (g *netGuard) control(_, address string, _ syscall.RawConn) error {
 
 // dial connects to host:port with the guard and a connect timeout.
 func (g *netGuard) dial(ctx context.Context, host string, port int) (net.Conn, error) {
-	d := &net.Dialer{Timeout: dialTimeout, KeepAlive: 30 * time.Second, Control: g.control}
-	return d.DialContext(ctx, "tcp", net.JoinHostPort(host, strconv.Itoa(port)))
+	target, trusted := g.resolveDialHost(host)
+	d := &net.Dialer{Timeout: dialTimeout, KeepAlive: 30 * time.Second}
+	if !trusted {
+		d.Control = g.control
+	}
+	return d.DialContext(ctx, "tcp", net.JoinHostPort(target, strconv.Itoa(port)))
 }
 
 // tlsConfig verifies the server certificate for host with TLS 1.2 or newer.

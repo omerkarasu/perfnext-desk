@@ -58,6 +58,7 @@ type Options struct {
 	Driver   string // log | smtp | ses
 	From     string
 	Host     string
+	DialHost string
 	Port     int
 	Username string
 	Password string
@@ -161,7 +162,11 @@ type smtpMailer struct{ o Options }
 func (s *smtpMailer) Send(ctx context.Context, m Mail) error {
 	from, _ := mail.ParseAddress(s.o.From)
 	msg := Build(s.o.From, m)
-	addr := net.JoinHostPort(s.o.Host, strconv.Itoa(s.o.Port))
+	dialHost := s.o.Host
+	if s.o.DialHost != "" {
+		dialHost = s.o.DialHost
+	}
+	addr := net.JoinHostPort(dialHost, strconv.Itoa(s.o.Port))
 	var c *smtp.Client
 	var err error
 	switch s.o.TLS {

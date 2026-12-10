@@ -303,6 +303,19 @@ func (c *Config) StalwartEnabled() bool {
 		c.StalwartMailHost != ""
 }
 
+// StalwartInternalHost returns the internal dial hostname extracted from STALWART_URL
+// (e.g. "alusdoor-panel-test-stalwart-1" from "http://alusdoor-panel-test-stalwart-1:8080").
+func (c *Config) StalwartInternalHost() string {
+	if c.StalwartURL == "" {
+		return ""
+	}
+	u, err := url.Parse(c.StalwartURL)
+	if err != nil {
+		return ""
+	}
+	return strings.TrimSpace(u.Hostname())
+}
+
 // DecisionsEnabled reports whether a decision engine is configured.
 func (c *Config) DecisionsEnabled() bool {
 	return c.DecisionsProvider == "typesafe" || c.DecisionsProvider == "openrouter" || (c.DecisionsProvider == "llm" && c.AIEnabled())

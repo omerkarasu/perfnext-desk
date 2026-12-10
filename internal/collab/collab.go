@@ -83,7 +83,7 @@ func newService(d *deps.Deps) *service {
 	s := &service{
 		d:          d,
 		log:        d.Log.With("area", "collab"),
-		guard:      email.NewGuard(d.Cfg.Env == "development"),
+		guard:      email.NewGuard(d.Cfg.Env == "development").WithTrustedHost(d.Cfg.StalwartMailHost, d.Cfg.StalwartInternalHost()),
 		http:       &http.Client{Timeout: providerTimeout},
 		gmailBase:  "https://gmail.googleapis.com",
 		graphBase:  "https://graph.microsoft.com/v1.0",

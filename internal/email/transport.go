@@ -95,8 +95,9 @@ func (s *service) dialSMTP(ctx context.Context, ep smtpEndpoint) (*smtp.Client, 
 	if ep.guarded {
 		raw, err = s.guard.dial(ctx, ep.host, ep.port)
 	} else {
+		target, _ := s.guard.resolveDialHost(ep.host)
 		d := &net.Dialer{Timeout: dialTimeout}
-		raw, err = d.DialContext(ctx, "tcp", net.JoinHostPort(ep.host, strconv.Itoa(ep.port)))
+		raw, err = d.DialContext(ctx, "tcp", net.JoinHostPort(target, strconv.Itoa(ep.port)))
 	}
 	if err != nil {
 		var ie *imapError

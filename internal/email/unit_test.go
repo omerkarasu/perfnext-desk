@@ -1,8 +1,12 @@
 package email
 
 import (
+	"context"
+	"errors"
+	"net"
 	"net/mail"
 	"net/netip"
+	"strconv"
 	"strings"
 	"testing"
 
@@ -203,5 +207,46 @@ func TestForwardedImages(t *testing.T) {
 		if strings.Contains(got, bad) {
 			t.Errorf("kept %q in %s", bad, got)
 		}
+	}
+}
+
+func TestNetGuardTrustedHost(t *testing.T) {
+	ln, err := net.Listen("tcp", "127.0.0.1:0")
+	if err != nil {
+		t.Fatal(err)
+	}
+	defer ln.Close()
+	go func() {
+		for {
+			c, err := ln.Accept()
+			if err != nil {
+				return
+			}
+			_ = c.Close()
+		}
+	}()
+
+	_, portStr, _ := net.SplitHostPort(ln.Addr().String())
+	port, err := strconv.Atoi(portStr)
+	if err != nil {
+		t.Fatal(err)
+	}
+
+	g := &netGuard{
+		allowPrivate:    false,
+		trustedHost:     "mail.perfnext.com",
+		trustedDialHost: "127.0.0.1",
+	}
+	c, err := g.dial(context.Background(), "mail.perfnext.com", port)
+	if err != nil {
+		t.Fatalf("expected trusted host dial to succeed, got %v", err)
+	}
+	_ = c.Close()
+
+	if c2, err := g.dial(context.Background(), "127.0.0.1", port); !errors.Is(err, errBlockedAddress) {
+		if c2 != nil {
+			_ = c2.Close()
+		}
+		t.Fatalf("expected untrusted private IP to fail with errBlockedAddress, got %v", err)
 	}
 }

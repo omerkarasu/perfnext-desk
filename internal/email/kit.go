@@ -5,6 +5,7 @@ import (
 	"crypto/tls"
 	"net"
 	"net/mail"
+	"strings"
 	"time"
 
 	"github.com/emersion/go-sasl"
@@ -130,6 +131,14 @@ type Guard struct{ g *netGuard }
 
 // NewGuard returns a Guard; allowPrivate permits private and loopback targets.
 func NewGuard(allowPrivate bool) *Guard { return &Guard{g: &netGuard{allowPrivate: allowPrivate}} }
+
+// WithTrustedHost routes connections for publicHost to an operator-configured internal dialHost
+// while keeping strict public-IP checks on all other hosts and real TLS verification for publicHost.
+func (g *Guard) WithTrustedHost(publicHost, dialHost string) *Guard {
+	g.g.trustedHost = strings.TrimSpace(publicHost)
+	g.g.trustedDialHost = strings.TrimSpace(dialHost)
+	return g
+}
 
 // AllowPrivate reports whether private targets are allowed (development).
 func (g *Guard) AllowPrivate() bool { return g.g.allowPrivate }
