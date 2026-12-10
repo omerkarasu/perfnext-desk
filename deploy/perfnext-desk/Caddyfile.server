@@ -11,6 +11,8 @@
 
 :80 {
 	header -Server
+	request_header -CF-Connecting-IP
+	request_header -True-Client-IP
 
 	@socket path /socket /socket/*
 	handle @socket {
