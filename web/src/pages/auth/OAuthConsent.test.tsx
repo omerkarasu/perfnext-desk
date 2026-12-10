@@ -145,7 +145,7 @@ describe("consent form", () => {
     const req = await api.oauth.request(REQ);
     useSession.setState({ workspaceId: req.workspaces[0].id });
     await mount(req);
-    expect(el.textContent).toContain("Connect Claude to opendesk");
+    expect(el.textContent).toContain("Connect Claude to PerfNext Desk");
     expect(el.textContent).toContain("you go back to claude.ai");
     expect(el.textContent).toContain("Reply to and update tickets");
     expect(button("Approve").disabled).toBe(false);

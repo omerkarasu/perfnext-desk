@@ -94,7 +94,8 @@
     "wikiTrash": "Trash",
     "pages": "Pages",
     "pagesPage": "Page",
-    "pagesSettings": "Pages"
+    "pagesSettings": "Pages",
+    "mailServer": "Mail server"
   },
   "folders": {
     "unassigned": "Unassigned",
@@ -159,7 +160,8 @@
     "trash": "Trash",
     "phone": "Phone",
     "pages": "Pages",
-    "whatsapp": "WhatsApp"
+    "whatsapp": "WhatsApp",
+    "mailServer": "Mail server"
   },
   "settingsPage": "Settings page",
   "command": {

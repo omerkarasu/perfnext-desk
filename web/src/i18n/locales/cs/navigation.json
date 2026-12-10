@@ -94,7 +94,8 @@
     "pages": "Stránky",
     "pagesPage": "Stránka",
     "pagesSettings": "Stránky",
-    "whatsapp": "WhatsApp"
+    "whatsapp": "WhatsApp",
+    "mailServer": "Poštovní server"
   },
   "folders": {
     "unassigned": "Nepřiřazené",
@@ -159,7 +160,8 @@
     "trash": "Koš",
     "phone": "Telefon",
     "pages": "Stránky",
-    "whatsapp": "WhatsApp"
+    "whatsapp": "WhatsApp",
+    "mailServer": "Poštovní server"
   },
   "settingsPage": "Stránka nastavení",
   "command": {

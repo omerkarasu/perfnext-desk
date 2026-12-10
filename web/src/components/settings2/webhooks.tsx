@@ -162,7 +162,7 @@ export function WebhookDialog({ hook, onClose, onCreated }: { hook: Webhook | nu
               autoFocus
               className="mono"
               value={url}
-              placeholder="https://example.com/hooks/opendesk"
+              placeholder="https://example.com/hooks/perfnext-desk"
               onChange={(e) => {
                 setUrl(e.target.value);
                 setUrlError(null);

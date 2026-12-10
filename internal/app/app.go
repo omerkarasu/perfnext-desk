@@ -57,6 +57,7 @@ import (
 	"github.com/useopendesk/opendesk/internal/plan"
 	"github.com/useopendesk/opendesk/internal/push"
 	"github.com/useopendesk/opendesk/internal/sealed"
+	"github.com/useopendesk/opendesk/internal/stalwart"
 	"github.com/useopendesk/opendesk/internal/storage"
 	"github.com/useopendesk/opendesk/internal/supportchannels"
 	"github.com/useopendesk/opendesk/internal/version"
@@ -88,6 +89,7 @@ var areas = []area{
 	{mcpserver.Register, mcpserver.RegisterWorkers, mcpserver.Periodic, mcpserver.Background},
 	{admin.Register, admin.RegisterWorkers, admin.Periodic, admin.Background},
 	{collab.Register, collab.RegisterWorkers, collab.Periodic, collab.Background},
+	{stalwart.Register, stalwart.RegisterWorkers, stalwart.Periodic, stalwart.Background},
 }
 
 // turnstileHostnames are the hosts that render the Turnstile widget: the web app (login,

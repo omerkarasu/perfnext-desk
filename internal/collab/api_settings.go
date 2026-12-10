@@ -21,11 +21,11 @@ import (
 // "Account settings"): the provider is written first, and nothing is saved when it refuses.
 
 var (
-	errSignatureUnsupported = httpx.E(422, "signature_sync_unsupported", "Only Gmail accounts share their signature with opendesk.")
-	errNameUnsupported      = httpx.E(422, "display_name_sync_unsupported", "Only Gmail accounts share their From name with opendesk.")
+	errSignatureUnsupported = httpx.E(422, "signature_sync_unsupported", "Only Gmail accounts share their signature with PerfNext Desk.")
+	errNameUnsupported      = httpx.E(422, "display_name_sync_unsupported", "Only Gmail accounts share their From name with PerfNext Desk.")
 	errNoGmailName          = httpx.E(422, "validation_failed", "Gmail has no From name of its own for this address. Type one here instead.")
-	errOutOfOfficeReadOnly  = httpx.E(422, "out_of_office_read_only", "Reconnect the account to change its automatic reply from opendesk.")
-	errOutOfOfficeNone      = httpx.E(422, "out_of_office_unsupported", "This account's provider does not share its automatic reply with opendesk.")
+	errOutOfOfficeReadOnly  = httpx.E(422, "out_of_office_read_only", "Reconnect the account to change its automatic reply from PerfNext Desk.")
+	errOutOfOfficeNone      = httpx.E(422, "out_of_office_unsupported", "This account's provider does not share its automatic reply with PerfNext Desk.")
 )
 
 // errSettingsProvider is the provider refusing a settings write or read: its reason, safe.

@@ -254,6 +254,16 @@ type Config struct {
 	// EmailLegal identifies the company that sends platform email (EMAIL_LEGAL_*). It has no
 	// default: an instance shows a company only when its operator sets one.
 	EmailLegal EmailLegal
+
+	// Stalwart mail server management (STALWART_*). Enabled when all required fields are set.
+	StalwartURL           string
+	StalwartAdminUser     string
+	StalwartAdminPassword string
+	StalwartDomain        string
+	StalwartDomainID      string
+	StalwartMailHost      string
+	StalwartIMAPPort      int
+	StalwartSMTPPort      int
 }
 
 // EmailLegal is the sender's company identification for the footer of platform email.
@@ -281,6 +291,16 @@ func (l EmailLegal) Line() string {
 		out += " Registered office: " + l.Address + "."
 	}
 	return out
+}
+
+// StalwartEnabled reports whether native Stalwart mailbox management is configured.
+func (c *Config) StalwartEnabled() bool {
+	return c.StalwartURL != "" &&
+		c.StalwartAdminUser != "" &&
+		c.StalwartAdminPassword != "" &&
+		c.StalwartDomain != "" &&
+		c.StalwartDomainID != "" &&
+		c.StalwartMailHost != ""
 }
 
 // DecisionsEnabled reports whether a decision engine is configured.
@@ -478,7 +498,7 @@ func Load() (*Config, error) {
 		APIURL:             strings.TrimRight(env("API_URL", "http://localhost:8080"), "/"),
 		AppURL:             strings.TrimRight(env("APP_URL", "http://localhost:5173"), "/"),
 		GatewayURL:         strings.TrimRight(env("GATEWAY_URL", "ws://localhost:4000/socket"), "/"),
-		SiteURL:            strings.TrimRight(env("SITE_URL", "https://opendesk.sh"), "/"),
+		SiteURL:            strings.TrimRight(env("SITE_URL", "https://perfnext.com"), "/"),
 		ServeWeb:           envBool("SERVE_WEB", false),
 		DatabaseURL:        env("DATABASE_URL", "postgres://opendesk:opendesk@localhost:5432/opendesk?sslmode=disable"),
 		DatabaseURLDirect:  env("DATABASE_URL_DIRECT", ""),
@@ -564,6 +584,15 @@ func Load() (*Config, error) {
 		TypesafeAPIKey:    env("TYPESAFE_API_KEY", ""),
 		TypesafeAPIURL:    strings.TrimRight(env("TYPESAFE_API_URL", "https://api.typesafe.ai"), "/"),
 		TypesafeModel:     env("TYPESAFE_MODEL", ""),
+
+		StalwartURL:           strings.TrimRight(env("STALWART_URL", ""), "/"),
+		StalwartAdminUser:     env("STALWART_ADMIN_USER", ""),
+		StalwartAdminPassword: env("STALWART_ADMIN_PASSWORD", ""),
+		StalwartDomain:        strings.ToLower(strings.TrimSpace(env("STALWART_DOMAIN", ""))),
+		StalwartDomainID:      strings.TrimSpace(env("STALWART_DOMAIN_ID", "")),
+		StalwartMailHost:      strings.TrimSpace(env("STALWART_MAIL_HOST", "")),
+		StalwartIMAPPort:      envInt("STALWART_IMAP_PORT", 993),
+		StalwartSMTPPort:      envInt("STALWART_SMTP_PORT", 465),
 	}
 	// Without OPENDESK_ENV, only an instance on this machine alone (APP_URL and API_URL on
 	// localhost) runs as development: anything reachable from elsewhere is production,

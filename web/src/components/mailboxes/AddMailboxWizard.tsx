@@ -985,7 +985,7 @@ function ConnectStep({
             ways={ways}
             value={via}
             email={form.email.trim()}
-            sender={opts?.system_sender || "opendesk"}
+            sender={opts?.system_sender || "PerfNext Desk"}
             onChange={(v) => set("send_via", v)}
           />
           {isProvider(via) && !isDesktop && <Note>{t("connect.sendOnlyNote", { provider: providerName(via) })}</Note>}

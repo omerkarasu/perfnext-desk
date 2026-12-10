@@ -94,7 +94,8 @@
     "pages": "Páginas",
     "pagesPage": "Página",
     "pagesSettings": "Páginas",
-    "whatsapp": "WhatsApp"
+    "whatsapp": "WhatsApp",
+    "mailServer": "Servidor de correo"
   },
   "folders": {
     "unassigned": "Sin asignar",
@@ -159,7 +160,8 @@
     "trash": "Papelera",
     "phone": "Teléfono",
     "pages": "Páginas",
-    "whatsapp": "WhatsApp"
+    "whatsapp": "WhatsApp",
+    "mailServer": "Servidor de correo"
   },
   "settingsPage": "Página de ajustes",
   "command": {

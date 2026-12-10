@@ -5,7 +5,7 @@ import { isDesignedEmail, type Sanitized, sanitizeEmailHtml, sanitizeProse } fro
 export function authorName(m: Message): string {
   if (m.author.user) return m.author.user.name;
   if (m.author.contact) return m.author.contact.name || m.from_email;
-  if (m.author.type === "system") return "opendesk";
+  if (m.author.type === "system") return "PerfNext Desk";
   if (m.author.type === "api") return m.from_name || "API";
   return m.from_name || m.from_email || "Unknown";
 }

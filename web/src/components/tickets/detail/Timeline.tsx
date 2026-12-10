@@ -54,7 +54,7 @@ function actorName(a: Activity, t: TFunction<"inbox">, ollie: string) {
   if (typeof a.data.automation_name === "string") return t("activity.automationNamed", { name: a.data.automation_name });
   if (a.actor.type === "automation") return t("activity.automation");
   if (a.actor.type === "contact") return t("activity.customer");
-  return "opendesk";
+  return "PerfNext Desk";
 }
 
 /** The bot an AI activity names (data.bot, as it was called then), else the assistant. */

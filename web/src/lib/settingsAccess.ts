@@ -50,6 +50,7 @@ export const SETTINGS_RULES: Record<string, SettingsRule> = {
   "/settings/automations": { role: "admin" },
   "/settings/mailboxes": { role: "admin" },
   "/settings/mailboxes/new": { role: "admin" },
+  "/settings/mail-server": { role: "admin" },
   "/settings/phone": { role: "admin" },
   "/settings/whatsapp": { role: "admin" },
   "/settings/support-channels": { role: "agent" },

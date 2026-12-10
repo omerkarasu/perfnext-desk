@@ -62,7 +62,7 @@ export default function UserDetail() {
 
 /** "Chrome on macOS" from a user agent, or the raw string cut short. */
 function deviceOf(ua: string) {
-  const browser = /Edg\//.test(ua) ? "Edge" : /Firefox\//.test(ua) ? "Firefox" : /Chrome\//.test(ua) ? "Chrome" : /Safari\//.test(ua) ? "Safari" : /opendesk/i.test(ua) ? "opendesk" : "";
+  const browser = /Edg\//.test(ua) ? "Edge" : /Firefox\//.test(ua) ? "Firefox" : /Chrome\//.test(ua) ? "Chrome" : /Safari\//.test(ua) ? "Safari" : /opendesk/i.test(ua) ? "PerfNext Desk" : "";
   const os = /iPhone|iPad/.test(ua) ? "iOS" : /Mac OS X|Macintosh/.test(ua) ? "macOS" : /Windows/.test(ua) ? "Windows" : /Android/.test(ua) ? "Android" : /Linux/.test(ua) ? "Linux" : "";
   if (browser && os) return i18n.t("users:detail.deviceOn", { browser, os });
   return browser || os || ua.slice(0, 60) || i18n.t("users:detail.unknownDevice");

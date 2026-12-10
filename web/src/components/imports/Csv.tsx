@@ -46,7 +46,7 @@ function downloadTemplate() {
   const blob = new Blob([template.map((r) => r.map(esc).join(",")).join("\r\n") + "\r\n"], { type: "text/csv" });
   const a = document.createElement("a");
   a.href = URL.createObjectURL(blob);
-  a.download = "opendesk-import-template.csv";
+  a.download = "perfnext-desk-import-template.csv";
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 1000);
 }

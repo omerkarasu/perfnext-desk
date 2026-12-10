@@ -137,7 +137,7 @@
     "date": "日期"
   },
   "httpsUrl": "请使用 https:// 开头的 URL。",
-  "fullUrl": "请输入完整 URL，例如 https://example.com/hooks/opendesk。",
+  "fullUrl": "请输入完整 URL，例如 https://example.com/hooks/perfnext-desk。",
   "someone": "某人",
   "system": "系统",
   "copied": "已复制",

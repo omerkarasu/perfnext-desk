@@ -197,7 +197,7 @@ describe("the panel", () => {
     ["/users/u2", "Chrome on macOS"],
     ["/jobs", "email.send"],
     ["/health", "1 mailbox in error"],
-    ["/health", "opendesk-ctl upgrade v1.3.0"],
+    ["/health", "PerfNext Desk upgrade v1.3.0"],
     ["/audit", "admin.granted"],
     ["/admins", "ops@example.com"],
     ["/nowhere", "Page not found"],

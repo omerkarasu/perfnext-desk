@@ -138,7 +138,7 @@
   },
   "eventCount_many": "{{count}} événements",
   "httpsUrl": "Utilisez une URL en https://.",
-  "fullUrl": "Saisissez une URL complète, par exemple https://example.com/hooks/opendesk.",
+  "fullUrl": "Saisissez une URL complète, par exemple https://example.com/hooks/perfnext-desk.",
   "someone": "Quelqu’un",
   "system": "Système",
   "copied": "Copié",

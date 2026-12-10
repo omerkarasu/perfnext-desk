@@ -29,8 +29,8 @@ export function clientSetups(url: string, key?: string | null): ClientSetup[] {
       id: "claudeCode",
       label: "Claude Code",
       auth: "oauth",
-      snippets: [{ value: `claude mcp add --transport http opendesk ${url}` }],
-      keySnippets: [{ value: `claude mcp add --transport http opendesk ${url} \\\n  --header "Authorization: Bearer ${k}"`, multiline: true }],
+      snippets: [{ value: `claude mcp add --transport http perfnext-desk ${url}` }],
+      keySnippets: [{ value: `claude mcp add --transport http perfnext-desk ${url} \\\n  --header "Authorization: Bearer ${k}"`, multiline: true }],
     },
     {
       id: "claudeDesktop",
@@ -41,10 +41,10 @@ export function clientSetups(url: string, key?: string | null): ClientSetup[] {
           multiline: true,
           value: json({
             mcpServers: {
-              opendesk: {
+              "perfnext-desk": {
                 command: "npx",
-                args: ["-y", "mcp-remote", url, "--header", "Authorization:${OPENDESK_AUTH}"],
-                env: { OPENDESK_AUTH: `Bearer ${k}` },
+                args: ["-y", "mcp-remote", url, "--header", "Authorization:${PERFNEXT_DESK_AUTH}"],
+                env: { PERFNEXT_DESK_AUTH: `Bearer ${k}` },
               },
             },
           }),
@@ -55,7 +55,7 @@ export function clientSetups(url: string, key?: string | null): ClientSetup[] {
       id: "cursor",
       label: "Cursor",
       auth: "key",
-      snippets: [{ multiline: true, value: json({ mcpServers: { opendesk: { url, headers: { Authorization: `Bearer ${k}` } } } }) }],
+      snippets: [{ multiline: true, value: json({ mcpServers: { "perfnext-desk": { url, headers: { Authorization: `Bearer ${k}` } } } }) }],
     },
     {
       id: "vscode",
@@ -65,8 +65,8 @@ export function clientSetups(url: string, key?: string | null): ClientSetup[] {
         {
           multiline: true,
           value: json({
-            inputs: [{ type: "promptString", id: "opendesk-key", description: "opendesk API key", password: true }],
-            servers: { opendesk: { type: "http", url, headers: { Authorization: "Bearer ${input:opendesk-key}" } } },
+            inputs: [{ type: "promptString", id: "perfnext-desk-key", description: "PerfNext Desk API key", password: true }],
+            servers: { "perfnext-desk": { type: "http", url, headers: { Authorization: "Bearer ${input:perfnext-desk-key}" } } },
           }),
         },
       ],

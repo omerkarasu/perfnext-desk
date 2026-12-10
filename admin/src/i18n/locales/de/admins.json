@@ -15,7 +15,7 @@
   },
   "empty": {
     "title": "Keine Admins",
-    "hint": "Der erste Admin wird auf dem Rechner ernannt, auf dem die Instanz läuft, mit opendesk admin grant."
+    "hint": "Der erste Admin wird auf dem Rechner ernannt, auf dem die Instanz läuft, mit PerfNext Desk admin grant."
   },
   "col": {
     "admin": "Admin",

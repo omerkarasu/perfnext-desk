@@ -334,7 +334,7 @@ function AddPanelDialog({ initialKind = "shopify", onClose, onAdded }: { initial
           </>
         ) : (
           <Field label={t("panels.url")} hint={t("panels.urlHint")}>
-            {(f) => <TextInput {...f} autoFocus className="mono" value={url} placeholder="https://erp.example.com/opendesk/panel" onChange={(e) => setUrl(e.target.value)} />}
+            {(f) => <TextInput {...f} autoFocus className="mono" value={url} placeholder="https://erp.example.com/perfnext-desk/panel" onChange={(e) => setUrl(e.target.value)} />}
           </Field>
         )}
         <Field label={t("panels.name")} optional>
@@ -463,7 +463,7 @@ function EditPanelDialog({ p, onClose }: { p: TicketPanel; onClose: () => void }
         ) : (
           <Field label={t("panels.url")} hint={t("panels.urlHint")}>
             {(f) => (
-              <TextInput {...f} autoFocus className="mono" autoComplete="off" value={url} placeholder="https://erp.example.com/opendesk/panel" onChange={(e) => setUrl(e.target.value)} />
+              <TextInput {...f} autoFocus className="mono" autoComplete="off" value={url} placeholder="https://erp.example.com/perfnext-desk/panel" onChange={(e) => setUrl(e.target.value)} />
             )}
           </Field>
         )}

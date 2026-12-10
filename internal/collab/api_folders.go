@@ -158,7 +158,7 @@ func (s *service) registerFolderRoutes(api huma.API) {
 				return nil, httpx.Wrap(err)
 			}
 			if n >= maxFolders {
-				return nil, httpx.Validation("This account has as many folders as opendesk keeps.")
+				return nil, httpx.Validation("This account has as many folders as PerfNext Desk keeps.")
 			}
 			prov, err := s.provider(ctx, a)
 			if err != nil {

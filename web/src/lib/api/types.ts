@@ -3939,3 +3939,52 @@ export type ContactImport = {
   created_at: string;
   finished_at: string | null;
 };
+
+export type StalwartStatus = {
+  enabled: boolean;
+  domain: string;
+  mail_host: string;
+  imap_port: number;
+  smtp_port: number;
+};
+
+export type StalwartMailbox = {
+  id: string;
+  local_part: string;
+  email: string;
+  display_name: string;
+  enabled: boolean;
+  has_password: boolean;
+  used_disk_bytes: number;
+  created_at: string;
+  desk_user_id: string | null;
+  desk_user_name: string;
+  desk_role: string;
+  collab_account_id: string | null;
+  collab_owner_id: string | null;
+  collab_visibility: string;
+  collab_status: string;
+  support_mailbox_id: string | null;
+  support_status: string;
+};
+
+export type StalwartConnectMode = "private_collab" | "support_mailbox" | "none";
+
+export type StalwartCreateMailboxBody = {
+  local_part: string;
+  display_name?: string;
+  password: string;
+  create_desk_user?: boolean;
+  desk_role?: "admin" | "agent" | "viewer";
+  connect_mode?: StalwartConnectMode;
+  owner_user_id?: string;
+};
+
+export type StalwartUpdateMailboxBody = {
+  display_name?: string;
+  enabled?: boolean;
+  password?: string;
+  sync_desk_password?: boolean;
+  connect_mode?: StalwartConnectMode;
+  owner_user_id?: string;
+};

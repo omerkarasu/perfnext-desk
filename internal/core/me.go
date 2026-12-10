@@ -16,6 +16,7 @@ import (
 	"github.com/useopendesk/opendesk/internal/httpx"
 	"github.com/useopendesk/opendesk/internal/images"
 	"github.com/useopendesk/opendesk/internal/jobs"
+	"github.com/useopendesk/opendesk/internal/stalwart"
 )
 
 type coreMeResponse struct {
@@ -170,6 +171,9 @@ func (s *svc) registerMe(api huma.API) {
 			})
 			if err != nil {
 				return nil, httpx.Wrap(err)
+			}
+			if syncErr := stalwart.SyncPasswordForUser(ctx, s.d, p.UserID, in.Body.NewPassword); syncErr != nil {
+				s.d.Log.Error("sync password to stalwart failed", "user_id", p.UserID, "err", syncErr)
 			}
 			s.disconnect(p.UserID, uuid.Nil)
 			return nil, nil

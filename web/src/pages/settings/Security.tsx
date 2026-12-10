@@ -182,7 +182,7 @@ function SetupDialog({ onClose }: { onClose: () => void }) {
     const url = URL.createObjectURL(new Blob([text], { type: "text/plain" }));
     const link = document.createElement("a");
     link.href = url;
-    link.download = "opendesk-recovery-codes.txt";
+    link.download = "perfnext-desk-recovery-codes.txt";
     link.click();
     URL.revokeObjectURL(url);
   };

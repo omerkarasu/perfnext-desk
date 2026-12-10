@@ -225,7 +225,7 @@ function HealthView({ h, stale }: { h: AdminHealth; stale: boolean }) {
   );
 }
 
-const command = (version: string) => `opendesk-ctl upgrade ${version}`;
+const command = (version: string) => `PerfNext Desk upgrade ${version}`;
 
 function UpgradeCommand({ version }: { version: string }) {
   const { t } = useTranslation("health");

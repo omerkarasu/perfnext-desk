@@ -683,7 +683,7 @@ function MailboxEditor({ mailbox }: { mailbox: Mailbox }) {
                   ? t("detail.send.providerBody", { provider: providerName(draft.outbound_kind), email: mailbox.email })
                   : noSender && draft.outbound_kind === "system"
                     ? t("sendingOff.choose")
-                    : t("connect.sendSystemBody", { sender: opts?.system_sender || "opendesk", email: mailbox.email })
+                    : t("connect.sendSystemBody", { sender: opts?.system_sender || "PerfNext Desk", email: mailbox.email })
             }
           >
             <Segmented
@@ -803,7 +803,7 @@ function MailboxEditor({ mailbox }: { mailbox: Mailbox }) {
             aliasTeams={draft.alias_teams}
             onAliasTeams={(v) => set("alias_teams", v)}
             teamId={draft.team_id}
-            systemSender={opts?.system_sender || "opendesk"}
+            systemSender={opts?.system_sender || "PerfNext Desk"}
             problems={(a) => templateProblems(saveProblems.aliases, `alias_settings.${a}.`)}
           />
         </div>

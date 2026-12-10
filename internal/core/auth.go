@@ -21,6 +21,7 @@ import (
 	"github.com/useopendesk/opendesk/internal/httpx"
 	"github.com/useopendesk/opendesk/internal/ids"
 	"github.com/useopendesk/opendesk/internal/jobs"
+	"github.com/useopendesk/opendesk/internal/stalwart"
 )
 
 // Rate limits on the anonymous auth routes.
@@ -294,6 +295,9 @@ func (s *svc) registerAuth(api huma.API) {
 			})
 			if err != nil {
 				return nil, httpx.Wrap(err)
+			}
+			if syncErr := stalwart.SyncPasswordForUser(ctx, s.d, uid, in.Body.Password); syncErr != nil {
+				s.d.Log.Error("sync reset password to stalwart failed", "user_id", uid, "err", syncErr)
 			}
 			s.disconnect(uid, uuid.Nil)
 			return nil, nil

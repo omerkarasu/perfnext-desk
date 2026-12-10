@@ -36,6 +36,7 @@ import {
   Plug,
   Route,
   Shield,
+  Server,
   SlidersHorizontal,
   Shuffle,
   Sparkles,
@@ -71,6 +72,7 @@ type NavPath =
   | "/settings/teams"
   | "/settings/pages"
   | "/settings/mailboxes"
+  | "/settings/mail-server"
   | "/settings/support-channels"
   | "/settings/phone"
   | "/settings/whatsapp"
@@ -149,6 +151,7 @@ const groups: { title: keyof typeof navigation.groups; items: { to: NavPath; lab
     title: "channels",
     items: [
       { to: "/settings/mailboxes", label: "mailboxes", icon: <Inbox /> },
+      { to: "/settings/mail-server", label: "mailServer", icon: <Server /> },
       { to: "/settings/phone", label: "phone", icon: <Phone /> },
       { to: "/settings/whatsapp", label: "whatsapp", icon: <MessageCircle /> },
       { to: "/settings/support-channels", label: "supportChannels", icon: <MessageSquareShare /> },

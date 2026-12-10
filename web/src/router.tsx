@@ -892,6 +892,7 @@ const sMailboxes = createRoute({
   component: page(() => import("./pages/settings/Mailboxes")),
   staticData: { title: "mailboxes" },
 });
+const sMailServer = settingsPage("/mail-server", "mailServer", () => import("./pages/settings/MailServer"));
 const sSupportChannels = settingsPage("/support-channels", "supportChannels", () => import("./pages/settings/SupportChannels"), (qc) =>
   Promise.all([
     qc.ensureQueryData(q.supportChannelProviders()),
@@ -1217,6 +1218,7 @@ const routeTree = rootRoute.addChildren([
       sRouting,
       sRoutingRule,
       sMailboxes,
+      sMailServer,
       sSupportChannels,
       sPhone,
       sWhatsApp,

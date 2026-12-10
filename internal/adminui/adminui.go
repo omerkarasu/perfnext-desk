@@ -33,7 +33,7 @@ func Handler(rc RuntimeConfig, csp string) http.Handler {
 	configJS := []byte("window.__OPENDESK_ADMIN__=" + string(cfg) + ";")
 	index, err := fs.ReadFile(sub, "index.html")
 	if err != nil {
-		index = []byte(`<!doctype html><meta charset="utf-8"><title>opendesk admin</title><p>The admin panel is not built into this binary. Run <code>make admin-embed</code>.</p>`)
+		index = []byte(`<!doctype html><meta charset="utf-8"><title>PerfNext Desk Admin</title><p>The admin panel is not built into this binary. Run <code>make admin-embed</code>.</p>`)
 	}
 
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {

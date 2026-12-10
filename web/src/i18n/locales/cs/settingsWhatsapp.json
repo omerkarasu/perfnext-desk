@@ -23,7 +23,7 @@
     "testedAttention": "Meta tyto přihlašovací údaje nepřijala.",
     "testError": "Připojení se nepodařilo otestovat",
     "subscribeLabel": "Přihlásit {{name}} k webhookům Meta",
-    "subscribed": "Meta nyní posílá zprávy tohoto čísla do opendesku.",
+    "subscribed": "Meta nyní posílá zprávy tohoto čísla do PerfNext Desku.",
     "subscribeError": "Webhook se nepodařilo přihlásit",
     "disconnect": "Odpojit",
     "disconnectTitle": "Odpojit toto číslo?",

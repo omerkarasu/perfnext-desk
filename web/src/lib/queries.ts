@@ -396,6 +396,12 @@ export const qk = {
   // Outside "collab": a message's source never changes, and reading it is a call to the provider.
   mailMessageDetails: (id: string) => w(["collabMessageDetails", id] as const),
   mailMessageSource: (id: string) => w(["collabMessageSource", id] as const),
+  get stalwartStatus() {
+    return w(["stalwart", "status"] as const);
+  },
+  get stalwartMailboxes() {
+    return w(["stalwart", "mailboxes"] as const);
+  },
 };
 
 const list = <R>(key: readonly unknown[], fn: () => Promise<R[] | Page<R> | { data: R[] }>, opts: { staleTime?: number } = {}) =>
@@ -685,6 +691,10 @@ export const q = {
     queryOptions({ queryKey: qk.chatVerification(token), queryFn: () => api.public.chatVerification(token), retry: false, enabled: !!token }),
   invitationLookup: (token: string) =>
     queryOptions({ queryKey: qk.invitationLookup(token), queryFn: () => api.invitations.lookup(token), retry: false }),
+  stalwartStatus: () =>
+    queryOptions({ queryKey: qk.stalwartStatus, queryFn: () => api.stalwart.status(), staleTime: 60_000 }),
+  stalwartMailboxes: () =>
+    queryOptions({ queryKey: qk.stalwartMailboxes, queryFn: () => api.stalwart.mailboxes.list(), staleTime: 15_000 }),
 };
 
 /** Upsert or remove one row in a plain list cache keyed by id. */

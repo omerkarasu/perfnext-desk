@@ -67,7 +67,7 @@ describe("Phone settings", () => {
     await until(el, "Margin support line");
     const text = el.textContent ?? "";
     expect(text).toContain("Receiving calls");
-    expect(text).toContain("Calls are sent to opendesk.");
+    expect(text).toContain("Calls are sent to PerfNext Desk.");
     expect(text).toContain("Calls from Margin support line");
     const assign = el.querySelector<HTMLButtonElement>('[aria-label="Assign answered calls"]')!;
     expect(assign.getAttribute("aria-checked")).toBe("true");

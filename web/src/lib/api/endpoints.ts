@@ -1180,6 +1180,15 @@ export const api = {
     chatVerification: (token: string) => http.post<T.ChatVerificationPage>("/v1/public/chat-verification", { token }, pub),
     confirmChatVerification: (token: string) => http.post<T.ChatVerificationPage>("/v1/public/chat-verification/confirm", { token }, pub),
   },
+  stalwart: {
+    status: () => http.get<T.StalwartStatus>("/v1/stalwart/status"),
+    mailboxes: {
+      list: () => http.get<T.StalwartMailbox[]>("/v1/stalwart/mailboxes"),
+      create: (b: T.StalwartCreateMailboxBody) => http.create<T.StalwartMailbox>("/v1/stalwart/mailboxes", b),
+      update: (id: string, b: T.StalwartUpdateMailboxBody) => http.patch<T.StalwartMailbox>(`/v1/stalwart/mailboxes/${id}`, b),
+      remove: (id: string, disconnect = false) => http.del(`/v1/stalwart/mailboxes/${id}${disconnect ? "?disconnect=true" : ""}`),
+    },
+  },
 };
 
 function crud<R, B>(base: string) {

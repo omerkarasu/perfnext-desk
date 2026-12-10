@@ -142,7 +142,7 @@ export default function Register() {
           {a("createAccount")}
         </Button>
         <p className="text-center text-[11.5px] leading-4 text-fg-4">
-          <Trans ns="auth" i18nKey="termsAgreement" components={{ terms: <a href="https://opendesk.sh/terms" className="underline underline-offset-2 hover:text-fg-2" />, privacy: <a href="https://opendesk.sh/privacy" className="underline underline-offset-2 hover:text-fg-2" /> }} />
+          <Trans ns="auth" i18nKey="termsAgreement" components={{ terms: <a href="https://perfnext.com" className="underline underline-offset-2 hover:text-fg-2" />, privacy: <a href="https://perfnext.com" className="underline underline-offset-2 hover:text-fg-2" /> }} />
         </p>
       </form>
       <p className="mt-7 text-center text-[12.5px] text-fg-3">

@@ -94,7 +94,8 @@
     "wikiTrash": "Corbeille",
     "pages": "Pages",
     "pagesPage": "Page",
-    "pagesSettings": "Pages"
+    "pagesSettings": "Pages",
+    "mailServer": "Serveur mail"
   },
   "folders": {
     "unassigned": "Non attribués",
@@ -159,7 +160,8 @@
     "trash": "Corbeille",
     "phone": "Téléphone",
     "pages": "Pages",
-    "whatsapp": "WhatsApp"
+    "whatsapp": "WhatsApp",
+    "mailServer": "Serveur mail"
   },
   "settingsPage": "Page des paramètres",
   "command": {

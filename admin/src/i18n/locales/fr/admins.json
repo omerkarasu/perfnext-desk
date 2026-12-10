@@ -15,7 +15,7 @@
   },
   "empty": {
     "title": "Aucun admin",
-    "hint": "Le premier admin est désigné sur la machine qui fait tourner l’instance, avec opendesk admin grant."
+    "hint": "Le premier admin est désigné sur la machine qui fait tourner l’instance, avec PerfNext Desk admin grant."
   },
   "col": {
     "admin": "Admin",

@@ -15,7 +15,7 @@
   },
   "empty": {
     "title": "No admins",
-    "hint": "The first admin is granted on the machine that runs the instance, with opendesk admin grant."
+    "hint": "The first admin is granted on the machine that runs the instance, with PerfNext Desk admin grant."
   },
   "col": {
     "admin": "Admin",
