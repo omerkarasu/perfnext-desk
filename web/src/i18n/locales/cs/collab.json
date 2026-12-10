@@ -155,7 +155,7 @@
       "starredHint": "Klávesou s přidejte konverzaci hvězdičku, abyste ji měli po ruce."
     },
     "noAccounts": {
-      "title": "Přeneste svou poštu do opendesk",
+      "title": "Přeneste svou poštu do PerfNext Desk",
       "description": "Připojte účet Google, Microsoft nebo IMAP a čtěte poštu i odpovídejte zde. Účet můžete ponechat soukromý nebo sdílet s týmem.",
       "action": "Připojit účet",
       "tipPrivate": "Soukromé účty vidíte pouze vy",
@@ -332,7 +332,7 @@
     "cc": "kopie: {{list}}",
     "bcc": "skrytá kopie: {{list}}",
     "replyTo": "odpověď na: {{list}}",
-    "sentBy": "Odesláno uživatelem {{name}} z opendesk",
+    "sentBy": "Odesláno uživatelem {{name}} z PerfNext Desk",
     "expand": "Zobrazit zprávu od odesílatele {{name}}",
     "collapse": "Sbalit",
     "older_one": "{{count}} starší zpráva",
@@ -502,7 +502,7 @@
   },
   "accounts": {
     "title": "E-mailové účty",
-    "description": "Vaše vlastní e-mailové účty, jejichž poštu čtete a vyřizujete v opendesk jako v poštovním klientovi. Každá změna se projeví i u poskytovatele.",
+    "description": "Vaše vlastní e-mailové účty, jejichž poštu čtete a vyřizujete v PerfNext Desk jako v poštovním klientovi. Každá změna se projeví i u poskytovatele.",
     "connect": "Připojit účet",
     "yours": "Vaše",
     "sharedWithYou": "Sdílené s vámi",
@@ -533,7 +533,7 @@
     "connected": "Účet {{email}} je připojený. Jeho pošta se synchronizuje.",
     "error": {
       "oauth_state": "Platnost přihlášení vypršela nebo pochází z jiného prohlížeče. Zkuste to znovu.",
-      "access_denied": "Přihlášení bylo zrušeno nebo ho Google zablokoval. V Google Workspace může být nutné, aby administrátor nejprve označil opendesk jako důvěryhodnou aplikaci: postup najdete pod „Připojit účet“, „Google“.",
+      "access_denied": "Přihlášení bylo zrušeno nebo ho Google zablokoval. V Google Workspace může být nutné, aby administrátor nejprve označil PerfNext Desk jako důvěryhodnou aplikaci: postup najdete pod „Připojit účet“, „Google“.",
       "provider_error": "Poskytovatel připojení odmítl. Zkuste to za chvíli znovu.",
       "account_conflict": "Tuto adresu již někdo v tomto workspace připojil.",
       "collab_required": "Collab je součástí tarifů Pro a Premium. Přejděte na vyšší tarif, abyste ho mohli používat.",
@@ -588,13 +588,13 @@
     "connectButton": "Připojit účet",
     "connecting": "Přihlašování k oběma serverům",
     "failed": "Nepodařilo se přihlásit",
-    "nothingDeleted": "opendesk nikdy nemaže poštu u vašeho poskytovatele.",
+    "nothingDeleted": "PerfNext Desk nikdy nemaže poštu u vašeho poskytovatele.",
     "history": "Starší pošta",
     "historyHint": "Nejprve se načte posledních 30 dní. Starší pošta se načítá na pozadí. Tuto volbu můžete změnit v nastavení účtu.",
     "historyNone": "Pouze posledních 30 dní",
     "workspace": {
-      "title": "Používáte Google Workspace? Administrátor jednou označí opendesk za důvěryhodný",
-      "hint": "Pokud Google hlásí blokovaný přístup, administrátor Workspace označí opendesk jako důvěryhodný pro vaši doménu. Poté lze připojit každý účet v této doméně.",
+      "title": "Používáte Google Workspace? Administrátor jednou označí PerfNext Desk za důvěryhodný",
+      "hint": "Pokud Google hlásí blokovaný přístup, administrátor Workspace označí PerfNext Desk jako důvěryhodný pro vaši doménu. Poté lze připojit každý účet v této doméně.",
       "s1": "Přihlaste se na <b>admin.google.com</b> jako administrátor.",
       "open": "Otevřít Google Admin",
       "s2": "Přejděte do sekcí <b>„Zabezpečení“</b>, <b>„Ovládací prvky rozhraní API“</b>, <b>„Řízení přístupu aplikací“</b> a zvolte <b>„Konfigurovat novou aplikaci“</b>.",
@@ -603,12 +603,12 @@
       "s4": "Jako rozsah zvolte <b>„Všichni v organizaci“</b> nebo organizační jednotky s příslušnými účty. Pro přístup zvolte <b>„Důvěryhodná“</b> a poté <b>„Dokončit“</b>."
     },
     "personalGmail": "Toto je osobní adresa Gmail. Osobní Gmail se připojuje pomocí hesla aplikace bez přihlášení přes Google.",
-    "methodStep": "Jak se má opendesk připojit?",
+    "methodStep": "Jak se má PerfNext Desk připojit?",
     "method": {
       "workspace": "Google Workspace",
       "workspaceHint": "Účet na vlastní doméně vaší firmy",
       "signin": "Přihlásit se přes Google",
-      "signinHint": "Administrátor Workspace jednou označí opendesk jako důvěryhodnou aplikaci a poté se každý účet přihlásí přes Google.",
+      "signinHint": "Administrátor Workspace jednou označí PerfNext Desk jako důvěryhodnou aplikaci a poté se každý účet přihlásí přes Google.",
       "recommended": "Doporučené",
       "personal": "Osobní Gmail",
       "personalHint": "Účet @gmail.com nebo @googlemail.com",
@@ -659,8 +659,8 @@
     "lastError": "Poslední chyba",
     "disconnect": "Odpojit",
     "disconnectTitle": "Odpojit účet {{email}}?",
-    "disconnectText": "Jeho pošta, komentáře a sdílení budou z opendesk odstraněny. U poskytovatele se nic nesmaže: pošta zůstane ve vašem účtu.",
-    "disconnectHint": "Odstraní účet a jeho poštu z opendesk. U poskytovatele se nic nesmaže.",
+    "disconnectText": "Jeho pošta, komentáře a sdílení budou z PerfNext Desk odstraněny. U poskytovatele se nic nesmaže: pošta zůstane ve vašem účtu.",
+    "disconnectHint": "Odstraní účet a jeho poštu z PerfNext Desk. U poskytovatele se nic nesmaže.",
     "disconnected": "Účet {{email}} odpojen",
     "danger": "Odpojit účet",
     "readOnly": "Změny může provádět pouze osoba, která účet připojila, nebo u sdíleného účtu administrátor workspace.",
@@ -674,8 +674,8 @@
     "signatureSync": {
       "two_way": "Synchronizováno s Gmailem. Změny zde se projeví i v Gmailu a změny v Gmailu se zobrazí zde.",
       "read_only": "Načteno z Gmailu. Znovu připojte účet, abyste zde mohli upravovat podpis v Gmailu.",
-      "microsoft": "Outlook nesdílí podpisy s aplikacemi, proto je tento podpis uložený v opendesk.",
-      "imap": "Tento podpis je uložený v opendesk."
+      "microsoft": "Outlook nesdílí podpisy s aplikacemi, proto je tento podpis uložený v PerfNext Desk.",
+      "imap": "Tento podpis je uložený v PerfNext Desk."
     },
     "getFromGmail": "Načíst z Gmailu",
     "syncedAt": "Naposledy synchronizováno {{when}}",
@@ -685,7 +685,7 @@
       "two_way": "Synchronizováno s Gmailem: změna zde se projeví i v Gmailu.",
       "read_only": "Načteno z Gmailu. Znovu připojte účet, abyste zde mohli měnit jméno i v Gmailu.",
       "microsoft": "Přebírá se z profilu Microsoft, dokud ho zde nezměníte.",
-      "none": "Toto jméno je uložené v opendesk."
+      "none": "Toto jméno je uložené v PerfNext Desk."
     },
     "ooo": {
       "title": "Mimo kancelář",
@@ -859,7 +859,7 @@
   "addresses": {
     "title": "Adresy",
     "hint_google": "Adresy, ze kterých Gmail tomuto účtu dovoluje odesílat. Přidávejte a odebírejte je v nastavení Gmailu (Účty, Odesílat poštu jako). Změny se zde projeví do 15 minut nebo ihned po kliknutí na „Zkontrolovat Gmail“.",
-    "hint_microsoft": "Aliasy, ze kterých tato schránka odesílá. Microsoft je s opendesk nesdílí, proto je přidejte zde. Organizace musí povolit odesílání z aliasů, jinak Outlook zprávu odmítne.",
+    "hint_microsoft": "Aliasy, ze kterých tato schránka odesílá. Microsoft je s PerfNext Desk nesdílí, proto je přidejte zde. Organizace musí povolit odesílání z aliasů, jinak Outlook zprávu odmítne.",
     "hint_imap": "Další adresy, ze kterých tento účet odesílá. O jejich přijetí rozhoduje jeho server SMTP.",
     "add": "Přidat adresu",
     "check": "Zkontrolovat Gmail",
@@ -888,14 +888,14 @@
     "pendingHint": "Gmail čeká na potvrzení této adresy. Otevřete odkaz, který na ni Gmail poslal, a poté z ní bude možné odesílat. Do té doby se zde zobrazuje, ale nelze ji vybrat.",
     "primaryHint": "Používá jméno odesílatele a podpis účtu uvedené výše.",
     "usesAccountName": "Používá jméno odesílatele účtu",
-    "sync_pull": "Uloženo v opendesk, přebírá změny z Gmailu",
-    "sync_none": "Pouze v opendesk",
-    "syncLine_pull": "Gmail dovoluje jiným aplikacím měnit podpis a jméno odesílatele pouze u hlavní adresy. U této adresy jsou proto uložené v opendesk a používají se při odesílání z ní. Změny provedené v Gmailu se nadále přebírají.",
-    "syncLine_none": "Uloženo v opendesk a používá se při odesílání z této adresy.",
+    "sync_pull": "Uloženo v PerfNext Desk, přebírá změny z Gmailu",
+    "sync_none": "Pouze v PerfNext Desk",
+    "syncLine_pull": "Gmail dovoluje jiným aplikacím měnit podpis a jméno odesílatele pouze u hlavní adresy. U této adresy jsou proto uložené v PerfNext Desk a používají se při odesílání z ní. Změny provedené v Gmailu se nadále přebírají.",
+    "syncLine_none": "Uloženo v PerfNext Desk a používá se při odesílání z této adresy.",
     "edit": "Upravit",
     "remove": "Odebrat",
     "removeTitle": "Odebrat adresu {{email}}?",
-    "removeText": "Z této adresy již nebudete moci v opendesk odesílat. U poskytovatele se nic nezmění.",
+    "removeText": "Z této adresy již nebudete moci v PerfNext Desk odesílat. U poskytovatele se nic nezmění.",
     "removed": "Adresa {{email}} odebrána.",
     "added": "Adresa {{email}} přidána.",
     "saved": "Adresa {{email}} uložena.",
@@ -909,7 +909,7 @@
     "asYou": "Vyplněno za vás",
     "from": "Od",
     "yourMail": "Vaše pošta",
-    "kept": "Používá proměnné, proto je uloženo v opendesk. Gmail si ponechává vlastní hodnotu.",
+    "kept": "Používá proměnné, proto je uloženo v PerfNext Desk. Gmail si ponechává vlastní hodnotu.",
     "namePulled": "Jméno odesílatele aktualizováno z Gmailu",
     "varsHint": "Kliknutím na proměnnou vložíte jméno odesílající osoby. Ve sdíleném účtu tak pošta každého nese jeho vlastní jméno.",
     "vars": {
@@ -934,7 +934,7 @@
     "allMail": "Veškerá pošta",
     "conversations": "Konverzace",
     "since": "Od",
-    "sinceHint": "Nejstarší zpráva této osoby v poště synchronizované do opendesk",
+    "sinceHint": "Nejstarší zpráva této osoby v poště synchronizované do PerfNext Desk",
     "other": "Další konverzace",
     "noOther": "V poště, ke které máte přístup, nejsou další konverzace s osobou {{name}}.",
     "showAll_one": "Zobrazit {{count}} konverzaci v sekci „Pošta“",
@@ -943,7 +943,7 @@
     "showAll_other": "Zobrazit všech {{count}} v sekci „Pošta“",
     "files": "Soubory od osoby {{name}}",
     "file": "Soubor",
-    "scope": "Počítá poštu synchronizovanou do opendesk, ke které máte přístup. Koš a spam se nezahrnují.",
+    "scope": "Počítá poštu synchronizovanou do PerfNext Desk, ke které máte přístup. Koš a spam se nezahrnují.",
     "error": "Konverzace této osoby se nenačetly."
   },
   "history": {
@@ -954,10 +954,10 @@
       "microsoft": "Outlook",
       "imap": "váš poštovní server"
     },
-    "coverage": "V opendesk",
-    "coverageSince": "Pošta od {{date}} je v opendesk. Starší pošta zůstává u poskytovatele {{provider}}.",
-    "coverageAll": "Veškerá pošta tohoto účtu je v opendesk, až do {{date}}.",
-    "coverageNone": "V opendesk zatím není žádná pošta z tohoto účtu.",
+    "coverage": "V PerfNext Desk",
+    "coverageSince": "Pošta od {{date}} je v PerfNext Desk. Starší pošta zůstává u poskytovatele {{provider}}.",
+    "coverageAll": "Veškerá pošta tohoto účtu je v PerfNext Desk, až do {{date}}.",
+    "coverageNone": "V PerfNext Desk zatím není žádná pošta z tohoto účtu.",
     "scope": "Jak daleko do minulosti",
     "scopeHint": "Nová pošta přichází i během importu.",
     "scopes": {

@@ -497,7 +497,7 @@ func Load() (*Config, error) {
 		S3SecretKey:        env("S3_SECRET_ACCESS_KEY", ""),
 		S3ForcePathStyle:   envBool("S3_FORCE_PATH_STYLE", false),
 		MailDriver:         env("MAIL_DRIVER", "log"),
-		MailFrom:           env("MAIL_FROM", "opendesk <notifications@localhost>"),
+		MailFrom:           env("MAIL_FROM", "PerfNext Desk <noreply@perfnext.com>"),
 		SMTPHost:           env("SMTP_HOST", ""),
 		SMTPPort:           envInt("SMTP_PORT", 587),
 		SMTPUsername:       env("SMTP_USERNAME", ""),

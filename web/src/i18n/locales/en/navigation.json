@@ -238,7 +238,7 @@
     "closeTicket": "Close",
     "markTicket": "Mark as {{status}}",
     "send": "Send",
-    "description": "Most things in opendesk work without a mouse.",
+    "description": "Most things in PerfNext Desk work without a mouse.",
     "draftWithOllie": "Draft a reply with Ollie, in the reply box"
   },
   "navigation": "Navigation"

@@ -48,7 +48,7 @@
   },
   "suspended": {
     "title": "This workspace is suspended",
-    "body": "An administrator of this opendesk instance suspended {{name}}. Its inbox, live chat and help center are paused, and nothing was deleted.",
+    "body": "An administrator of this PerfNext Desk instance suspended {{name}}. Its inbox, live chat and help center are paused, and nothing was deleted.",
     "contact": "Contact support to have it restored.",
     "open": "Open {{name}}",
     "signOut": "Sign out"
@@ -67,7 +67,10 @@
     "logoutAll": "Log out of all accounts"
   },
   "breadcrumb": "Breadcrumb",
-  "crumbs": { "more_one": "{{count}} more page in the path", "more_other": "{{count}} more pages in the path" },
+  "crumbs": {
+    "more_one": "{{count}} more page in the path",
+    "more_other": "{{count}} more pages in the path"
+  },
   "search": {
     "open": "Search and commands",
     "label": "Search"
@@ -84,7 +87,7 @@
       "title": "Get told about new tickets and replies.",
       "titleMail": "Get told about new mail and replies.",
       "titleBoth": "Get told about new tickets, mail and replies.",
-      "hint": "Allow notifications so they reach you while opendesk is in the background.",
+      "hint": "Allow notifications so they reach you while PerfNext Desk is in the background.",
       "allow": "Allow notifications",
       "later": "Not now"
     },
@@ -198,9 +201,9 @@
     "inBrowserBody": "Connecting opens this page in your browser, where you finish signing in to {{name}}. It shows up here when you're done.",
     "inBrowserOpened": "Opened in your browser. Finish there and it shows up here.",
     "continueInBrowser": "Continue in browser",
-    "updateReady": "opendesk {{version}} is ready.",
+    "updateReady": "PerfNext Desk {{version}} is ready.",
     "updateReadyHint": "Restart to update.",
-    "updateDownloading": "Downloading opendesk {{version}}",
+    "updateDownloading": "Downloading PerfNext Desk {{version}}",
     "updateDownloadingPlain": "Downloading an update",
     "updateRestart": "Restart",
     "updateNotes": "What's new",
@@ -209,10 +212,10 @@
   "accounts": {
     "ended": "Your session for {{email}} has ended. Add the account again to switch to it.",
     "addTitle": "Add an account",
-    "addSubtitle": "Sign in to another opendesk account. You stay signed in to {{email}}.",
-    "addSubtitleMany": "Sign in to another opendesk account. You stay signed in to your {{count}} accounts here.",
+    "addSubtitle": "Sign in to another PerfNext Desk account. You stay signed in to {{email}}.",
+    "addSubtitleMany": "Sign in to another PerfNext Desk account. You stay signed in to your {{count}} accounts here.",
     "back": "Back to {{name}}",
-    "backPlain": "Back to opendesk",
+    "backPlain": "Back to PerfNext Desk",
     "limit": "This browser is signed in to {{count}} accounts, the most it can hold. Log out of one to add another.",
     "switching": "Switching to {{email}}",
     "paletteSwitch": "Switch to {{workspace}} as {{email}}",

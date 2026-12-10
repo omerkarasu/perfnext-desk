@@ -4,7 +4,7 @@
   "instanceAdministration": "Instance administration",
   "signedOutHere": "Signed out here",
   "signedOutHereHint": "The API didn't confirm it. The session ends on its own within the hour.",
-  "logoLink": "opendesk admin overview",
+  "logoLink": "PerfNext Desk admin overview",
   "openApp": "Open the app",
   "signOut": "Sign out",
   "newVersion": "A new version of the panel is out. Reload to get it.",

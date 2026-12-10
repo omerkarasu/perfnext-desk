@@ -35,6 +35,7 @@ type Stub = Cmd & { q?: ArrayLike<unknown>[]; loaded?: boolean };
 
 declare global {
   interface Window {
+    perfnextDesk?: Stub;
     opendesk?: Stub;
   }
 }
@@ -47,7 +48,7 @@ function apiFor(origin: string) {
 }
 
 function boot() {
-  if (!script || window.opendesk?.loaded) return;
+  if (!script || window.perfnextDesk?.loaded || window.opendesk?.loaded) return;
   const key = script.dataset.key;
   if (!key) return;
   const base = (script.dataset.api || apiFor(new URL(script.src || location.href, location.href).origin)).replace(/\/+$/, "");
@@ -69,7 +70,8 @@ function start(key: string, base: string, fetcher: (u: string, i: RequestInit) =
   const c = new Controller({ base, key, fetcher, socketFactory });
   const get = () => c.store.get();
   const set = (p: Parameters<typeof c.store.set>[0]) => c.store.set(p);
-  const queued = Array.from(window.opendesk?.q ?? []);
+  const hideLauncher = script?.dataset.hideLauncher === "true" || script?.dataset.hideLauncher === "1";
+  const queued = Array.from([...(window.perfnextDesk?.q ?? []), ...(window.opendesk?.q ?? [])]);
 
   // Language: data-lang or opendesk("locale") first, then the workspace's fixed
   // language, then the browser, then the workspace default (both known once the
@@ -103,7 +105,7 @@ function start(key: string, base: string, fetcher: (u: string, i: RequestInit) =
   });
 
   // Wait briefly for the catalog so the first paint is already translated.
-  void Promise.race([firstLocale, new Promise((r) => setTimeout(r, 1200))]).then(() => render(<App c={c} />, mount));
+  void Promise.race([firstLocale, new Promise((r) => setTimeout(r, 1200))]).then(() => render(<App c={c} hideLauncher={hideLauncher} />, mount));
 
   const api: Stub = (cmd, ...args) => {
     switch (cmd) {
@@ -138,11 +140,13 @@ function start(key: string, base: string, fetcher: (u: string, i: RequestInit) =
         c.shutdown();
         render(null, mount);
         host.remove();
+        window.perfnextDesk = undefined;
         window.opendesk = undefined;
         break;
     }
   };
   api.loaded = true;
+  window.perfnextDesk = api;
   window.opendesk = api;
   // Identify before the first session so a known user never starts anonymous; the page's
   // ticket fields are there before the visitor can write.

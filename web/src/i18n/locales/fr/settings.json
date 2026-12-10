@@ -394,7 +394,10 @@
     "productMailHint": "Les comptes mail personnels des membres, synchronisés avec leurs boîtes.",
     "productPages": "Pages",
     "productPagesHint": "Les pages, bases de données et canevas de votre équipe, à part du wiki.",
-    "mailUnavailable": {"instance_disabled": "Mail est désactivé pour cette instance.", "plan": "Mail est inclus dans les offres Pro et Premium. Changez d’offre pour l’utiliser."},
+    "mailUnavailable": {
+      "instance_disabled": "Mail est désactivé pour cette instance.",
+      "plan": "Mail est inclus dans les offres Pro et Premium. Changez d’offre pour l’utiliser."
+    },
     "productKept": "Rien n’est supprimé",
     "productKeptHint": "Les tickets, les mails, les pages et les connexions sont conservés tant qu’un produit est désactivé. Les e-mails, appels et messages de chat reçus attendent et reprennent quand Tickets est réactivé.",
     "helpCenter": "Centre d’aide",
@@ -454,7 +457,7 @@
     "subjectNumberOff": "Les objets sont envoyés sans le numéro du ticket, et les réponses sont associées à leur ticket par le fil de discussion. Un e-mail qui ouvre la conversation, comme le premier d’un ticket ouvert par un agent, garde le numéro quand la boîte envoie d’une façon qui change l’identifiant de l’e-mail (Microsoft, certaines connexions Google, Amazon SES) : la réponse du client retrouve ainsi toujours son ticket.",
     "reports": "Rapports",
     "onlineTime": "Temps en ligne des agents",
-    "onlineTimeOn": "Enregistre le temps où chaque membre a opendesk ouvert avec le statut En ligne, pour Rapports → Agents. Désactivez-le là où son enregistrement demande le consentement de l’équipe ou l’accord d’un conseil d’entreprise.",
+    "onlineTimeOn": "Enregistre le temps où chaque membre a PerfNext Desk ouvert avec le statut En ligne, pour Rapports → Agents. Désactivez-le là où son enregistrement demande le consentement de l’équipe ou l’accord d’un conseil d’entreprise.",
     "onlineTimeOff": "Aucun temps en ligne n’est enregistré ni affiché dans les rapports. Enregistrer avec ce réglage désactivé supprime le temps en ligne enregistré jusqu’ici.",
     "teamMembers": "Compter une équipe par ses membres",
     "teamMembersOn": "Les chiffres d’une équipe dans les rapports comptent aussi les tickets assignés à ses responsables et à ses membres, et Rapports → Agents ne liste qu’eux, chacun avec tout son travail. Pour les équipes qui regroupent des personnes plutôt que de recevoir des tickets routés.",
@@ -590,7 +593,7 @@
       "digestAt": "Envoyer le récapitulatif à",
       "digestAtHint": "Dans votre fuseau horaire. Chaque espace de travail envoie son propre récapitulatif.",
       "timezone": "Fuseau horaire",
-      "limits": "Jamais plus de {{perHour}} e-mails par heure ou {{perDay}} par jour. Aucun e-mail n’est envoyé lorsque vous utilisez opendesk dans cet espace de travail, ni pour ce que vous avez lu dans l’application. Plusieurs notifications sont regroupées dans un e-mail.",
+      "limits": "Jamais plus de {{perHour}} e-mails par heure ou {{perDay}} par jour. Aucun e-mail n’est envoyé lorsque vous utilisez PerfNext Desk dans cet espace de travail, ni pour ce que vous avez lu dans l’application. Plusieurs notifications sont regroupées dans un e-mail.",
       "sentTo": "Envoyé à",
       "confirmed": "Confirmée",
       "notConfirmed": "Non confirmée",
@@ -652,8 +655,8 @@
       "alwaysOn": "Toujours activée dans l’application",
       "emailOffShort": "désactivés",
       "emailOff": "Les e-mails de notification sont désactivés. Choisissez une fréquence ci-dessus pour les réactiver. Vos choix ici sont conservés.",
-      "phoneHint": "Téléphone : l’application opendesk pour iPhone. Chaque téléphone peut aussi désactiver certains types dans les paramètres de l’application.",
-      "desktopHint": "Ordinateur : dans l’application opendesk pour ordinateur, ou dans ce navigateur une fois les notifications autorisées, lorsque opendesk est en arrière-plan ou fermé.",
+      "phoneHint": "Téléphone : l’application PerfNext Desk pour iPhone. Chaque téléphone peut aussi désactiver certains types dans les paramètres de l’application.",
+      "desktopHint": "Ordinateur : dans l’application PerfNext Desk pour ordinateur, ou dans ce navigateur une fois les notifications autorisées, lorsque PerfNext Desk est en arrière-plan ou fermé.",
       "urgent": "Urgente",
       "urgentHint": "Peut être envoyée par e-mail plus tôt, au plus toutes les {{gap}}"
     },
@@ -764,10 +767,10 @@
       "emailOffHint": "Tout reste visible dans l’application. Réactiver les e-mails les envoie immédiatement, à une fréquence limitée pour ne pas encombrer votre boîte de réception."
     },
     "desktop": {
-      "blocked": "Les notifications d’opendesk sont bloquées sur cet ordinateur. Autorisez-les dans les réglages du système : sur Mac, Réglages Système, Notifications, opendesk ; sur Windows, Paramètres, Système, Notifications.",
-      "blockedBrowser": "Les notifications d’opendesk sont bloquées dans ce navigateur. Autorisez-les dans les paramètres du site, à côté de la barre d’adresse.",
-      "ask": "opendesk n’a pas encore demandé à cet ordinateur l’autorisation d’afficher des notifications.",
-      "askBrowser": "opendesk n’a pas encore demandé à ce navigateur l’autorisation d’afficher des notifications.",
+      "blocked": "Les notifications d’PerfNext Desk sont bloquées sur cet ordinateur. Autorisez-les dans les réglages du système : sur Mac, Réglages Système, Notifications, PerfNext Desk ; sur Windows, Paramètres, Système, Notifications.",
+      "blockedBrowser": "Les notifications d’PerfNext Desk sont bloquées dans ce navigateur. Autorisez-les dans les paramètres du site, à côté de la barre d’adresse.",
+      "ask": "PerfNext Desk n’a pas encore demandé à cet ordinateur l’autorisation d’afficher des notifications.",
+      "askBrowser": "PerfNext Desk n’a pas encore demandé à ce navigateur l’autorisation d’afficher des notifications.",
       "allow": "Autoriser les notifications"
     }
   },

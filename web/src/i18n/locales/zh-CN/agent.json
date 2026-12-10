@@ -345,7 +345,7 @@
     "autoWarning": "这个工具会改动数据，且不经访客确认直接执行。",
     "addTitle": "连接 MCP 服务器",
     "editTitle": "编辑连接",
-    "addDescription": "通过 HTTPS 连接远程 MCP 服务器。opendesk 会列出它的工具，并在每次调用时附带访客身份。",
+    "addDescription": "通过 HTTPS 连接远程 MCP 服务器。PerfNext Desk 会列出它的工具，并在每次调用时附带访客身份。",
     "addSubmit": "连接",
     "addAndConnect": "添加并登录",
     "name": "名称",
@@ -397,8 +397,8 @@
       "destructiveNote": "无论策略如何，这次都会真实执行。"
     },
     "clients": {
-      "title": "把 AI 客户端连接到 opendesk",
-      "description": "opendesk 本身也是一个 MCP 服务器。Claude、Cursor、VS Code 或任何 MCP 客户端都能按 API 密钥的权限范围搜索工单、回复并更新工单。",
+      "title": "把 AI 客户端连接到 PerfNext Desk",
+      "description": "PerfNext Desk 本身也是一个 MCP 服务器。Claude、Cursor、VS Code 或任何 MCP 客户端都能按 API 密钥的权限范围搜索工单、回复并更新工单。",
       "keys": "创建 API 密钥",
       "docs": "设置指南",
       "scopes": "以 Authorization: Bearer 发送密钥。客户端获得的权限范围与密钥完全一致。"

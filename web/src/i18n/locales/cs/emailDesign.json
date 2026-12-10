@@ -45,7 +45,7 @@
     "footerHint": "Drobný text pod každým e-mailem, například adresa nebo odkaz na centrum nápovědy. Lze použít proměnné.",
     "footerPlaceholder": "Acme Inc, 1 Market Street, San Francisco",
     "customHtml": "HTML rozvržení",
-    "customHint": "Celé tělo e-mailu. opendesk vloží zprávu na místo {{content}}, podpis na místo {{signature}} a předchozí zprávy na místo {{history}}.",
+    "customHint": "Celé tělo e-mailu. PerfNext Desk vloží zprávu na místo {{content}}, podpis na místo {{signature}} a předchozí zprávy na místo {{history}}.",
     "history": "Předchozí zprávy",
     "historyHint": "Citují se pod každou odpovědí, aby zákazníci měli kontext. Poznámky se nikdy nezahrnují.",
     "historyNone": "Necitovat",

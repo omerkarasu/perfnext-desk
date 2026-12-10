@@ -6,7 +6,7 @@
   "actionsFor": "Aktionen für {{name}}",
   "empty": {
     "title": "Keine Test-Workspaces",
-    "hint": "Lege einen an, um opendesk mit realistischen Daten vorzuführen oder etwas auszuprobieren, ohne den Workspace eines Kunden anzufassen. Er wird an dem Tag gelöscht, den du wählst.",
+    "hint": "Lege einen an, um PerfNext Desk mit realistischen Daten vorzuführen oder etwas auszuprobieren, ohne den Workspace eines Kunden anzufassen. Er wird an dem Tag gelöscht, den du wählst.",
     "tipPassword": "Inhaber erhalten ein Testkonto mit einem ablaufenden Passwort",
     "tipCounts": "Test-Workspaces zählen nicht in der Übersicht"
   },

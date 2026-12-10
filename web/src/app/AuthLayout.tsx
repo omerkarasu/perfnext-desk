@@ -36,9 +36,7 @@ export function AuthLayout() {
         </div>
       </main>
       <footer className="relative flex h-12 items-center justify-center gap-4 text-xs text-fg-4">
-        <a href="https://opendesk.sh" className="hover:text-fg-2">opendesk.sh</a>
-        <a href="https://docs.opendesk.sh" className="hover:text-fg-2">{a("docs")}</a>
-        <a href="https://opendesk.sh/privacy" className="hover:text-fg-2">{a("privacy")}</a>
+        <a href="https://perfnext.com" target="_blank" rel="noreferrer" className="hover:text-fg-2">PerfNext</a>
       </footer>
     </div>
   );

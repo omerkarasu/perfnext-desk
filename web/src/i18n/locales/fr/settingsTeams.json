@@ -216,7 +216,7 @@
     "widgets_many": "{{count}} widgets",
     "helpOn": "Centre d’aide activé",
     "helpOff": "Centre d’aide désactivé",
-    "singleNote": "Vous avez une seule marque. Ajoutez-en une autre pour un second produit ; des sélecteurs de marque apparaîtront dans opendesk.",
+    "singleNote": "Vous avez une seule marque. Ajoutez-en une autre pour un second produit ; des sélecteurs de marque apparaîtront dans PerfNext Desk.",
     "name": "Nom",
     "namePlaceholder": "Pressroom",
     "nameRequired": "Donnez un nom à la marque.",

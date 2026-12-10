@@ -45,7 +45,7 @@
     "footerHint": "每封邮件下方的小字，比如你的地址或帮助中心链接。支持变量。",
     "footerPlaceholder": "Acme Inc, 1 Market Street, San Francisco",
     "customHtml": "版式 HTML",
-    "customHint": "整封邮件的正文。opendesk 会把消息放在你写 {{content}} 的位置，签名放在 {{signature}}，更早的消息放在 {{history}}。",
+    "customHint": "整封邮件的正文。PerfNext Desk 会把消息放在你写 {{content}} 的位置，签名放在 {{signature}}，更早的消息放在 {{history}}。",
     "history": "更早的消息",
     "historyHint": "引用在每条回复下方，让客户保留上下文。内部备注不会包含在内。",
     "historyNone": "不引用",

@@ -238,7 +238,7 @@
     "closeTicket": "Fermer",
     "markTicket": "Marquer comme {{status}}",
     "send": "Envoyer",
-    "description": "La plupart des actions dans opendesk sont accessibles sans souris.",
+    "description": "La plupart des actions dans PerfNext Desk sont accessibles sans souris.",
     "draftWithOllie": "Rédiger une réponse avec Ollie dans la zone de réponse"
   },
   "navigation": "Navigation"

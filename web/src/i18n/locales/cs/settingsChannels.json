@@ -72,7 +72,7 @@
     "disable": "Vypnout",
     "remove": "Odebrat",
     "connected": "Schránka připojena",
-    "connectedForward": "Připojeno. Dokončete nastavení přeposíláním pošty ze schránky do opendesk.",
+    "connectedForward": "Připojeno. Dokončete nastavení přeposíláním pošty ze schránky do PerfNext Desk.",
     "connectFailed": "Schránku se nepodařilo připojit.",
     "noTeam": "Žádný tým",
     "colAddress": "Adresa",
@@ -102,11 +102,11 @@
   },
   "actions": {
     "removeTitle": "Odebrat schránku?",
-    "removeBody": "Pošta zaslaná na {{email}} přestane přicházet do opendesk. Stávající tikety zůstanou zachovány.",
-    "removeBodyTickets_one": "Pošta zaslaná na {{email}} přestane přicházet do opendesk. Tiket, ze kterého se odpovídá touto adresou, zůstane zachován (otevřené: {{open}}), ale jeho odpovědi se již nebudou odesílat z adresy {{email}}.",
-    "removeBodyTickets_few": "Pošta zaslaná na {{email}} přestane přicházet do opendesk. Počet zachovaných tiketů, ze kterých se odpovídá touto adresou: {{count}} (otevřené: {{open}}). Jejich odpovědi se však již nebudou odesílat z adresy {{email}}.",
-    "removeBodyTickets_many": "Pošta zaslaná na {{email}} přestane přicházet do opendesk. Počet zachovaných tiketů, ze kterých se odpovídá touto adresou: {{count}} (otevřené: {{open}}). Jejich odpovědi se však již nebudou odesílat z adresy {{email}}.",
-    "removeBodyTickets_other": "Pošta zaslaná na {{email}} přestane přicházet do opendesk. Počet zachovaných tiketů, ze kterých se odpovídá touto adresou: {{count}} (otevřené: {{open}}). Jejich odpovědi se však již nebudou odesílat z adresy {{email}}.",
+    "removeBody": "Pošta zaslaná na {{email}} přestane přicházet do PerfNext Desk. Stávající tikety zůstanou zachovány.",
+    "removeBodyTickets_one": "Pošta zaslaná na {{email}} přestane přicházet do PerfNext Desk. Tiket, ze kterého se odpovídá touto adresou, zůstane zachován (otevřené: {{open}}), ale jeho odpovědi se již nebudou odesílat z adresy {{email}}.",
+    "removeBodyTickets_few": "Pošta zaslaná na {{email}} přestane přicházet do PerfNext Desk. Počet zachovaných tiketů, ze kterých se odpovídá touto adresou: {{count}} (otevřené: {{open}}). Jejich odpovědi se však již nebudou odesílat z adresy {{email}}.",
+    "removeBodyTickets_many": "Pošta zaslaná na {{email}} přestane přicházet do PerfNext Desk. Počet zachovaných tiketů, ze kterých se odpovídá touto adresou: {{count}} (otevřené: {{open}}). Jejich odpovědi se však již nebudou odesílat z adresy {{email}}.",
+    "removeBodyTickets_other": "Pošta zaslaná na {{email}} přestane přicházet do PerfNext Desk. Počet zachovaných tiketů, ze kterých se odpovídá touto adresou: {{count}} (otevřené: {{open}}). Jejich odpovědi se však již nebudou odesílat z adresy {{email}}.",
     "removeConfirm": "Odebrat",
     "removed": "Schránka odebrána",
     "testTitle": "Test připojení",
@@ -124,14 +124,14 @@
     "pill": "Nepřijímá poštu",
     "pillHint": "Příjem přes IMAP je v této instanci vypnutý. Přepněte schránku na přeposílání.",
     "offTitle": "Tato schránka nepřijímá poštu",
-    "offBody": "Příjem přes IMAP je v této instanci vypnutý, takže opendesk již nestahuje poštu z adresy {{email}}. Pro další příjem přepněte na přeposílání. Způsob odesílání odpovědí se nemění.",
+    "offBody": "Příjem přes IMAP je v této instanci vypnutý, takže PerfNext Desk již nestahuje poštu z adresy {{email}}. Pro další příjem přepněte na přeposílání. Způsob odesílání odpovědí se nemění.",
     "switch": "Přepnout na přeposílání",
     "confirmTitle": "Přepnout na přeposílání?",
-    "confirmBody": "opendesk se přestane přihlašovat k účtu {{email}} a stahovat poštu. Přidělí mu adresu pro přeposílání. Nová pošta začne přicházet po nastavení přeposílání. Způsob odesílání odpovědí se nemění.",
+    "confirmBody": "PerfNext Desk se přestane přihlašovat k účtu {{email}} a stahovat poštu. Přidělí mu adresu pro přeposílání. Nová pošta začne přicházet po nastavení přeposílání. Způsob odesílání odpovědí se nemění.",
     "switched": "Přepnuto na přeposílání. Nastavte je níže.",
     "title": "Příjem",
-    "imapHint": "opendesk se přihlašuje ke schránce a stahuje novou poštu. Přeposílání funguje bez přihlašování.",
-    "apiHint": "opendesk čte novou poštu přes službu {{provider}}. Přeposílání funguje i bez ní."
+    "imapHint": "PerfNext Desk se přihlašuje ke schránce a stahuje novou poštu. Přeposílání funguje bez přihlašování.",
+    "apiHint": "PerfNext Desk čte novou poštu přes službu {{provider}}. Přeposílání funguje i bez ní."
   },
   "sendingOff": {
     "pill": "Neodesílá poštu",
@@ -178,13 +178,13 @@
     "account": "Účet",
     "accountHint": "Připojeno přes službu {{provider}}. Pokud byl přístup odebrán nebo se změnilo heslo, připojte účet znovu.",
     "accountHintNoImap": "Připojeno přes službu {{provider}}. Opětovné připojení povolí pouze odesílání a pošta pak bude přicházet přeposíláním.",
-    "accountSendOnly": "Připojeno přes službu {{provider}} pouze pro odesílání. opendesk nemůže číst schránku. Pokud byl přístup odebrán, připojte účet znovu.",
+    "accountSendOnly": "Připojeno přes službu {{provider}} pouze pro odesílání. PerfNext Desk nemůže číst schránku. Pokud byl přístup odebrán, připojte účet znovu.",
     "accountDirect": "Čte doručenou poštu přímo přes službu {{provider}}. Nové e-maily se samy mění na tikety. Pokud byl přístup odebrán, připojte účet znovu.",
     "directTitle": "Číst doručenou poštu přímo",
     "directHint": "Nové e-maily se samy mění na tikety. Přeposílání není potřeba nastavovat. Pro udělení přístupu se přihlásíte přes službu {{provider}}.",
     "directButton": "Číst doručenou poštu přímo",
     "syncTitle": "Číst doručenou poštu přes IMAP",
-    "syncHint": "opendesk bude sám stahovat novou poštu z adresy {{email}} místo čekání na přeposlanou poštu. Schránka i její tikety zůstanou zachovány. Přihlášením přes službu {{provider}} povolíte čtení schránky.",
+    "syncHint": "PerfNext Desk bude sám stahovat novou poštu z adresy {{email}} místo čekání na přeposlanou poštu. Schránka i její tikety zůstanou zachovány. Přihlášením přes službu {{provider}} povolíte čtení schránky.",
     "syncButton": "Připojit službu {{provider}}",
     "reconnect": "Znovu připojit",
     "incoming": "Příchozí pošta (IMAP)",
@@ -200,7 +200,7 @@
       "providerBody": "Přímo z adresy {{email}} přes službu {{provider}}.",
       "with": "Přes službu {{provider}}",
       "connectTitle": "Odesílat přes službu {{provider}}",
-      "connectHint": "Odpovědi se odesílají přímo z adresy {{email}}. Připojením povolíte opendesk pouze odesílání z této adresy. Schránku nečte.",
+      "connectHint": "Odpovědi se odesílají přímo z adresy {{email}}. Připojením povolíte PerfNext Desk pouze odesílání z této adresy. Schránku nečte.",
       "connect": "Připojit službu {{provider}}"
     },
     "sending": "Název a adresy",
@@ -248,7 +248,7 @@
   },
   "new": {
     "title": "Přidat schránku",
-    "description": "Zvolte, jak bude pošta přicházet do opendesk. Podrobnosti můžete později změnit.",
+    "description": "Zvolte, jak bude pošta přicházet do PerfNext Desk. Podrobnosti můžete později změnit.",
     "limitTitle": "Dosáhli jste limitu tarifu Zdarma",
     "upgrade": "Přejít na Pro"
   },
@@ -275,7 +275,7 @@
     "senderName": "Jméno odesílatele",
     "senderNameHint": "Vyplní {mailbox} ve jménu v poli „Od“. Prázdná hodnota použije název.",
     "senderPlaceholder": "Podpora firmy",
-    "oauthNote": "Přejdete do služby {{provider}}, kde povolíte přístup, a pak se vrátíte sem. opendesk čte a odesílá poštu pouze pro tuto adresu. Připojení můžete kdykoli zrušit.",
+    "oauthNote": "Přejdete do služby {{provider}}, kde povolíte přístup, a pak se vrátíte sem. PerfNext Desk čte a odesílá poštu pouze pro tuto adresu. Připojení můžete kdykoli zrušit.",
     "incoming": "Příchozí pošta (IMAP)",
     "outgoing": "Odchozí pošta (SMTP)",
     "sameCredentials": "Použít stejné uživatelské jméno a heslo jako pro IMAP",
@@ -332,14 +332,14 @@
       "outlookCom": "Otevřít nastavení přeposílání v Outlook.com"
     },
     "help": "Průvodce služby {{provider}}",
-    "docs": "Úplný průvodce v dokumentaci opendesk",
+    "docs": "Úplný průvodce v dokumentaci PerfNext Desk",
     "sendTest": "Napsat zkušební e-mail",
-    "testSubject": "Testování opendesk",
+    "testSubject": "Testování PerfNext Desk",
     "steps": {
       "gmail": {
         "s1": "Přihlaste se v Gmailu touto adresou a otevřete nastavení <b>„Přeposílání a protokol POP/IMAP“</b>.",
         "s2": "Zvolte <b>„Přidat adresu pro přeposílání“</b> a vložte výše uvedenou adresu.",
-        "s3": "Gmail odešle potvrzovací e-mail. Do opendesk dorazí jako tiket: otevřete jej a klikněte na odkaz nebo zkopírujte kód do Gmailu.",
+        "s3": "Gmail odešle potvrzovací e-mail. Do PerfNext Desk dorazí jako tiket: otevřete jej a klikněte na odkaz nebo zkopírujte kód do Gmailu.",
         "s4": "Vraťte se do Gmailu, vyberte <b>„Přeposílat kopii příchozí pošty na adresu“</b>, zvolte novou adresu a uložte změny."
       },
       "workspace": {
@@ -424,18 +424,18 @@
       "noneForward": "Nepodařilo se zjistit, kdo zajišťuje poštu pro doménu {{domain}}. Přeposílání funguje s každým poskytovatelem."
     },
     "detectFailed": "Nepodařilo se zjistit údaje o doméně {{domain}}. Způsob připojení přesto můžete zvolit.",
-    "howTitle": "Jak má pošta přicházet do opendesk?",
+    "howTitle": "Jak má pošta přicházet do PerfNext Desk?",
     "forwardingOnly": "Pošta přichází přeposíláním",
-    "forwardingOnlyBody": "Poštu z adresy {{email}} přeposíláte na soukromou adresu přidělenou opendesk. Funguje s každým poskytovatelem a opendesk nikdy nečte schránku.",
+    "forwardingOnlyBody": "Poštu z adresy {{email}} přeposíláte na soukromou adresu přidělenou PerfNext Desk. Funguje s každým poskytovatelem a PerfNext Desk nikdy nečte schránku.",
     "anotherWay": "Zvolit jiný způsob",
     "suggestedWays": "Zobrazit navržené způsoby",
     "recommended": "Doporučeno",
     "advanced": "Pokročilé",
     "method": {
       "google": "Přijímat synchronizací schránky (IMAP)",
-      "googleBody": "Přihlaste se přes Google. opendesk stahuje novou poštu přes IMAP a odpovídá z vaší adresy.",
+      "googleBody": "Přihlaste se přes Google. PerfNext Desk stahuje novou poštu přes IMAP a odpovídá z vaší adresy.",
       "microsoft": "Přijímat synchronizací schránky (IMAP)",
-      "microsoftBody": "Přihlaste se přes Microsoft. opendesk stahuje novou poštu přes IMAP a odpovídá z vaší adresy.",
+      "microsoftBody": "Přihlaste se přes Microsoft. PerfNext Desk stahuje novou poštu přes IMAP a odpovídá z vaší adresy.",
       "google_api": "Číst doručenou poštu přímo",
       "google_apiBody": "Přihlaste se přes Google. Nové e-maily se samy mění na tikety. Přeposílání není potřeba nastavovat.",
       "microsoft_api": "Číst doručenou poštu přímo",
@@ -444,16 +444,16 @@
       "app_passwordBody": "Ve službě {{host}} vytvořte heslo aplikace a vložte je sem. Servery jsou již přednastavené.",
       "password": "Heslo k e-mailu",
       "passwordBody": "Přihlaste se heslem ke schránce. Servery jsou již přednastavené.",
-      "forwarding": "Přeposílat poštu do opendesk",
-      "forwardingBody": "Přeposílejte poštu na adresu přidělenou opendesk. Funguje s každým poskytovatelem a opendesk nikdy nečte schránku.",
+      "forwarding": "Přeposílat poštu do PerfNext Desk",
+      "forwardingBody": "Přeposílejte poštu na adresu přidělenou PerfNext Desk. Funguje s každým poskytovatelem a PerfNext Desk nikdy nečte schránku.",
       "imap": "Jiné připojení IMAP a SMTP",
       "imapBody": "Zadejte nastavení serveru ručně."
     },
     "microsoftNoPassword": "Microsoft vypnul přihlašování heslem přes IMAP, takže bez přihlášení přes Microsoft tato schránka přijímá poštu přeposíláním.",
-    "protonNoImap": "Proton Mail nabízí IMAP pouze prostřednictvím aplikace Proton Mail Bridge na vašem počítači, ke které se opendesk nemůže připojit. Místo toho přeposílejte poštu z Protonu (přeposílání je dostupné v placených tarifech Protonu).",
+    "protonNoImap": "Proton Mail nabízí IMAP pouze prostřednictvím aplikace Proton Mail Bridge na vašem počítači, ke které se PerfNext Desk nemůže připojit. Místo toho přeposílejte poštu z Protonu (přeposílání je dostupné v placených tarifech Protonu).",
     "notConfigured": {
       "title": "Přihlášení přes službu {{provider}} není na tomto serveru nastavené",
-      "body": "Připojení schránek pomocí přihlášení přes službu {{provider}} vyžaduje klienta OAuth. Přidejte tyto hodnoty do prostředí opendesk a restartujte jej:",
+      "body": "Připojení schránek pomocí přihlášení přes službu {{provider}} vyžaduje klienta OAuth. Přidejte tyto hodnoty do prostředí PerfNext Desk a restartujte jej:",
       "docs": "Průvodce nastavením",
       "alternatives": "Níže uvedené způsoby žádné nastavení nevyžadují."
     },
@@ -472,22 +472,22 @@
     "zohoTwoFactor": "Máte zapnuté dvoufaktorové ověřování? Zoho vyžaduje místo vašeho hesla heslo aplikace.",
     "checking": "Ověřování přihlášení ke službě {{host}}",
     "checkingGeneric": "Ověřování přihlášení k serveru",
-    "verifiedNote": "Než opendesk cokoli uloží, přihlásí se k oběma serverům.",
+    "verifiedNote": "Než PerfNext Desk cokoli uloží, přihlásí se k oběma serverům.",
     "addressing": "Tým, značka a jméno v poli „Od“",
     "addressingHint": "Nepovinné. Později můžete změnit.",
     "sending": "Způsob odesílání odpovědí",
     "send": {
       "google": "Připojit Google",
-      "googleBody": "Odpovědi se odesílají přímo z adresy {{email}}. Tím povolíte opendesk pouze odesílání z této adresy. Schránku nečte.",
+      "googleBody": "Odpovědi se odesílají přímo z adresy {{email}}. Tím povolíte PerfNext Desk pouze odesílání z této adresy. Schránku nečte.",
       "microsoft": "Připojit Microsoft",
-      "microsoftBody": "Odpovědi se odesílají přímo z adresy {{email}}. Tím povolíte opendesk pouze odesílání z této adresy. Schránku nečte.",
+      "microsoftBody": "Odpovědi se odesílají přímo z adresy {{email}}. Tím povolíte PerfNext Desk pouze odesílání z této adresy. Schránku nečte.",
       "smtp": "Váš server SMTP",
       "smtpBody": "Odpovědi se odesílají z adresy {{email}} přes váš poštovní server nebo službu pro odesílání, například Resend či Postmark.",
-      "system": "Přes opendesk",
+      "system": "Přes PerfNext Desk",
       "systemBody": "Z adresy {{sender}} s názvem vaší schránky. Odpovědi zákazníků se vracejí na {{email}}."
     },
-    "sendOnlyNote": "Přejdete do služby {{provider}}, kde povolíte odesílání, a poté se vrátíte k nastavení přeposílání. opendesk žádá pouze o oprávnění odesílat.",
-    "sendSystem": "Přes opendesk",
+    "sendOnlyNote": "Přejdete do služby {{provider}}, kde povolíte odesílání, a poté se vrátíte k nastavení přeposílání. PerfNext Desk žádá pouze o oprávnění odesílat.",
+    "sendSystem": "Přes PerfNext Desk",
     "sendSystemBody": "Z adresy {{sender}} s názvem vaší schránky. Odpovědi zákazníka se vracejí na {{email}}.",
     "sendSmtp": "Přes váš server SMTP",
     "sendSmtpBody": "Přímo z adresy {{email}}.",
@@ -509,9 +509,9 @@
       "s1Already": "Už je zapnuté? Pokračujte dál.",
       "s1Next": "Pokračovat po zapnutí",
       "s2Title": "Vytvořit heslo aplikace",
-      "s2Sub": "Heslo o 16 písmenech, které Google vytvoří pro jednu aplikaci. opendesk je ukládá zašifrované.",
+      "s2Sub": "Heslo o 16 písmenech, které Google vytvoří pro jednu aplikaci. PerfNext Desk je ukládá zašifrované.",
       "s2a": "Otevřete stránku hesel aplikací. Google vás může požádat o opětovné přihlášení.",
-      "s2b": "Jako název aplikace zadejte <b>opendesk</b> a zvolte <b>„Vytvořit“</b>.",
+      "s2b": "Jako název aplikace zadejte <b>PerfNext Desk</b> a zvolte <b>„Vytvořit“</b>.",
       "s2c": "Zkopírujte zobrazených 16 písmen. Na mezerách nezáleží.",
       "s2Open": "Otevřít hesla aplikací",
       "s2Note": "Stránka hesel aplikací chybí? Dvoufázové ověření je stále vypnuté nebo administrátor Google Workspace zakázal hesla aplikací pro vaši organizaci. Požádejte jej o povolení hesel aplikací pro váš účet.",
@@ -525,37 +525,37 @@
       "title": "Vytvořit heslo aplikace",
       "yahoo": {
         "s1": "Přihlaste se do Yahoo a otevřete <b>„Zabezpečení účtu“</b>.",
-        "s2": "Zvolte <b>„Vygenerovat heslo aplikace“</b>, pojmenujte je <b>opendesk</b> a zvolte <b>„Vygenerovat heslo“</b>.",
+        "s2": "Zvolte <b>„Vygenerovat heslo aplikace“</b>, pojmenujte je <b>PerfNext Desk</b> a zvolte <b>„Vygenerovat heslo“</b>.",
         "s3": "Zkopírujte heslo a vložte je níže.",
         "open": "Otevřít zabezpečení účtu Yahoo"
       },
       "aol": {
         "s1": "Přihlaste se do AOL a otevřete <b>„Zabezpečení účtu“</b>.",
-        "s2": "Zvolte <b>„Vygenerovat heslo aplikace“</b>, pojmenujte je <b>opendesk</b> a zvolte <b>„Vygenerovat heslo“</b>.",
+        "s2": "Zvolte <b>„Vygenerovat heslo aplikace“</b>, pojmenujte je <b>PerfNext Desk</b> a zvolte <b>„Vygenerovat heslo“</b>.",
         "s3": "Zkopírujte heslo a vložte je níže.",
         "open": "Otevřít zabezpečení účtu AOL"
       },
       "icloud": {
         "s1": "Přihlaste se na account.apple.com a otevřete <b>„Přihlášení a zabezpečení“</b>. Dvoufaktorové ověřování musí být zapnuté.",
-        "s2": "Zvolte <b>„Hesla pro konkrétní aplikace“</b> a přidejte heslo s názvem <b>opendesk</b>.",
+        "s2": "Zvolte <b>„Hesla pro konkrétní aplikace“</b> a přidejte heslo s názvem <b>PerfNext Desk</b>.",
         "s3": "Zkopírujte heslo a vložte je níže. Adresa musí být vaše adresa iCloud, nikoli alias.",
         "open": "Otevřít účet Apple"
       },
       "fastmail": {
         "s1": "Ve Fastmailu otevřete <b>„Nastavení“</b>, <b>„Soukromí a zabezpečení“</b> a poté <b>„Správa hesel aplikací“</b>.",
-        "s2": "Vytvořte heslo s názvem <b>opendesk</b> a přístupem k IMAP a SMTP.",
+        "s2": "Vytvořte heslo s názvem <b>PerfNext Desk</b> a přístupem k IMAP a SMTP.",
         "s3": "Zkopírujte heslo a vložte je níže.",
         "open": "Otevřít hesla aplikací Fastmail"
       },
       "zoho": {
         "s1": "V Zoho Accounts otevřete <b>„Zabezpečení“</b> a poté <b>„Hesla aplikací“</b>.",
-        "s2": "Vygenerujte heslo s názvem <b>opendesk</b>.",
+        "s2": "Vygenerujte heslo s názvem <b>PerfNext Desk</b>.",
         "s3": "Zkopírujte je a vložte níže. Také ověřte, že je v nastavení Zoho Mail v části „Poštovní účty“ zapnutý přístup IMAP.",
         "open": "Otevřít hesla aplikací Zoho"
       },
       "yandex": {
         "s1": "Otevřete Yandex ID, poté <b>„Zabezpečení“</b> a <b>„Hesla aplikací“</b>.",
-        "s2": "Vytvořte heslo pro <b>„Poštu“</b> s názvem <b>opendesk</b>.",
+        "s2": "Vytvořte heslo pro <b>„Poštu“</b> s názvem <b>PerfNext Desk</b>.",
         "s3": "Zkopírujte je a vložte níže. Také povolte IMAP v nastavení Yandex Mail v části „E-mailoví klienti“.",
         "open": "Otevřít hesla aplikací Yandex"
       }
@@ -568,15 +568,15 @@
       "sendsWith": "Odesílá přes službu {{provider}}",
       "direct": "Čte doručenou poštu přímo přes službu {{provider}}"
     },
-    "forwardingIntro": "Získáte soukromou adresu pro přeposílání pošty z této schránky. opendesk uvidí pouze poštu, kterou přepošlete.",
-    "directNote": "opendesk čte novou doručenou poštu přes službu {{provider}} a odpovídá z vaší adresy. Nové e-maily se samy mění na tikety. Přeposílání není potřeba nastavovat."
+    "forwardingIntro": "Získáte soukromou adresu pro přeposílání pošty z této schránky. PerfNext Desk uvidí pouze poštu, kterou přepošlete.",
+    "directNote": "PerfNext Desk čte novou doručenou poštu přes službu {{provider}} a odpovídá z vaší adresy. Nové e-maily se samy mění na tikety. Přeposílání není potřeba nastavovat."
   },
   "provider": {
     "title": "V aplikaci {{app}}",
     "replies": "Odpovědi se v aplikaci {{app}} zobrazují ve stejné konverzaci jako e-mail zákazníka a také v odeslané poště.",
     "markRead": "Označit e-maily v aplikaci {{app}} jako přečtené, jakmile se změní na tikety",
     "archive": "Archivovat v aplikaci {{app}} po vyřešení tiketu",
-    "label": "Označit e-maily v aplikaci {{app}} štítkem „opendesk“",
+    "label": "Označit e-maily v aplikaci {{app}} štítkem „PerfNext Desk“",
     "labelOutlook": "Outlook jej zobrazuje jako kategorii."
   },
   "supportChannels": {
@@ -586,12 +586,12 @@
     "linkError": "Nepodařilo se vytvořit kód pro propojení.",
     "link": {
       "title": "Propojit váš chatový účet",
-      "description": "Ze svého chatového účtu pošlete botovi tento kód: ve Slacku /opendesk link {{code}}, v Discordu a Telegramu /link {{code}}. Kód je jednorázový a platí 10 minut.",
+      "description": "Ze svého chatového účtu pošlete botovi tento kód: ve Slacku /PerfNext Desk link {{code}}, v Discordu a Telegramu /link {{code}}. Kód je jednorázový a platí 10 minut.",
       "done": "Hotovo"
     },
     "connections": {
       "title": "Připojení",
-      "description": "Přihlašovací údaje botů se ukládají šifrovaně. Discord a Telegram za vás nastaví opendesk. Slack vyžaduje několik kroků ve vlastním nastavení.",
+      "description": "Přihlašovací údaje botů se ukládají šifrovaně. Discord a Telegram za vás nastaví PerfNext Desk. Slack vyžaduje několik kroků ve vlastním nastavení.",
       "webhook": "Adresa pro události"
     },
     "delivery": {
@@ -754,24 +754,24 @@
     "provider": {
       "slack": {
         "description": "Zrcadlete e-mailové tikety do vláken ve Slacku a vyřizujte je pomocí konverzace s Olliem.",
-        "setup": "Vytvořte aplikaci pro Slack s oprávněními bota chat:write, app_mentions:read, channels:read, groups:read, channels:history, groups:history a files:read, nainstalujte ji a pak vložte token bota a podpisový tajný klíč. Po připojení opendesk zobrazí kroky, kterými nastavení ve Slacku dokončíte.",
+        "setup": "Vytvořte aplikaci pro Slack s oprávněními bota chat:write, app_mentions:read, channels:read, groups:read, channels:history, groups:history a files:read, nainstalujte ji a pak vložte token bota a podpisový tajný klíč. Po připojení PerfNext Desk zobrazí kroky, kterými nastavení ve Slacku dokončíte.",
         "steps": [
           "V aplikaci pro Slack otevřete „Event Subscriptions“, zapněte odběr událostí a vložte výše uvedenou adresu do pole „Request URL“.",
           "V části „Subscribe to bot events“ přidejte app_mention, message.channels a message.groups a poté nastavení uložte.",
           "Otevřete „Interactivity & Shortcuts“, zapněte interaktivitu a do pole „Request URL“ vložte stejnou adresu.",
-          "Otevřete „Slash Commands“, vytvořte příkaz /opendesk a do pole „Request URL“ vložte stejnou adresu.",
+          "Otevřete „Slash Commands“, vytvořte příkaz /PerfNext Desk a do pole „Request URL“ vložte stejnou adresu.",
           "Pozvěte bota do každého kanálu, kam směrujete tikety: /invite @your-bot."
         ],
         "noChannels": "Bot zatím není v žádném kanálu. Ve Slacku ho pozvěte příkazem /invite @your-bot a poté obnovte seznam."
       },
       "discord": {
         "description": "Zrcadlete e-mailové tikety do vláken v Discordu a vyřizujte je pomocí konverzace s Olliem.",
-        "setup": "Vytvořte bota pro Discord, zapněte mu oprávnění „Message Content“ a zkopírujte jeho token a veřejný klíč. opendesk vyhledá jeho servery a zaregistruje koncový bod pro interakce a příkazy.",
+        "setup": "Vytvořte bota pro Discord, zapněte mu oprávnění „Message Content“ a zkopírujte jeho token a veřejný klíč. PerfNext Desk vyhledá jeho servery a zaregistruje koncový bod pro interakce a příkazy.",
         "noChannels": "Nebyly nalezeny žádné textové kanály. Povolte botovi přístup k textovému kanálu na tomto serveru a poté obnovte seznam."
       },
       "telegram": {
         "description": "Zrcadlete e-mailové tikety do témat fóra v Telegramu a vyřizujte je pomocí konverzace s Olliem.",
-        "setup": "Pomocí BotFather vytvořte bota, vypněte mu režim soukromí (/setprivacy) a vložte jeho token. opendesk nastaví webhook. Poté bota nastavte jako administrátora skupiny s fórem.",
+        "setup": "Pomocí BotFather vytvořte bota, vypněte mu režim soukromí (/setprivacy) a vložte jeho token. PerfNext Desk nastaví webhook. Poté bota nastavte jako administrátora skupiny s fórem.",
         "noChannels": "Zatím žádné skupiny s fórem. Nastavte bota jako administrátora skupiny se zapnutými tématy nebo pošlete zprávu do skupiny, ve které už je, a poté obnovte seznam."
       },
       "google_chat": {
@@ -780,18 +780,18 @@
         "steps": [
           "V Google Cloud Console zapněte Google Chat API a pro projekt tohoto účtu služby nastavte standardní aplikaci Chat, nikoli doplněk Google Workspace.",
           "Jako adresu URL připojení a cílovou skupinu ověřování nastavte výše uvedenou adresu webhooku. Jako cílovou skupinu ověřování zvolte „HTTP endpoint URL“.",
-          "Přidejte příkaz /opendesk a přihlaste aplikaci k odběru událostí o zprávách, úpravách a smazání zpráv, kliknutích na karty a přidání a odebrání aplikace.",
+          "Přidejte příkaz /PerfNext Desk a přihlaste aplikaci k odběru událostí o zprávách, úpravách a smazání zpráv, kliknutích na karty a přidání a odebrání aplikace.",
           "Přidejte aplikaci Chat do každého prostoru, kam chcete směrovat tikety, a poté obnovte seznam prostorů."
         ],
         "noChannels": "Nejsou dostupné žádné prostory. Přidejte aplikaci Chat do pojmenovaného prostoru a poté obnovte seznam."
       },
       "mattermost": {
         "description": "Zrcadlete e-mailové tikety do vláken v Mattermostu a vyřizujte je pomocí konverzace s Olliem.",
-        "setup": "V Mattermostu vytvořte účet bota v části „Integrations“, „Bot Accounts“, zkopírujte jeho přístupový token a vložte ho spolu s adresou serveru. opendesk vyhledá týmy, ve kterých bot je. Přidejte bota do kanálů, kam mají chodit tikety.",
+        "setup": "V Mattermostu vytvořte účet bota v části „Integrations“, „Bot Accounts“, zkopírujte jeho přístupový token a vložte ho spolu s adresou serveru. PerfNext Desk vyhledá týmy, ve kterých bot je. Přidejte bota do kanálů, kam mají chodit tikety.",
         "steps": [
           "V Mattermostu přidejte bota do týmu a do každého kanálu, kam směrujete tikety.",
           "Komunikujte s botem ve vlákně tiketu: zmínkou oslovíte Ollieho, případně začněte zprávu příkazem !reply, !note, !assign, !status nebo !priority.",
-          "Tlačítka ve zprávě tiketu volají opendesk z vašeho serveru Mattermost. Pokud opendesk běží na privátní adrese, povolte ji v části „System Console“, „Developer“, „Allow untrusted internal connections“."
+          "Tlačítka ve zprávě tiketu volají PerfNext Desk z vašeho serveru Mattermost. Pokud PerfNext Desk běží na privátní adrese, povolte ji v části „System Console“, „Developer“, „Allow untrusted internal connections“."
         ],
         "noChannels": "Bot zatím není v žádném kanálu. Přidejte ho do kanálu v Mattermostu a poté obnovte seznam.",
         "findAccounts": "Najít týmy",
@@ -856,7 +856,7 @@
       "notes": "Zahrnout interní poznámky",
       "notesHint": "Ve výchozím nastavení vypnuto. Po zapnutí se poznámky zveřejňují v tomto kanálu a Ollie je tam může používat v odpovědích.",
       "messageLimit": "Délka zprávy",
-      "messageLimitHint": "Delší zprávy se zkrátí a doplní odkazem „Zobrazit v opendesk“. Poskytovatelé mohou uplatňovat nižší limit.",
+      "messageLimitHint": "Delší zprávy se zkrátí a doplní odkazem „Zobrazit v PerfNext Desk“. Poskytovatelé mohou uplatňovat nižší limit.",
       "messageLimitValue": "Počet znaků: {{count}}",
       "submit": "Přidat cíl",
       "cancel": "Zrušit",
@@ -983,15 +983,15 @@
       "waiting": "Čeká na první hovor"
     },
     "healthCode": {
-      "receiving": "Hovory se odesílají do opendesk.",
-      "webhook_missing": "Telefonní systém neodesílá hovory do opendesk. Otestujte připojení, aby se znovu nastavilo.",
+      "receiving": "Hovory se odesílají do PerfNext Desk.",
+      "webhook_missing": "Telefonní systém neodesílá hovory do PerfNext Desk. Otestujte připojení, aby se znovu nastavilo.",
       "credentials_refused": "Telefonní systém odmítl přihlašovací údaje. Nahraďte je funkčními.",
       "provider_unreachable": "Nepodařilo se spojit s telefonním systémem. Zkuste to za chvíli znovu.",
       "webhookManual": "Zatím nepřišel žádný hovor. V systému {{name}} přidejte níže uvedenou adresu webhooku a poté uskutečněte zkušební hovor."
     },
     "lastEvent": "Poslední událost hovoru: {{when}}",
     "noEventYet": "Zatím žádný hovor. Hovory se v tiketech zobrazí hned, jak začnou vyzvánět.",
-    "webhook": "Adresa webhooku, kterou opendesk zaregistroval ve vašem účtu",
+    "webhook": "Adresa webhooku, kterou PerfNext Desk zaregistroval ve vašem účtu",
     "rotate": {
       "label": "Vyměnit přihlašovací údaje pro systém {{name}}",
       "title": "Vyměnit přihlašovací údaje pro systém {{name}}",
@@ -1000,7 +1000,7 @@
     },
     "disconnectLabel": "Odpojit {{name}}",
     "disconnectTitle": "Odpojit telefonní systém?",
-    "disconnectBody": "opendesk odebere svůj webhook ze systému {{name}} a přestane zaznamenávat nové hovory. Hovory již zaznamenané v tiketech zůstanou.",
+    "disconnectBody": "PerfNext Desk odebere svůj webhook ze systému {{name}} a přestane zaznamenávat nové hovory. Hovory již zaznamenané v tiketech zůstanou.",
     "disconnect": "Odpojit",
     "disconnected": "Telefonní systém byl odpojen.",
     "disconnectError": "Nepodařilo se odpojit telefonní systém.",
@@ -1018,7 +1018,7 @@
       "assignHint": "Nepřiřazený tiket se přiřadí kolegovi, který hovor přijal. Kolegové se párují podle e-mailu.",
       "cards": "Zobrazovat volajícího v Aircallu",
       "cardsHint": "Během vyzvánění Aircall zobrazí volajícího, tiket, ke kterému se hovor přiřadí, a poslední tikety volajícího.",
-      "dial": "Volat z opendesk",
+      "dial": "Volat z PerfNext Desk",
       "dialHint": "Telefonní čísla u kontaktů a tiketů otevřou vaši telefonní aplikaci. Chcete-li volat přes aplikaci {{name}}, nastavte ji jako výchozí pro telefonní odkazy."
     },
     "automations": {
@@ -1051,17 +1051,17 @@
     },
     "connect": {
       "title": "Připojit {{name}}",
-      "aircallSetup": "V Aircallu otevřete „Integrations & API“, poté „API keys“ a vytvořte klíč. Sem vložte jeho ID API a token: opendesk ve vašem účtu zaregistruje vlastní webhook a ostatní ponechá beze změny.",
+      "aircallSetup": "V Aircallu otevřete „Integrations & API“, poté „API keys“ a vytvořte klíč. Sem vložte jeho ID API a token: PerfNext Desk ve vašem účtu zaregistruje vlastní webhook a ostatní ponechá beze změny.",
       "cancel": "Zrušit",
       "submit": "Připojit",
       "connected": "Připojení {{name}} bylo navázáno.",
       "error": "Nepodařilo se připojit {{name}}.",
-      "voysSetup": "Ve Voys Freedom otevřete osobní nastavení a zkopírujte svůj token API. Použijte token administrátora s přístupem k nahrávkám hovorů, aby se přenášely i přepisy a shrnutí. Poté do Voys přidáte adresu webhooku opendesk."
+      "voysSetup": "Ve Voys Freedom otevřete osobní nastavení a zkopírujte svůj token API. Použijte token administrátora s přístupem k nahrávkám hovorů, aby se přenášely i přepisy a shrnutí. Poté do Voys přidáte adresu webhooku PerfNext Desk."
     },
     "webhookManual": "Adresa webhooku, kterou je třeba v systému {{name}} přidat jako oznámení o hovoru",
-    "disconnectBodyManual": "opendesk přestane zaznamenávat nové hovory ze systému {{name}}. Odeberte také oznámení o hovoru v systému {{name}}. Hovory již zaznamenané v tiketech zůstanou.",
+    "disconnectBodyManual": "PerfNext Desk přestane zaznamenávat nové hovory ze systému {{name}}. Odeberte také oznámení o hovoru v systému {{name}}. Hovory již zaznamenané v tiketech zůstanou.",
     "hook": {
-      "title": "Přidat opendesk do systému {{name}}",
+      "title": "Přidat PerfNext Desk do systému {{name}}",
       "description": "Jakmile tuto adresu přidáte jako oznámení o hovoru, systém {{name}} na ni začne odesílat hovory.",
       "done": "Hotovo",
       "rotate": "Vytvořit novou adresu",
@@ -1072,7 +1072,7 @@
     },
     "voys": {
       "step1": "Ve Voys Freedom otevřete „Integratie“, poté „Gespreksnotificaties“ a klikněte na „Toevoegen“.",
-      "step2": "Zadejte popis, například opendesk, a jako službu zvolte „Custom“.",
+      "step2": "Zadejte popis, například PerfNext Desk, a jako službu zvolte „Custom“.",
       "step3": "Vložte adresu webhooku do pole „Web hook URL“.",
       "step4": "Zaškrtněte události shrnutí a přepisu (vyžadují Voys Intelligence) a poté klikněte na „Opslaan“.",
       "step5": "Uskutečněte zkušební hovor: jakmile dorazí, u připojení se zobrazí stav „Přijímá hovory“."
@@ -1080,7 +1080,7 @@
   },
   "folders": {
     "title": "Složky",
-    "description": "opendesk načítá poštu z těchto složek na vašem serveru IMAP. Vyberte složky, do kterých pravidla serveru ukládají poštu pro podporu, například poštu na alias. Zpráva ve více vybraných složkách se do tiketu vloží jen jednou.",
+    "description": "PerfNext Desk načítá poštu z těchto složek na vašem serveru IMAP. Vyberte složky, do kterých pravidla serveru ukládají poštu pro podporu, například poštu na alias. Zpráva ve více vybraných složkách se do tiketu vloží jen jednou.",
     "inbox": "Doručená pošta",
     "choose": "Vybrat složky",
     "done": "Hotovo",

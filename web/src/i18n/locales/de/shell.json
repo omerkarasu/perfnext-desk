@@ -48,7 +48,7 @@
   },
   "suspended": {
     "title": "Dieser Workspace ist gesperrt",
-    "body": "Ein Admin dieser opendesk-Instanz hat {{name}} gesperrt. Posteingang, Live-Chat und Hilfecenter sind pausiert, gelöscht wurde nichts.",
+    "body": "Ein Admin dieser PerfNext Desk-Instanz hat {{name}} gesperrt. Posteingang, Live-Chat und Hilfecenter sind pausiert, gelöscht wurde nichts.",
     "contact": "Wende dich an den Support, um ihn wiederherstellen zu lassen.",
     "open": "{{name}} öffnen",
     "signOut": "Abmelden"
@@ -67,7 +67,10 @@
     "logoutAll": "Von allen Konten abmelden"
   },
   "breadcrumb": "Brotkrumennavigation",
-  "crumbs": { "more_one": "{{count}} weitere Seite im Pfad", "more_other": "{{count}} weitere Seiten im Pfad" },
+  "crumbs": {
+    "more_one": "{{count}} weitere Seite im Pfad",
+    "more_other": "{{count}} weitere Seiten im Pfad"
+  },
   "search": {
     "open": "Suche und Befehle",
     "label": "Suche"
@@ -84,7 +87,7 @@
       "title": "Erfahre von neuen Tickets und Antworten.",
       "titleMail": "Erfahre von neuen E-Mails und Antworten.",
       "titleBoth": "Erfahre von neuen Tickets, E-Mails und Antworten.",
-      "hint": "Erlaube Benachrichtigungen, damit sie dich erreichen, während opendesk im Hintergrund läuft.",
+      "hint": "Erlaube Benachrichtigungen, damit sie dich erreichen, während PerfNext Desk im Hintergrund läuft.",
       "allow": "Benachrichtigungen erlauben",
       "later": "Nicht jetzt"
     },
@@ -198,9 +201,9 @@
     "inBrowserBody": "Beim Verbinden öffnet sich diese Seite in deinem Browser, wo du die Anmeldung bei {{name}} abschließt. Danach erscheint es hier.",
     "inBrowserOpened": "In deinem Browser geöffnet. Schließ es dort ab, dann erscheint es hier.",
     "continueInBrowser": "Im Browser fortfahren",
-    "updateReady": "opendesk {{version}} ist bereit.",
+    "updateReady": "PerfNext Desk {{version}} ist bereit.",
     "updateReadyHint": "Starte neu, um zu aktualisieren.",
-    "updateDownloading": "opendesk {{version}} wird heruntergeladen",
+    "updateDownloading": "PerfNext Desk {{version}} wird heruntergeladen",
     "updateDownloadingPlain": "Update wird heruntergeladen",
     "updateRestart": "Neu starten",
     "updateNotes": "Neuerungen",
@@ -209,10 +212,10 @@
   "accounts": {
     "ended": "Deine Sitzung für {{email}} ist abgelaufen. Füge das Konto erneut hinzu, um zu ihm zu wechseln.",
     "addTitle": "Konto hinzufügen",
-    "addSubtitle": "Melde dich bei einem weiteren opendesk-Konto an. Bei {{email}} bleibst du angemeldet.",
-    "addSubtitleMany": "Melde dich bei einem weiteren opendesk-Konto an. Bei deinen {{count}} Konten hier bleibst du angemeldet.",
+    "addSubtitle": "Melde dich bei einem weiteren PerfNext Desk-Konto an. Bei {{email}} bleibst du angemeldet.",
+    "addSubtitleMany": "Melde dich bei einem weiteren PerfNext Desk-Konto an. Bei deinen {{count}} Konten hier bleibst du angemeldet.",
     "back": "Zurück zu {{name}}",
-    "backPlain": "Zurück zu opendesk",
+    "backPlain": "Zurück zu PerfNext Desk",
     "limit": "Dieser Browser ist bei {{count}} Konten angemeldet, mehr geht nicht. Melde dich bei einem ab, um ein weiteres hinzuzufügen.",
     "switching": "Wechsel zu {{email}}",
     "paletteSwitch": "Als {{email}} zu {{workspace}} wechseln",

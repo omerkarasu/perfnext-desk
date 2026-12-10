@@ -437,7 +437,7 @@
     "subjectNumberOff": "主题中不带工单编号发送，回复通过邮件线程匹配到对应工单。开启会话的那封邮件，例如客服创建工单后的第一封邮件，在邮箱以会改变邮件 ID 的方式发送时仍会保留编号（Microsoft、部分 Google 连接、Amazon SES），这样客户的回复总能找到对应的工单。",
     "reports": "报表",
     "onlineTime": "客服在线时长",
-    "onlineTimeOn": "记录每位成员在状态为在线时打开 opendesk 的时长，用于报表 → 客服。如果记录该时长需要团队同意或劳资协议同意，请关闭此项。",
+    "onlineTimeOn": "记录每位成员在状态为在线时打开 PerfNext Desk 的时长，用于报表 → 客服。如果记录该时长需要团队同意或劳资协议同意，请关闭此项。",
     "onlineTimeOff": "不会记录在线时长，报表中也不显示。关闭后保存会删除目前已记录的在线时长。",
     "teamMembers": "按成员统计团队",
     "teamMembersOn": "报表中团队的数据还会统计分配给其负责人和成员的工单，报表 → 客服仅列出这些人，并显示各自的全部工作。适用于用来归组人员、而非接收路由工单的团队。",
@@ -601,7 +601,7 @@
       "digestAt": "发送摘要时间",
       "digestAtHint": "按你的时区。每个工作区各自发送摘要。",
       "timezone": "时区",
-      "limits": "每小时最多 {{perHour}} 封邮件，每天最多 {{perDay}} 封。在本工作区使用 opendesk 时不会发送邮件，你在应用内读过的内容也不会发送。多条通知会合并到一封邮件中。",
+      "limits": "每小时最多 {{perHour}} 封邮件，每天最多 {{perDay}} 封。在本工作区使用 PerfNext Desk 时不会发送邮件，你在应用内读过的内容也不会发送。多条通知会合并到一封邮件中。",
       "sentTo": "接收地址",
       "confirmed": "已验证",
       "notConfirmed": "未验证",
@@ -659,8 +659,8 @@
       "alwaysOn": "应用内始终开启",
       "emailOffShort": "关闭",
       "emailOff": "通知邮件已关闭。在上方选择发送计划即可重新发送。你在这里的选择会保留。",
-      "phoneHint": "手机：opendesk iPhone 应用。每台手机也可在应用设置中单独关闭某些通知类型。",
-      "desktopHint": "桌面：在 opendesk 桌面应用中，或在此浏览器中允许通知后，当 opendesk 处于后台或已关闭时接收。",
+      "phoneHint": "手机：PerfNext Desk iPhone 应用。每台手机也可在应用设置中单独关闭某些通知类型。",
+      "desktopHint": "桌面：在 PerfNext Desk 桌面应用中，或在此浏览器中允许通知后，当 PerfNext Desk 处于后台或已关闭时接收。",
       "urgent": "紧急",
       "urgentHint": "可以更早发送邮件，最多每 {{gap}} 一次"
     },
@@ -772,10 +772,10 @@
       "emailOffHint": "你仍可在应用内看到所有内容。重新开启邮件后会立即发送，并控制发送节奏，不会塞满你的收件箱。"
     },
     "desktop": {
-      "blocked": "这台电脑上的 opendesk 通知已被阻止。请在系统设置中允许：Mac 上依次打开“系统设置”、“通知”、“opendesk”；Windows 上依次打开“设置”、“系统”、“通知”。",
-      "blockedBrowser": "此浏览器中的 opendesk 通知已被阻止。请在地址栏旁的网站设置中允许。",
-      "ask": "opendesk 尚未向这台电脑请求显示通知的权限。",
-      "askBrowser": "opendesk 尚未向此浏览器请求显示通知的权限。",
+      "blocked": "这台电脑上的 PerfNext Desk 通知已被阻止。请在系统设置中允许：Mac 上依次打开“系统设置”、“通知”、“PerfNext Desk”；Windows 上依次打开“设置”、“系统”、“通知”。",
+      "blockedBrowser": "此浏览器中的 PerfNext Desk 通知已被阻止。请在地址栏旁的网站设置中允许。",
+      "ask": "PerfNext Desk 尚未向这台电脑请求显示通知的权限。",
+      "askBrowser": "PerfNext Desk 尚未向此浏览器请求显示通知的权限。",
       "allow": "允许通知"
     }
   },

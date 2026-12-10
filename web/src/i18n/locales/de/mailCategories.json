@@ -121,9 +121,9 @@
   },
   "section": {
     "sync": {
-          "refreshing": "Kategorien werden aus Gmail aktualisiert. Ältere Konversationen können etwas länger dauern.",
-          "pending": "Kategorieänderungen warten auf die Bestätigung von Gmail.",
-          "failed": "Einige Kategorieänderungen konnten Gmail nicht erreichen. Prüfe die Kontoverbindung und verschiebe die Konversation erneut."
+      "refreshing": "Kategorien werden aus Gmail aktualisiert. Ältere Konversationen können etwas länger dauern.",
+      "pending": "Kategorieänderungen warten auf die Bestätigung von Gmail.",
+      "failed": "Einige Kategorieänderungen konnten Gmail nicht erreichen. Prüfe die Kontoverbindung und verschiebe die Konversation erneut."
     },
     "title": "Posteingangskategorien",
     "description": "Teile diesen Posteingang in Tabs wie Allgemein, Updates und Newsletter auf. Neue E-Mails werden beim Eintreffen einsortiert, und nichts verlässt den Posteingang.",
@@ -177,7 +177,7 @@
     "saved": "Dein Posteingang ist aufgeteilt. Neue E-Mails werden beim Eintreffen einsortiert.",
     "everyone": "Stattdessen für alle einrichten",
     "locked": "Die Admins deines Workspace legen die Kategorien für alle fest. Bitte einen Admin, sie zu ändern.",
-    "gmailHint": "Gmail-Kategorien verwenden. Verschieben in opendesk ändert die Kategorie in Gmail. Änderungen in Gmail erscheinen hier. Ollie und Absenderregeln sortieren diesen Posteingang nicht.",
+    "gmailHint": "Gmail-Kategorien verwenden. Verschieben in PerfNext Desk ändert die Kategorie in Gmail. Änderungen in Gmail erscheinen hier. Ollie und Absenderregeln sortieren diesen Posteingang nicht.",
     "gmailSaved": "Die Gmail-Kategorien werden synchronisiert. Vorhandene E-Mails werden aktualisiert.",
     "preset": "Vorgeschlagene Kategorien"
   }

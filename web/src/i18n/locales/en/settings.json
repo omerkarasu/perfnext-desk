@@ -402,7 +402,10 @@
     "productMailHint": "Members’ own mail accounts, synced with their inboxes.",
     "productPages": "Pages",
     "productPagesHint": "Your team's own pages, databases and canvases, apart from the wiki.",
-    "mailUnavailable": {"instance_disabled": "Mail is turned off for this instance.", "plan": "Mail is on the Pro and Premium plans. Upgrade to use it."},
+    "mailUnavailable": {
+      "instance_disabled": "Mail is turned off for this instance.",
+      "plan": "Mail is on the Pro and Premium plans. Upgrade to use it."
+    },
     "productKept": "Nothing is deleted",
     "productKeptHint": "Tickets, mail, pages and connections are kept while a product is off. Incoming email, calls and chat messages wait and resume when Tickets is back on.",
     "helpCenter": "Help center",
@@ -443,7 +446,7 @@
     "subjectNumberOff": "Subjects are sent without the ticket number, and replies are matched to their ticket by the thread. An email that starts the conversation, such as the first one on a ticket an agent opened, keeps the number when the mailbox sends in a way that changes the email's ID (Microsoft, some Google connections, Amazon SES), so the customer's answer always finds its ticket.",
     "reports": "Reports",
     "onlineTime": "Agents' online time",
-    "onlineTimeOn": "Records the time each member has opendesk open with their status set to Online, for Reports → Agents. Turn it off where recording it needs your team's consent or a works council's agreement.",
+    "onlineTimeOn": "Records the time each member has PerfNext Desk open with their status set to Online, for Reports → Agents. Turn it off where recording it needs your team's consent or a works council's agreement.",
     "onlineTimeOff": "No online time is recorded or shown in Reports. Saving with it off deletes the online time recorded so far.",
     "teamMembers": "Count a team by its people",
     "teamMembersOn": "A team's figures in Reports also count the tickets assigned to its leads and members, and Reports → Agents lists them alone, each with all their work. For teams that group people rather than receive routed tickets.",
@@ -608,7 +611,7 @@
       "digestAt": "Send the digest at",
       "digestAtHint": "In your time zone. Each workspace sends its own digest.",
       "timezone": "Time zone",
-      "limits": "Never more than {{perHour}} emails an hour or {{perDay}} a day. Nothing is emailed while you are using opendesk in this workspace, and what you read in the app is never emailed. Several notifications come together in one email.",
+      "limits": "Never more than {{perHour}} emails an hour or {{perDay}} a day. Nothing is emailed while you are using PerfNext Desk in this workspace, and what you read in the app is never emailed. Several notifications come together in one email.",
       "sentTo": "Sent to",
       "confirmed": "Confirmed",
       "notConfirmed": "Not confirmed",
@@ -668,8 +671,8 @@
       "alwaysOn": "Always on in the app",
       "emailOffShort": "off",
       "emailOff": "Notification emails are off. Choose a schedule above to send them again. Your choices here are kept.",
-      "phoneHint": "Phone: the opendesk iPhone app. Each phone can also mute types of its own, in the app's settings.",
-      "desktopHint": "Desktop: in the opendesk desktop app, or in this browser once you allow notifications, while opendesk is in the background or closed.",
+      "phoneHint": "Phone: the PerfNext Desk iPhone app. Each phone can also mute types of its own, in the app's settings.",
+      "desktopHint": "Desktop: in the PerfNext Desk desktop app, or in this browser once you allow notifications, while PerfNext Desk is in the background or closed.",
       "urgent": "Urgent",
       "urgentHint": "Can be emailed sooner, at most every {{gap}}"
     },
@@ -783,10 +786,10 @@
       "emailOffHint": "You still see everything in the app. Turning email back on sends it right away, paced so it never floods your inbox."
     },
     "desktop": {
-      "blocked": "Notifications are blocked for opendesk on this computer. Allow them in your system settings: on a Mac, System Settings, Notifications, opendesk; on Windows, Settings, System, Notifications.",
-      "blockedBrowser": "Notifications are blocked for opendesk in this browser. Allow them in the site settings, next to the address bar.",
-      "ask": "opendesk has not asked this computer for permission to show notifications yet.",
-      "askBrowser": "opendesk has not asked this browser for permission to show notifications yet.",
+      "blocked": "Notifications are blocked for PerfNext Desk on this computer. Allow them in your system settings: on a Mac, System Settings, Notifications, PerfNext Desk; on Windows, Settings, System, Notifications.",
+      "blockedBrowser": "Notifications are blocked for PerfNext Desk in this browser. Allow them in the site settings, next to the address bar.",
+      "ask": "PerfNext Desk has not asked this computer for permission to show notifications yet.",
+      "askBrowser": "PerfNext Desk has not asked this browser for permission to show notifications yet.",
       "allow": "Allow notifications"
     }
   },

@@ -45,9 +45,9 @@
     "readOnly": "Nur Inhaber und Admins können den Tarif ändern.",
     "premiumSummary": "Pro mit mehr Platz: 15 $ KI-Nutzung pro Platz und Monat und mehr Speicher für Collab-E-Mails und Importe.",
     "complimentary": "Geschenkt",
-    "complimentaryUntil": "Ein opendesk-Admin hat diesem Workspace {{plan}} bis zum {{date}} geschenkt. Schließ ein Abo ab, um danach einen bezahlten Tarif zu behalten.",
-    "complimentaryUntilPaid": "Ein opendesk-Admin hat diesem Workspace {{plan}} bis zum {{date}} geschenkt. Danach läuft dein Abo weiter.",
-    "complimentaryForever": "Ein opendesk-Admin hat diesem Workspace {{plan}} ohne Enddatum geschenkt."
+    "complimentaryUntil": "Ein PerfNext Desk-Admin hat diesem Workspace {{plan}} bis zum {{date}} geschenkt. Schließ ein Abo ab, um danach einen bezahlten Tarif zu behalten.",
+    "complimentaryUntilPaid": "Ein PerfNext Desk-Admin hat diesem Workspace {{plan}} bis zum {{date}} geschenkt. Danach läuft dein Abo weiter.",
+    "complimentaryForever": "Ein PerfNext Desk-Admin hat diesem Workspace {{plan}} ohne Enddatum geschenkt."
   },
   "notice": {
     "pastDueTitle": "Deine letzte Zahlung ist nicht durchgegangen",
@@ -232,7 +232,7 @@
     "kb_draft": "Artikelentwürfe",
     "assistant": "Assistent",
     "assistant_peer": "Beim Ollie eines Teammitglieds nachfragen",
-    "app_help": "Fragen zu opendesk",
+    "app_help": "Fragen zu PerfNext Desk",
     "procedure": "Von Automatisierungen ausgeführte Abläufe",
     "wiki_write": "Schreiben im Wiki",
     "other": "Sonstiges"

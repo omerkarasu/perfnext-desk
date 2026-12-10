@@ -51,7 +51,7 @@
   },
   "suspended": {
     "title": "Este espacio de trabajo está suspendido",
-    "body": "Un administrador de esta instancia de opendesk suspendió {{name}}. Su bandeja, chat en vivo y centro de ayuda están en pausa, y no se eliminó nada.",
+    "body": "Un administrador de esta instancia de PerfNext Desk suspendió {{name}}. Su bandeja, chat en vivo y centro de ayuda están en pausa, y no se eliminó nada.",
     "contact": "Contacta a soporte para restaurarlo.",
     "open": "Abrir {{name}}",
     "signOut": "Cerrar sesión"
@@ -91,7 +91,7 @@
       "title": "Entérate de los tickets y las respuestas nuevas.",
       "titleMail": "Entérate del correo y las respuestas nuevas.",
       "titleBoth": "Entérate de los tickets, el correo y las respuestas nuevas.",
-      "hint": "Permite las notificaciones para que te lleguen cuando opendesk esté en segundo plano.",
+      "hint": "Permite las notificaciones para que te lleguen cuando PerfNext Desk esté en segundo plano.",
       "allow": "Permitir notificaciones",
       "later": "Ahora no"
     },
@@ -207,9 +207,9 @@
     "inBrowserBody": "Al conectar, esta página se abre en tu navegador, donde terminas de iniciar sesión en {{name}}. Aparece aquí cuando terminas.",
     "inBrowserOpened": "Se abrió en tu navegador. Termina allí y aparece aquí.",
     "continueInBrowser": "Continuar en el navegador",
-    "updateReady": "opendesk {{version}} está listo.",
+    "updateReady": "PerfNext Desk {{version}} está listo.",
     "updateReadyHint": "Reinicia para actualizar.",
-    "updateDownloading": "Descargando opendesk {{version}}",
+    "updateDownloading": "Descargando PerfNext Desk {{version}}",
     "updateDownloadingPlain": "Descargando una actualización",
     "updateRestart": "Reiniciar",
     "updateNotes": "Novedades",
@@ -218,10 +218,10 @@
   "accounts": {
     "ended": "Tu sesión de {{email}} terminó. Añade la cuenta de nuevo para cambiar a ella.",
     "addTitle": "Añadir una cuenta",
-    "addSubtitle": "Inicia sesión en otra cuenta de opendesk. Sigues con la sesión de {{email}}.",
-    "addSubtitleMany": "Inicia sesión en otra cuenta de opendesk. Sigues con la sesión de tus {{count}} cuentas aquí.",
+    "addSubtitle": "Inicia sesión en otra cuenta de PerfNext Desk. Sigues con la sesión de {{email}}.",
+    "addSubtitleMany": "Inicia sesión en otra cuenta de PerfNext Desk. Sigues con la sesión de tus {{count}} cuentas aquí.",
     "back": "Volver a {{name}}",
-    "backPlain": "Volver a opendesk",
+    "backPlain": "Volver a PerfNext Desk",
     "limit": "Este navegador tiene sesión en {{count}} cuentas, el máximo que puede tener. Cierra sesión en una para añadir otra.",
     "switching": "Cambiando a {{email}}",
     "paletteSwitch": "Cambiar a {{workspace}} como {{email}}",

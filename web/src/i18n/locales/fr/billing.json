@@ -47,9 +47,9 @@
     "seatsNext_many": "Passera à {{count}} licences lors de la prochaine synchronisation, au prorata.",
     "premiumSummary": "Pro avec plus de place : 15 $ d’utilisation de l’IA par licence chaque mois et plus de stockage pour la messagerie Collab et les imports.",
     "complimentary": "Offert",
-    "complimentaryUntil": "Un administrateur opendesk a offert {{plan}} à cet espace de travail jusqu’au {{date}}. Abonnez-vous pour garder une offre payante ensuite.",
-    "complimentaryUntilPaid": "Un administrateur opendesk a offert {{plan}} à cet espace de travail jusqu’au {{date}}. Votre abonnement continue ensuite.",
-    "complimentaryForever": "Un administrateur opendesk a offert {{plan}} à cet espace de travail, sans date de fin."
+    "complimentaryUntil": "Un administrateur PerfNext Desk a offert {{plan}} à cet espace de travail jusqu’au {{date}}. Abonnez-vous pour garder une offre payante ensuite.",
+    "complimentaryUntilPaid": "Un administrateur PerfNext Desk a offert {{plan}} à cet espace de travail jusqu’au {{date}}. Votre abonnement continue ensuite.",
+    "complimentaryForever": "Un administrateur PerfNext Desk a offert {{plan}} à cet espace de travail, sans date de fin."
   },
   "notice": {
     "pastDueTitle": "Votre dernier paiement a échoué",
@@ -241,7 +241,7 @@
     "procedure": "Procédures exécutées par les automatisations",
     "wiki_write": "Écriture dans le wiki",
     "other": "Autre",
-    "app_help": "Questions sur opendesk"
+    "app_help": "Questions sur PerfNext Desk"
   },
   "dialog": {
     "limitTitle": "Vous avez atteint une limite de l’offre Free",

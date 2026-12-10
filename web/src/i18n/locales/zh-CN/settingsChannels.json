@@ -69,7 +69,7 @@
     "disable": "停用",
     "remove": "移除",
     "connected": "邮箱已连接",
-    "connectedForward": "已连接。把该邮箱的邮件转发到 opendesk 即可完成。",
+    "connectedForward": "已连接。把该邮箱的邮件转发到 PerfNext Desk 即可完成。",
     "connectFailed": "无法连接该邮箱。",
     "noTeam": "无团队",
     "colAddress": "地址",
@@ -99,8 +99,8 @@
   },
   "actions": {
     "removeTitle": "移除邮箱？",
-    "removeBody": "发往 {{email}} 的邮件将不再进入 opendesk。现有工单会保留。",
-    "removeBodyTickets_other": "发往 {{email}} 的邮件将不再进入 opendesk。从该地址回复的 {{count}} 张工单会保留（{{open}} 个待处理），但这些工单的回复将不再从 {{email}} 发出。",
+    "removeBody": "发往 {{email}} 的邮件将不再进入 PerfNext Desk。现有工单会保留。",
+    "removeBodyTickets_other": "发往 {{email}} 的邮件将不再进入 PerfNext Desk。从该地址回复的 {{count}} 张工单会保留（{{open}} 个待处理），但这些工单的回复将不再从 {{email}} 发出。",
     "removeConfirm": "移除",
     "removed": "邮箱已移除",
     "testTitle": "连接测试",
@@ -118,14 +118,14 @@
     "pill": "未收信",
     "pillHint": "此实例已关闭 IMAP 收信。请把该邮箱切换为转发。",
     "offTitle": "该邮箱未在接收邮件",
-    "offBody": "此实例已关闭 IMAP 收信，因此 opendesk 不再从 {{email}} 拉取邮件。切换为转发即可继续收信。回复的发送方式保持不变。",
+    "offBody": "此实例已关闭 IMAP 收信，因此 PerfNext Desk 不再从 {{email}} 拉取邮件。切换为转发即可继续收信。回复的发送方式保持不变。",
     "switch": "切换为转发",
     "confirmTitle": "切换为转发？",
-    "confirmBody": "opendesk 将不再登录 {{email}} 拉取邮件，并会提供转发地址。设置好转发后，新邮件即可到达。回复的发送方式保持不变。",
+    "confirmBody": "PerfNext Desk 将不再登录 {{email}} 拉取邮件，并会提供转发地址。设置好转发后，新邮件即可到达。回复的发送方式保持不变。",
     "switched": "已切换为转发。请在下方设置转发。",
     "title": "收信",
-    "imapHint": "opendesk 会登录该邮箱拉取新邮件。转发无需登录。",
-    "apiHint": "opendesk 通过 {{provider}} 读取新邮件。转发无需它。"
+    "imapHint": "PerfNext Desk 会登录该邮箱拉取新邮件。转发无需登录。",
+    "apiHint": "PerfNext Desk 通过 {{provider}} 读取新邮件。转发无需它。"
   },
   "sendingOff": {
     "pill": "未发信",
@@ -169,13 +169,13 @@
     "account": "账户",
     "accountHint": "已通过 {{provider}} 连接。如果访问权限被撤销或密码已更改，请重新连接。",
     "accountHintNoImap": "已通过 {{provider}} 连接。重新连接后仅用于发信，其邮件将通过转发到达。",
-    "accountSendOnly": "已通过 {{provider}} 连接，仅用于发信。opendesk 无法读取该邮箱。如果访问权限被撤销，请重新连接。",
+    "accountSendOnly": "已通过 {{provider}} 连接，仅用于发信。PerfNext Desk 无法读取该邮箱。如果访问权限被撤销，请重新连接。",
     "accountDirect": "通过 {{provider}} 直接读取收件箱。新邮件会自动变成工单。如果访问权限被撤销，请重新连接。",
     "directTitle": "直接读取收件箱",
     "directHint": "新邮件会自动变成工单，无需设置转发。你需要使用 {{provider}} 登录以授权。",
     "directButton": "直接读取收件箱",
     "syncTitle": "通过 IMAP 读取收件箱",
-    "syncHint": "opendesk 会自行从 {{email}} 拉取新邮件，而不必等待转发的邮件。邮箱及其工单保持不变。你需要使用 {{provider}} 登录，授权它读取该邮箱。",
+    "syncHint": "PerfNext Desk 会自行从 {{email}} 拉取新邮件，而不必等待转发的邮件。邮箱及其工单保持不变。你需要使用 {{provider}} 登录，授权它读取该邮箱。",
     "syncButton": "连接 {{provider}}",
     "reconnect": "重新连接",
     "incoming": "收信（IMAP）",
@@ -191,7 +191,7 @@
       "providerBody": "从 {{email}} 本身发出，通过 {{provider}} 发送。",
       "with": "使用 {{provider}}",
       "connectTitle": "使用 {{provider}} 发信",
-      "connectHint": "回复会从 {{email}} 本身发出。连接仅允许 opendesk 以该地址发信，不会读取邮箱。",
+      "connectHint": "回复会从 {{email}} 本身发出。连接仅允许 PerfNext Desk 以该地址发信，不会读取邮箱。",
       "connect": "连接 {{provider}}"
     },
     "sending": "名称与地址",
@@ -239,7 +239,7 @@
   },
   "new": {
     "title": "添加邮箱",
-    "description": "选择邮件进入 opendesk 的方式。详细信息稍后可以修改。",
+    "description": "选择邮件进入 PerfNext Desk 的方式。详细信息稍后可以修改。",
     "limitTitle": "你已达到免费套餐的限制",
     "upgrade": "升级到 Pro"
   },
@@ -266,7 +266,7 @@
     "senderName": "发件人名称",
     "senderNameHint": "在发件人名称中填入 {mailbox}。留空则使用名称。",
     "senderPlaceholder": "公司客服",
-    "oauthNote": "你将被带到 {{provider}} 授权，然后返回这里。opendesk 仅针对该地址读写邮件，你可以随时断开连接。",
+    "oauthNote": "你将被带到 {{provider}} 授权，然后返回这里。PerfNext Desk 仅针对该地址读写邮件，你可以随时断开连接。",
     "incoming": "收信（IMAP）",
     "outgoing": "发信（SMTP）",
     "sameCredentials": "使用与 IMAP 相同的用户名和密码",
@@ -323,14 +323,14 @@
       "outlookCom": "打开 Outlook.com 转发设置"
     },
     "help": "{{provider}} 的指南",
-    "docs": "opendesk 文档中的完整指南",
+    "docs": "PerfNext Desk 文档中的完整指南",
     "sendTest": "写一封测试邮件",
-    "testSubject": "测试 opendesk",
+    "testSubject": "测试 PerfNext Desk",
     "steps": {
       "gmail": {
         "s1": "以这个地址登录，打开 Gmail 的<b>转发和 POP/IMAP</b>设置。",
         "s2": "选择<b>添加转发地址</b>，粘贴上面的地址。",
-        "s3": "Gmail 会发一封确认邮件。它会作为工单到达 opendesk：打开工单点击链接，或把验证码复制到 Gmail 中。",
+        "s3": "Gmail 会发一封确认邮件。它会作为工单到达 PerfNext Desk：打开工单点击链接，或把验证码复制到 Gmail 中。",
         "s4": "回到 Gmail，选择<b>将收到的邮件副本转发到</b>新地址并保存。"
       },
       "workspace": {
@@ -415,18 +415,18 @@
       "noneForward": "我们无法确定 {{domain}} 的托管方。转发适用于任何服务商。"
     },
     "detectFailed": "我们无法查询 {{domain}}。你仍然可以选择连接方式。",
-    "howTitle": "邮件如何到达 opendesk？",
+    "howTitle": "邮件如何到达 PerfNext Desk？",
     "forwardingOnly": "邮件通过转发到达",
-    "forwardingOnlyBody": "你把 {{email}} 转发到 opendesk 提供的私有地址。适用于任何服务商，opendesk 不会读取邮箱。",
+    "forwardingOnlyBody": "你把 {{email}} 转发到 PerfNext Desk 提供的私有地址。适用于任何服务商，PerfNext Desk 不会读取邮箱。",
     "anotherWay": "选择其他方式",
     "suggestedWays": "显示推荐方式",
     "recommended": "推荐",
     "advanced": "高级",
     "method": {
       "google": "通过同步邮箱接收（IMAP）",
-      "googleBody": "用 Google 登录。opendesk 通过 IMAP 获取新邮件，并以你的地址回复。",
+      "googleBody": "用 Google 登录。PerfNext Desk 通过 IMAP 获取新邮件，并以你的地址回复。",
       "microsoft": "通过同步邮箱接收（IMAP）",
-      "microsoftBody": "用 Microsoft 登录。opendesk 通过 IMAP 获取新邮件，并以你的地址回复。",
+      "microsoftBody": "用 Microsoft 登录。PerfNext Desk 通过 IMAP 获取新邮件，并以你的地址回复。",
       "google_api": "直接读取收件箱",
       "google_apiBody": "用 Google 登录。新邮件会自动变成工单，无需设置转发。",
       "microsoft_api": "直接读取收件箱",
@@ -435,16 +435,16 @@
       "app_passwordBody": "在 {{host}} 中创建应用专用密码并粘贴到这里。服务器已为你设置好。",
       "password": "邮件密码",
       "passwordBody": "用邮箱的密码登录。服务器已为你设置好。",
-      "forwarding": "把邮件转发到 opendesk",
-      "forwardingBody": "把邮件转发到 opendesk 提供的地址。适用于任何服务商，opendesk 不会读取邮箱。",
+      "forwarding": "把邮件转发到 PerfNext Desk",
+      "forwardingBody": "把邮件转发到 PerfNext Desk 提供的地址。适用于任何服务商，PerfNext Desk 不会读取邮箱。",
       "imap": "其他 IMAP 和 SMTP",
       "imapBody": "自行输入服务器设置。"
     },
     "microsoftNoPassword": "Microsoft 已关闭通过 IMAP 的密码登录，因此不使用 Microsoft 登录时，这个邮箱只能通过转发接收邮件。",
-    "protonNoImap": "Proton Mail 只能通过 Proton Mail Bridge 提供 IMAP，这个应用运行在你自己的电脑上，opendesk 无法访问。请改为从 Proton 转发邮件（Proton 的付费套餐支持转发）。",
+    "protonNoImap": "Proton Mail 只能通过 Proton Mail Bridge 提供 IMAP，这个应用运行在你自己的电脑上，PerfNext Desk 无法访问。请改为从 Proton 转发邮件（Proton 的付费套餐支持转发）。",
     "notConfigured": {
       "title": "此服务器未配置 {{provider}} 登录",
-      "body": "使用 {{provider}} 登录连接邮箱需要 OAuth 客户端。把这些添加到 opendesk 环境变量并重启：",
+      "body": "使用 {{provider}} 登录连接邮箱需要 OAuth 客户端。把这些添加到 PerfNext Desk 环境变量并重启：",
       "docs": "设置指南",
       "alternatives": "下面的方式无需任何配置。"
     },
@@ -463,22 +463,22 @@
     "zohoTwoFactor": "开启双重验证了吗？Zoho 需要应用专用密码而不是账户密码。",
     "checking": "正在检查与 {{host}} 的登录",
     "checkingGeneric": "正在检查与服务器的登录",
-    "verifiedNote": "opendesk 会在保存前先登录两个服务器。",
+    "verifiedNote": "PerfNext Desk 会在保存前先登录两个服务器。",
     "addressing": "团队、品牌和发件人名称",
     "addressingHint": "可选。这些之后都可以修改。",
     "sending": "回复如何发送",
     "send": {
       "google": "连接 Google",
-      "googleBody": "回复直接从 {{email}} 发出。这只允许 opendesk 以该地址发信，不会读取邮箱。",
+      "googleBody": "回复直接从 {{email}} 发出。这只允许 PerfNext Desk 以该地址发信，不会读取邮箱。",
       "microsoft": "连接 Microsoft",
-      "microsoftBody": "回复直接从 {{email}} 发出。这只允许 opendesk 以该地址发信，不会读取邮箱。",
+      "microsoftBody": "回复直接从 {{email}} 发出。这只允许 PerfNext Desk 以该地址发信，不会读取邮箱。",
       "smtp": "你的 SMTP 服务器",
       "smtpBody": "回复通过你的邮件服务器，或 Resend、Postmark 之类的发送服务从 {{email}} 发出。",
-      "system": "通过 opendesk",
+      "system": "通过 PerfNext Desk",
       "systemBody": "以你邮箱的名称从 {{sender}} 发出。客户的回复会回到 {{email}}。"
     },
-    "sendOnlyNote": "你会前往 {{provider}} 允许发信，然后回来设置转发。opendesk 只申请发信权限。",
-    "sendSystem": "通过 opendesk",
+    "sendOnlyNote": "你会前往 {{provider}} 允许发信，然后回来设置转发。PerfNext Desk 只申请发信权限。",
+    "sendSystem": "通过 PerfNext Desk",
     "sendSystemBody": "以你邮箱的名称从 {{sender}} 发出，给客户的回复会回到 {{email}}。",
     "sendSmtp": "通过你的 SMTP 服务器",
     "sendSmtpBody": "直接从 {{email}} 发出。",
@@ -500,9 +500,9 @@
       "s1Already": "已经开启了？直接继续即可。",
       "s1Next": "已开启，继续",
       "s2Title": "创建应用专用密码",
-      "s2Sub": "Google 为单个应用生成的 16 位密码。opendesk 会加密存储它。",
+      "s2Sub": "Google 为单个应用生成的 16 位密码。PerfNext Desk 会加密存储它。",
       "s2a": "打开应用专用密码页面。Google 可能会要求你重新登录。",
-      "s2b": "在应用名称中输入<b>opendesk</b>，然后选择<b>创建</b>。",
+      "s2b": "在应用名称中输入<b>PerfNext Desk</b>，然后选择<b>创建</b>。",
       "s2c": "复制它显示的 16 位字符。空格不影响。",
       "s2Open": "打开应用专用密码",
       "s2Note": "没有应用专用密码页面？要么两步验证还未开启，要么你的 Google Workspace 管理员为组织关闭了应用专用密码。请让管理员为你的账户启用应用专用密码。",
@@ -516,37 +516,37 @@
       "title": "创建应用专用密码",
       "yahoo": {
         "s1": "登录 Yahoo，打开<b>账户安全</b>。",
-        "s2": "选择<b>生成应用专用密码</b>，命名为<b>opendesk</b>，然后选择<b>生成密码</b>。",
+        "s2": "选择<b>生成应用专用密码</b>，命名为<b>PerfNext Desk</b>，然后选择<b>生成密码</b>。",
         "s3": "复制密码并粘贴到下面。",
         "open": "打开 Yahoo 账户安全"
       },
       "aol": {
         "s1": "登录 AOL，打开<b>账户安全</b>。",
-        "s2": "选择<b>生成应用专用密码</b>，命名为<b>opendesk</b>，然后选择<b>生成密码</b>。",
+        "s2": "选择<b>生成应用专用密码</b>，命名为<b>PerfNext Desk</b>，然后选择<b>生成密码</b>。",
         "s3": "复制密码并粘贴到下面。",
         "open": "打开 AOL 账户安全"
       },
       "icloud": {
         "s1": "在 account.apple.com 登录，打开<b>登录与安全</b>。必须开启双重验证。",
-        "s2": "选择<b>App 专用密码</b>，添加一个名为<b>opendesk</b> 的密码。",
+        "s2": "选择<b>App 专用密码</b>，添加一个名为<b>PerfNext Desk</b> 的密码。",
         "s3": "复制密码并粘贴到下面。地址必须是你的 iCloud 地址，而不是别名。",
         "open": "打开你的 Apple 账户"
       },
       "fastmail": {
         "s1": "在 Fastmail 中打开<b>设置</b>、<b>隐私与安全</b>，然后打开<b>管理应用专用密码</b>。",
-        "s2": "创建一个名为<b>opendesk</b> 的密码，允许访问 IMAP 和 SMTP。",
+        "s2": "创建一个名为<b>PerfNext Desk</b> 的密码，允许访问 IMAP 和 SMTP。",
         "s3": "复制密码并粘贴到下面。",
         "open": "打开 Fastmail 应用专用密码"
       },
       "zoho": {
         "s1": "在 Zoho 账户中打开<b>安全</b>，然后打开<b>应用专用密码</b>。",
-        "s2": "生成一个名为<b>opendesk</b> 的密码。",
+        "s2": "生成一个名为<b>PerfNext Desk</b> 的密码。",
         "s3": "复制并粘贴到下面。另外请在 Zoho Mail 设置的“邮件账户”中确认已开启 IMAP 访问。",
         "open": "打开 Zoho 应用专用密码"
       },
       "yandex": {
         "s1": "打开 Yandex ID，然后打开<b>安全</b>和<b>应用专用密码</b>。",
-        "s2": "为<b>邮件</b>创建一个名为<b>opendesk</b> 的密码。",
+        "s2": "为<b>邮件</b>创建一个名为<b>PerfNext Desk</b> 的密码。",
         "s3": "复制并粘贴到下面。另外请在 Yandex Mail 设置的“邮件客户端”中允许 IMAP。",
         "open": "打开 Yandex 应用专用密码"
       }
@@ -559,15 +559,15 @@
       "sendsWith": "使用 {{provider}} 发信",
       "direct": "通过 {{provider}} 直接读取收件箱"
     },
-    "forwardingIntro": "你会得到一个私有地址，用来转发这个邮箱的邮件。opendesk 只能看到你转发的邮件。",
-    "directNote": "opendesk 通过 {{provider}} 读取收件箱中的新邮件，并以你的地址回复。新邮件会自动变成工单，无需设置转发。"
+    "forwardingIntro": "你会得到一个私有地址，用来转发这个邮箱的邮件。PerfNext Desk 只能看到你转发的邮件。",
+    "directNote": "PerfNext Desk 通过 {{provider}} 读取收件箱中的新邮件，并以你的地址回复。新邮件会自动变成工单，无需设置转发。"
   },
   "provider": {
     "title": "在 {{app}} 中",
     "replies": "回复会出现在客户邮件所在的同一个 {{app}} 会话中，也会出现在“已发送”中。",
     "markRead": "邮件变成工单后，在 {{app}} 中标记为已读",
     "archive": "工单解决后，在 {{app}} 中归档",
-    "label": "在 {{app}} 中给邮件加上“opendesk”标签",
+    "label": "在 {{app}} 中给邮件加上“PerfNext Desk”标签",
     "labelOutlook": "Outlook 会把它显示为类别。"
   },
   "supportChannels": {
@@ -577,12 +577,12 @@
     "linkError": "无法创建关联码。",
     "link": {
       "title": "关联你的聊天账户",
-      "description": "在你的聊天账户里把这段代码发给机器人：Slack 中用 /opendesk link {{code}}，Discord 和 Telegram 中用 /link {{code}}。代码只能使用一次，10 分钟后失效。",
+      "description": "在你的聊天账户里把这段代码发给机器人：Slack 中用 /PerfNext Desk link {{code}}，Discord 和 Telegram 中用 /link {{code}}。代码只能使用一次，10 分钟后失效。",
       "done": "完成"
     },
     "connections": {
       "title": "连接",
-      "description": "机器人凭据加密存储。opendesk 会帮你配置 Discord 和 Telegram；Slack 需要在其自身的设置中完成几步。",
+      "description": "机器人凭据加密存储。PerfNext Desk 会帮你配置 Discord 和 Telegram；Slack 需要在其自身的设置中完成几步。",
       "webhook": "事件地址"
     },
     "delivery": {
@@ -736,24 +736,24 @@
     "provider": {
       "slack": {
         "description": "把邮件工单镜像到 Slack 会话串，并通过与 Ollie 交流来处理。",
-        "setup": "创建一个 Slack 应用，为它添加 chat:write、app_mentions:read、channels:read、groups:read、channels:history、groups:history 和 files:read 机器人权限范围，安装后粘贴它的机器人 令牌 和签名密钥。连接后，opendesk 会显示在 Slack 中需要完成的设置步骤。",
+        "setup": "创建一个 Slack 应用，为它添加 chat:write、app_mentions:read、channels:read、groups:read、channels:history、groups:history 和 files:read 机器人权限范围，安装后粘贴它的机器人 令牌 和签名密钥。连接后，PerfNext Desk 会显示在 Slack 中需要完成的设置步骤。",
         "steps": [
           "在 Slack 应用中打开 Event Subscriptions，启用它，并把上面的地址粘贴为 Request URL。",
           "在 Subscribe to bot events 下添加 app_mention、message.channels 和 message.groups，然后保存。",
           "打开 Interactivity & Shortcuts，启用它，并把同一地址用作它的 Request URL。",
-          "打开 Slash Commands，创建 /opendesk，并把同一地址用作它的 Request URL。",
+          "打开 Slash Commands，创建 /PerfNext Desk，并把同一地址用作它的 Request URL。",
           "把机器人邀请到你路由工单的每个频道：/invite @your-bot。"
         ],
         "noChannels": "机器人还不在任何频道中。在 Slack 中用 /invite @your-bot 邀请它，然后刷新。"
       },
       "discord": {
         "description": "把邮件工单镜像到 Discord 会话串，并通过与 Ollie 交流来处理。",
-        "setup": "创建一个 Discord 机器人，开启它的 Message Content intent，并复制其 令牌 和公钥。opendesk 会找到它所在的服务器，并注册交互端点和命令。",
+        "setup": "创建一个 Discord 机器人，开启它的 Message Content intent，并复制其 令牌 和公钥。PerfNext Desk 会找到它所在的服务器，并注册交互端点和命令。",
         "noChannels": "没有找到文字频道。给机器人访问此服务器中某个文字频道的权限，然后刷新。"
       },
       "telegram": {
         "description": "把邮件工单镜像到 Telegram 论坛话题，并通过与 Ollie 交流来处理。",
-        "setup": "用 BotFather 创建一个机器人，关闭它的隐私模式（/setprivacy），并粘贴其 令牌。opendesk 会配置 Webhook。然后把机器人设为论坛群组的管理员。",
+        "setup": "用 BotFather 创建一个机器人，关闭它的隐私模式（/setprivacy），并粘贴其 令牌。PerfNext Desk 会配置 Webhook。然后把机器人设为论坛群组的管理员。",
         "noChannels": "还没有论坛群组。把机器人设为已开启话题的群组的管理员，或在它已加入的群组中发一条消息，然后刷新。"
       },
       "google_chat": {
@@ -762,18 +762,18 @@
         "steps": [
           "在 Google Cloud Console 中启用 Google Chat API，并为此服务账号所用的项目配置标准 Chat 应用，而不是 Google Workspace 附加应用。",
           "把连接 URL 和身份验证受众设为上面的 Webhook 地址。身份验证受众请选择 HTTP endpoint URL。",
-          "添加 /opendesk 斜杠命令，并让应用订阅 message、message update、message delete、card click、app added 和 app removed 事件。",
+          "添加 /PerfNext Desk 斜杠命令，并让应用订阅 message、message update、message delete、card click、app added 和 app removed 事件。",
           "把 Chat 应用添加到你想要路由工单的每个空间，然后刷新空间列表。"
         ],
         "noChannels": "没有可用的空间。把 Chat 应用添加到具名空间，然后刷新。"
       },
       "mattermost": {
         "description": "把邮件工单镜像到 Mattermost 会话串，并通过与 Ollie 交流来处理。",
-        "setup": "在 Mattermost 中创建机器人账户（Integrations、Bot Accounts），复制其访问 令牌，并连同服务器地址一起粘贴。opendesk 会找到机器人所在的团队。把机器人添加到工单要进入的频道。",
+        "setup": "在 Mattermost 中创建机器人账户（Integrations、Bot Accounts），复制其访问 令牌，并连同服务器地址一起粘贴。PerfNext Desk 会找到机器人所在的团队。把机器人添加到工单要进入的频道。",
         "steps": [
           "在 Mattermost 中，把机器人添加到团队以及你路由工单的每个频道。",
           "在工单的会话串里跟它说话：@ 它即可使用 Ollie，或以 !reply、!note、!assign、!status 或 !priority 开头发消息。",
-          "工单消息上的按钮会从你的 Mattermost 服务器访问 opendesk。如果 opendesk 位于私有地址，请在 System Console、Developer、Allow untrusted internal connections 中允许它。"
+          "工单消息上的按钮会从你的 Mattermost 服务器访问 PerfNext Desk。如果 PerfNext Desk 位于私有地址，请在 System Console、Developer、Allow untrusted internal connections 中允许它。"
         ],
         "noChannels": "机器人还不在任何频道中。在 Mattermost 中把它添加到某个频道，然后刷新。",
         "findAccounts": "查找团队",
@@ -838,7 +838,7 @@
       "notes": "包含内部备注",
       "notesHint": "默认关闭。开启后，备注会发布到此频道，Ollie 在此处的回答中可以使用它们。",
       "messageLimit": "消息长度",
-      "messageLimitHint": "较长的消息会被截短，并附上“在 opendesk 中查看”链接。渠道商可能使用更低的上限。",
+      "messageLimitHint": "较长的消息会被截短，并附上“在 PerfNext Desk 中查看”链接。渠道商可能使用更低的上限。",
       "messageLimitValue": "{{count}} 个字符",
       "submit": "添加目标",
       "cancel": "取消",
@@ -962,15 +962,15 @@
       "waiting": "等待第一通来电"
     },
     "healthCode": {
-      "receiving": "来电已发送到 opendesk。",
-      "webhook_missing": "电话系统没有把来电发送到 opendesk。测试连接以重新设置。",
+      "receiving": "来电已发送到 PerfNext Desk。",
+      "webhook_missing": "电话系统没有把来电发送到 PerfNext Desk。测试连接以重新设置。",
       "credentials_refused": "电话系统拒绝了凭据。请替换为可用的凭据。",
       "provider_unreachable": "无法连接电话系统。请稍后再试。",
       "webhookManual": "还没有来电。请在 {{name}} 中添加下面的 Webhook 地址，然后拨打一个测试电话。"
     },
     "lastEvent": "最近一次通话事件 {{when}}",
     "noEventYet": "还没有通话。来电一响，通话就会出现在工单上。",
-    "webhook": "Webhook 地址，由 opendesk 在你的账户中注册",
+    "webhook": "Webhook 地址，由 PerfNext Desk 在你的账户中注册",
     "rotate": {
       "label": "更换 {{name}} 的凭据",
       "title": "更换 {{name}} 的凭据",
@@ -979,7 +979,7 @@
     },
     "disconnectLabel": "断开 {{name}}",
     "disconnectTitle": "断开电话系统？",
-    "disconnectBody": "opendesk 会从 {{name}} 中移除自己的 Webhook，并停止记录新的来电。已记录在工单上的通话会保留。",
+    "disconnectBody": "PerfNext Desk 会从 {{name}} 中移除自己的 Webhook，并停止记录新的来电。已记录在工单上的通话会保留。",
     "disconnect": "断开",
     "disconnected": "电话系统已断开。",
     "disconnectError": "无法断开电话系统。",
@@ -997,7 +997,7 @@
       "assignHint": "没有归属的工单会分配给接听该通话的同事。同事按邮箱匹配。",
       "cards": "在 Aircall 中显示来电人",
       "cardsHint": "通话响铃时，Aircall 会显示来电人、这通电话要记录的工单以及其最近的工单。",
-      "dial": "从 opendesk 拨号",
+      "dial": "从 PerfNext Desk 拨号",
       "dialHint": "联系人和工单上的电话号码会打开你的电话应用。把 {{name}} 设为电话链接的默认应用，即可用它拨号。"
     },
     "automations": {
@@ -1030,17 +1030,17 @@
     },
     "connect": {
       "title": "连接 {{name}}",
-      "aircallSetup": "在 Aircall 中打开 Integrations & API，再打开 API keys，创建一个密钥。把它的 API ID 和 令牌 粘贴到这里：opendesk 会在你的账户中注册自己的 Webhook，不会动其他的。",
+      "aircallSetup": "在 Aircall 中打开 Integrations & API，再打开 API keys，创建一个密钥。把它的 API ID 和 令牌 粘贴到这里：PerfNext Desk 会在你的账户中注册自己的 Webhook，不会动其他的。",
       "cancel": "取消",
       "submit": "连接",
       "connected": "{{name}} 已连接。",
       "error": "无法连接 {{name}}。",
-      "voysSetup": "在 Voys Freedom 中打开你的个人设置，复制你的 API 令牌。请使用有通话录音权限的管理员 令牌，这样转写和摘要也会一并获取。接下来，在 Voys 中添加 opendesk 的 Webhook 地址。"
+      "voysSetup": "在 Voys Freedom 中打开你的个人设置，复制你的 API 令牌。请使用有通话录音权限的管理员 令牌，这样转写和摘要也会一并获取。接下来，在 Voys 中添加 PerfNext Desk 的 Webhook 地址。"
     },
     "webhookManual": "Webhook 地址，需在 {{name}} 中添加为通话通知",
-    "disconnectBodyManual": "opendesk 会停止记录来自 {{name}} 的新来电。请同时在 {{name}} 中移除通话通知。已记录在工单上的通话会保留。",
+    "disconnectBodyManual": "PerfNext Desk 会停止记录来自 {{name}} 的新来电。请同时在 {{name}} 中移除通话通知。已记录在工单上的通话会保留。",
     "hook": {
-      "title": "在 {{name}} 中添加 opendesk",
+      "title": "在 {{name}} 中添加 PerfNext Desk",
       "description": "把该地址添加为通话通知后，{{name}} 就会把来电发送到这里。",
       "done": "完成",
       "rotate": "生成新地址",
@@ -1051,7 +1051,7 @@
     },
     "voys": {
       "step1": "在 Voys Freedom 中打开 Integratie，再打开 Gespreksnotificaties，然后点击 Toevoegen。",
-      "step2": "输入描述，例如 opendesk，并把服务选择为 Custom。",
+      "step2": "输入描述，例如 PerfNext Desk，并把服务选择为 Custom。",
       "step3": "把 Webhook 地址粘贴为“Web hook URL”。",
       "step4": "勾选摘要和转写事件（需要 Voys Intelligence），然后点击 Opslaan。",
       "step5": "拨打一个测试电话：来电一接入，连接状态就会显示“接听正常”。"
@@ -1059,7 +1059,7 @@
   },
   "folders": {
     "title": "文件夹",
-    "description": "opendesk 会从你的 IMAP 服务器上的这些文件夹收取邮件。请选择服务器规则把支持邮件归入的文件夹，例如发往别名的邮件。同一封邮件出现在多个文件夹中时，只会成为一条工单消息。",
+    "description": "PerfNext Desk 会从你的 IMAP 服务器上的这些文件夹收取邮件。请选择服务器规则把支持邮件归入的文件夹，例如发往别名的邮件。同一封邮件出现在多个文件夹中时，只会成为一条工单消息。",
     "inbox": "收件箱",
     "choose": "选择文件夹",
     "done": "完成",

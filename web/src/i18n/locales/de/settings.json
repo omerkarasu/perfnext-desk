@@ -402,7 +402,10 @@
     "productMailHint": "Die eigenen Mailkonten der Mitglieder, mit ihren Postfächern synchronisiert.",
     "productPages": "Seiten",
     "productPagesHint": "Die eigenen Seiten, Datenbanken und Leinwände deines Teams, getrennt vom Wiki.",
-    "mailUnavailable": {"instance_disabled": "Mail ist für diese Instanz ausgeschaltet.", "plan": "Mail gibt es in den Tarifen Pro und Premium. Upgrade, um es zu nutzen."},
+    "mailUnavailable": {
+      "instance_disabled": "Mail ist für diese Instanz ausgeschaltet.",
+      "plan": "Mail gibt es in den Tarifen Pro und Premium. Upgrade, um es zu nutzen."
+    },
     "productKept": "Nichts wird gelöscht",
     "productKeptHint": "Tickets, Mails, Seiten und Verbindungen bleiben erhalten, solange ein Produkt aus ist. Eingehende E-Mails, Anrufe und Chatnachrichten warten und werden fortgesetzt, sobald Tickets wieder an ist.",
     "helpCenter": "Hilfecenter",
@@ -443,7 +446,7 @@
     "subjectNumberOff": "Betreffs werden ohne Ticketnummer gesendet, und Antworten werden über den Verlauf dem Ticket zugeordnet. Eine E-Mail, die das Gespräch beginnt, etwa die erste eines Tickets, das ein Agent eröffnet hat, behält die Nummer, wenn das Postfach so sendet, dass sich die Kennung der E-Mail ändert (Microsoft, manche Google-Verbindungen, Amazon SES). So findet die Antwort des Kunden immer ihr Ticket.",
     "reports": "Berichte",
     "onlineTime": "Online-Zeit der Agents",
-    "onlineTimeOn": "Erfasst die Zeit, in der jedes Mitglied opendesk mit dem Status Online geöffnet hat, für Berichte → Agents. Schalte sie aus, wo ihre Erfassung die Zustimmung des Teams oder eine Betriebsvereinbarung braucht.",
+    "onlineTimeOn": "Erfasst die Zeit, in der jedes Mitglied PerfNext Desk mit dem Status Online geöffnet hat, für Berichte → Agents. Schalte sie aus, wo ihre Erfassung die Zustimmung des Teams oder eine Betriebsvereinbarung braucht.",
     "onlineTimeOff": "Es wird keine Online-Zeit erfasst oder in den Berichten gezeigt. Speichern mit ausgeschalteter Option löscht die bisher erfasste Online-Zeit.",
     "teamMembers": "Ein Team nach seinen Mitgliedern zählen",
     "teamMembersOn": "Die Zahlen eines Teams in den Berichten zählen auch die Tickets, die seinen Leads und Mitgliedern zugewiesen sind, und Berichte → Agenten listet nur sie auf, jeweils mit ihrer gesamten Arbeit. Für Teams, die Personen bündeln, statt weitergeleitete Tickets zu erhalten.",
@@ -608,7 +611,7 @@
       "digestAt": "Zusammenfassung senden um",
       "digestAtHint": "In deiner Zeitzone. Jeder Workspace sendet seine eigene Zusammenfassung.",
       "timezone": "Zeitzone",
-      "limits": "Nie mehr als {{perHour}} E-Mails pro Stunde oder {{perDay}} pro Tag. Solange du opendesk in diesem Workspace nutzt, wird nichts gemailt, und was du in der App gelesen hast, wird nie gemailt. Mehrere Benachrichtigungen kommen zusammen in einer E-Mail.",
+      "limits": "Nie mehr als {{perHour}} E-Mails pro Stunde oder {{perDay}} pro Tag. Solange du PerfNext Desk in diesem Workspace nutzt, wird nichts gemailt, und was du in der App gelesen hast, wird nie gemailt. Mehrere Benachrichtigungen kommen zusammen in einer E-Mail.",
       "sentTo": "Gesendet an",
       "confirmed": "Bestätigt",
       "notConfirmed": "Nicht bestätigt",
@@ -668,8 +671,8 @@
       "alwaysOn": "In der App immer an",
       "emailOffShort": "aus",
       "emailOff": "Benachrichtigungs-E-Mails sind aus. Wähle oben einen Zeitplan, um sie wieder zu senden. Deine Einstellungen hier bleiben erhalten.",
-      "phoneHint": "Handy: die opendesk-App fürs iPhone. Jedes Handy kann in den Einstellungen der App zusätzlich eigene Arten stummschalten.",
-      "desktopHint": "Desktop: in der opendesk-Desktop-App oder in diesem Browser, sobald du Benachrichtigungen erlaubst, während opendesk im Hintergrund oder geschlossen ist.",
+      "phoneHint": "Handy: die PerfNext Desk-App fürs iPhone. Jedes Handy kann in den Einstellungen der App zusätzlich eigene Arten stummschalten.",
+      "desktopHint": "Desktop: in der PerfNext Desk-Desktop-App oder in diesem Browser, sobald du Benachrichtigungen erlaubst, während PerfNext Desk im Hintergrund oder geschlossen ist.",
       "urgent": "Dringend",
       "urgentHint": "Kann früher gemailt werden, im Abstand von mindestens {{gap}}"
     },
@@ -783,10 +786,10 @@
       "emailOffHint": "In der App siehst du weiterhin alles. Wenn du E-Mails wieder einschaltest, werden sie sofort gesendet, aber so verteilt, dass dein Posteingang nie überläuft."
     },
     "desktop": {
-      "blocked": "Benachrichtigungen für opendesk sind auf diesem Computer blockiert. Erlaube sie in deinen Systemeinstellungen: auf einem Mac unter Systemeinstellungen, Mitteilungen, opendesk; unter Windows unter Einstellungen, System, Benachrichtigungen.",
-      "blockedBrowser": "Benachrichtigungen für opendesk sind in diesem Browser blockiert. Erlaube sie in den Website-Einstellungen neben der Adressleiste.",
-      "ask": "opendesk hat diesen Computer noch nicht um Erlaubnis gebeten, Benachrichtigungen anzuzeigen.",
-      "askBrowser": "opendesk hat diesen Browser noch nicht um Erlaubnis gebeten, Benachrichtigungen anzuzeigen.",
+      "blocked": "Benachrichtigungen für PerfNext Desk sind auf diesem Computer blockiert. Erlaube sie in deinen Systemeinstellungen: auf einem Mac unter Systemeinstellungen, Mitteilungen, PerfNext Desk; unter Windows unter Einstellungen, System, Benachrichtigungen.",
+      "blockedBrowser": "Benachrichtigungen für PerfNext Desk sind in diesem Browser blockiert. Erlaube sie in den Website-Einstellungen neben der Adressleiste.",
+      "ask": "PerfNext Desk hat diesen Computer noch nicht um Erlaubnis gebeten, Benachrichtigungen anzuzeigen.",
+      "askBrowser": "PerfNext Desk hat diesen Browser noch nicht um Erlaubnis gebeten, Benachrichtigungen anzuzeigen.",
       "allow": "Benachrichtigungen erlauben"
     }
   },

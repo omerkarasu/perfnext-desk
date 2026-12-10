@@ -59,7 +59,7 @@
   },
   "clients": {
     "title": "AI 客户端",
-    "description": "在 Claude、ChatGPT、Cursor、VS Code 和其他 MCP 客户端中使用 opendesk。它们会按你授予的权限处理工单、联系人和帮助文章。",
+    "description": "在 Claude、ChatGPT、Cursor、VS Code 和其他 MCP 客户端中使用 PerfNext Desk。它们会按你授予的权限处理工单、联系人和帮助文章。",
     "server": "MCP 服务器 URL",
     "serverHint": "使用 OAuth 登录的客户端只需要这个地址。",
     "setupTitle": "连接客户端",
@@ -68,9 +68,9 @@
     "keyBadge": "API 密钥",
     "keyPlaceholder": "od_live_...",
     "steps": {
-      "claude": "在 Claude 中打开设置，进入连接器，选择添加自定义连接器。粘贴 URL 并选择连接。登录 opendesk 并批准。",
-      "chatgpt": "在 ChatGPT 中，用开发者模式添加连接器，填入此 URL 并使用 OAuth 认证。登录 opendesk 并批准。",
-      "claudeCode": "在你的终端中运行。首次使用该服务器时，Claude Code 会打开 opendesk 让你登录。",
+      "claude": "在 Claude 中打开设置，进入连接器，选择添加自定义连接器。粘贴 URL 并选择连接。登录 PerfNext Desk 并批准。",
+      "chatgpt": "在 ChatGPT 中，用开发者模式添加连接器，填入此 URL 并使用 OAuth 认证。登录 PerfNext Desk 并批准。",
+      "claudeCode": "在你的终端中运行。首次使用该服务器时，Claude Code 会打开 PerfNext Desk 让你登录。",
       "claudeCodeKey": "或者不登录，改为在请求头中发送 API 密钥：",
       "claudeDesktop": "建议使用支持登录的连接器（参见 Claude）。若要使用 API 密钥，请打开设置，进入开发者，然后编辑配置，添加以下内容并重启 Claude Desktop。需要 Node.js。",
       "cursor": "把这内容加到 ~/.cursor/mcp.json 可对所有项目生效，或加到单个项目的 .cursor/mcp.json。然后在 Cursor 设置中查看 MCP。",
@@ -116,7 +116,7 @@
     "revokeBody": "它会立即失效，需要重新登录才能再次连接。",
     "revokeError": "无法断开该客户端。",
     "emptyTitle": "还没有连接任何客户端",
-    "emptyBody": "用上面的 URL 在 Claude 或 ChatGPT 中将 opendesk 添加为连接器。批准后它会显示在这里。",
+    "emptyBody": "用上面的 URL 在 Claude 或 ChatGPT 中将 PerfNext Desk 添加为连接器。批准后它会显示在这里。",
     "emptyTipSignIn": "登录即可，无需复制密钥",
     "emptyTipRole": "权限不会超过你的角色允许的范围",
     "error": "无法加载已连接的客户端。",
@@ -134,8 +134,8 @@
     "settings:read": "读取同事、团队和报表"
   },
   "consent": {
-    "title": "将 {{name}} 连接到 opendesk",
-    "subtitle": "{{name}} 想以你的身份在 opendesk 中操作。",
+    "title": "将 {{name}} 连接到 PerfNext Desk",
+    "subtitle": "{{name}} 想以你的身份在 PerfNext Desk 中操作。",
     "workspace": "工作区",
     "access": "它将可以",
     "notIncluded": "不包含：你在该工作区中的角色无法执行此操作",
@@ -154,6 +154,6 @@
     "noWorkspaceTitle": "你还不在任何工作区中",
     "noWorkspaceBody": "创建或加入一个工作区，然后重新连接该应用。",
     "error": "出了点问题。请重试。",
-    "goHome": "前往 opendesk"
+    "goHome": "前往 PerfNext Desk"
   }
 }

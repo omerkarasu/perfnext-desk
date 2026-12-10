@@ -15,19 +15,51 @@
     "error": "Couldn't load the setup steps.",
     "retry": "Try again",
     "steps": {
-      "ai_on": { "title": "Turn on AI", "why": "Ollie needs AI switched on for the workspace before it can answer anyone.", "action": "Open AI settings" },
-      "identity": { "title": "Name your agent and tell it how to help", "why": "A name, a picture and instructions make answers sound like your team.", "action": "Set up identity" },
-      "knowledge": { "title": "Give it something to know", "why": "Ollie answers only from published help articles and ready knowledge sources.", "action": "Add knowledge" },
-      "tools": { "title": "Connect tools", "why": "Let Ollie look up orders or accounts in your own systems.", "action": "Connect a tool" },
-      "playground": { "title": "Test it in the playground", "why": "Ask a few real questions and check the answers before visitors do.", "action": "Open the playground" },
-      "widget": { "title": "Install the chat widget", "why": "Visitors reach Ollie through the widget on your site.", "action": "Install the widget" },
-      "answers_on": { "title": "Let Ollie answer chats", "why": "Turn on answers so Ollie replies to visitors and hands off when it should.", "action": "Turn on answers" },
-      "email_answers": { "title": "Answer email too", "why": "Turn on Ollie for a mailbox to draft or send email replies.", "action": "Choose a mailbox" }
+      "ai_on": {
+        "title": "Turn on AI",
+        "why": "Ollie needs AI switched on for the workspace before it can answer anyone.",
+        "action": "Open AI settings"
+      },
+      "identity": {
+        "title": "Name your agent and tell it how to help",
+        "why": "A name, a picture and instructions make answers sound like your team.",
+        "action": "Set up identity"
+      },
+      "knowledge": {
+        "title": "Give it something to know",
+        "why": "Ollie answers only from published help articles and ready knowledge sources.",
+        "action": "Add knowledge"
+      },
+      "tools": {
+        "title": "Connect tools",
+        "why": "Let Ollie look up orders or accounts in your own systems.",
+        "action": "Connect a tool"
+      },
+      "playground": {
+        "title": "Test it in the playground",
+        "why": "Ask a few real questions and check the answers before visitors do.",
+        "action": "Open the playground"
+      },
+      "widget": {
+        "title": "Install the chat widget",
+        "why": "Visitors reach Ollie through the widget on your site.",
+        "action": "Install the widget"
+      },
+      "answers_on": {
+        "title": "Let Ollie answer chats",
+        "why": "Turn on answers so Ollie replies to visitors and hands off when it should.",
+        "action": "Turn on answers"
+      },
+      "email_answers": {
+        "title": "Answer email too",
+        "why": "Turn on Ollie for a mailbox to draft or send email replies.",
+        "action": "Choose a mailbox"
+      }
     }
   },
   "clients": {
     "title": "AI clients",
-    "description": "Use opendesk from Claude, ChatGPT, Cursor, VS Code and other MCP clients. They work your tickets, contacts and help articles with the access you give them.",
+    "description": "Use PerfNext Desk from Claude, ChatGPT, Cursor, VS Code and other MCP clients. They work your tickets, contacts and help articles with the access you give them.",
     "server": "MCP server URL",
     "serverHint": "Clients that sign in with OAuth need only this address.",
     "setupTitle": "Connect a client",
@@ -36,9 +68,9 @@
     "keyBadge": "API key",
     "keyPlaceholder": "od_live_...",
     "steps": {
-      "claude": "In Claude, open Settings, then Connectors, and choose Add custom connector. Paste the URL and select Connect. Sign in to opendesk and approve.",
-      "chatgpt": "In ChatGPT, add a connector in developer mode with this URL and OAuth authentication. Sign in to opendesk and approve.",
-      "claudeCode": "Run this in your terminal. Claude Code opens opendesk to sign in the first time you use the server.",
+      "claude": "In Claude, open Settings, then Connectors, and choose Add custom connector. Paste the URL and select Connect. Sign in to PerfNext Desk and approve.",
+      "chatgpt": "In ChatGPT, add a connector in developer mode with this URL and OAuth authentication. Sign in to PerfNext Desk and approve.",
+      "claudeCode": "Run this in your terminal. Claude Code opens PerfNext Desk to sign in the first time you use the server.",
       "claudeCodeKey": "Or send an API key as a header instead of signing in:",
       "claudeDesktop": "Prefer a connector with sign-in (see Claude). To use an API key, open Settings, then Developer, then Edit config, add this and restart Claude Desktop. It needs Node.js.",
       "cursor": "Add this to ~/.cursor/mcp.json for all projects, or .cursor/mcp.json for one. Then check Cursor Settings, MCP.",
@@ -84,7 +116,7 @@
     "revokeBody": "It stops working right away and needs to sign in again to reconnect.",
     "revokeError": "Couldn't disconnect the client.",
     "emptyTitle": "No clients connected yet",
-    "emptyBody": "Add opendesk as a connector in Claude or ChatGPT with the URL above. It shows up here once you approve it.",
+    "emptyBody": "Add PerfNext Desk as a connector in Claude or ChatGPT with the URL above. It shows up here once you approve it.",
     "emptyTipSignIn": "Sign in, no key to copy",
     "emptyTipRole": "Never more than your role allows",
     "error": "Couldn't load connected clients.",
@@ -102,8 +134,8 @@
     "settings:read": "Read teammates, teams and reports"
   },
   "consent": {
-    "title": "Connect {{name}} to opendesk",
-    "subtitle": "{{name}} wants to work in opendesk as you.",
+    "title": "Connect {{name}} to PerfNext Desk",
+    "subtitle": "{{name}} wants to work in PerfNext Desk as you.",
     "workspace": "Workspace",
     "access": "It will be able to",
     "notIncluded": "Not included: your role in this workspace can't do this",
@@ -122,6 +154,6 @@
     "noWorkspaceTitle": "You're not in a workspace yet",
     "noWorkspaceBody": "Create or join a workspace, then connect the app again.",
     "error": "Something went wrong. Try again.",
-    "goHome": "Go to opendesk"
+    "goHome": "Go to PerfNext Desk"
   }
 }

@@ -45,7 +45,7 @@
     "footerHint": "Kleingedrucktes unter jeder E-Mail, etwa deine Adresse oder ein Link zum Hilfecenter. Variablen sind möglich.",
     "footerPlaceholder": "Acme Inc, 1 Market Street, San Francisco",
     "customHtml": "Layout-HTML",
-    "customHint": "Der ganze E-Mail-Text. opendesk setzt die Nachricht dort ein, wo du {{content}} schreibst, die Signatur bei {{signature}} und frühere Nachrichten bei {{history}}.",
+    "customHint": "Der ganze E-Mail-Text. PerfNext Desk setzt die Nachricht dort ein, wo du {{content}} schreibst, die Signatur bei {{signature}} und frühere Nachrichten bei {{history}}.",
     "history": "Frühere Nachrichten",
     "historyHint": "Unter jeder Antwort zitiert, damit Kunden den Zusammenhang behalten. Notizen sind nie enthalten.",
     "historyNone": "Nicht zitieren",

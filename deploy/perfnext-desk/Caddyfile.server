@@ -1,0 +1,24 @@
+{
+	servers {
+		trusted_proxies static {$PERFNEXT_DESK_PROXY_SUBNET}
+		trusted_proxies_strict
+		timeouts {
+			read_header 15s
+			idle 5m
+		}
+	}
+}
+
+:80 {
+	header -Server
+
+	@socket path /socket /socket/*
+	handle @socket {
+		reverse_proxy perfnext-desk-gateway:4000
+	}
+
+	handle {
+		encode zstd gzip
+		reverse_proxy opendesk:8080
+	}
+}

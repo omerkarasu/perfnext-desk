@@ -47,9 +47,9 @@
     "readOnly": "Solo los propietarios y administradores pueden cambiar el plan.",
     "premiumSummary": "Pro con más espacio: $15 de uso de IA por puesto cada mes y más almacenamiento para el correo de Collab y las importaciones.",
     "complimentary": "De regalo",
-    "complimentaryUntil": "Un administrador de opendesk regaló {{plan}} a este espacio de trabajo hasta el {{date}}. Suscríbete para conservar un plan de pago después.",
-    "complimentaryUntilPaid": "Un administrador de opendesk regaló {{plan}} a este espacio de trabajo hasta el {{date}}. Después sigue tu suscripción.",
-    "complimentaryForever": "Un administrador de opendesk regaló {{plan}} a este espacio de trabajo, sin fecha de fin."
+    "complimentaryUntil": "Un administrador de PerfNext Desk regaló {{plan}} a este espacio de trabajo hasta el {{date}}. Suscríbete para conservar un plan de pago después.",
+    "complimentaryUntilPaid": "Un administrador de PerfNext Desk regaló {{plan}} a este espacio de trabajo hasta el {{date}}. Después sigue tu suscripción.",
+    "complimentaryForever": "Un administrador de PerfNext Desk regaló {{plan}} a este espacio de trabajo, sin fecha de fin."
   },
   "notice": {
     "pastDueTitle": "Tu último pago no se procesó",
@@ -239,7 +239,7 @@
     "kb_draft": "Borradores de artículos",
     "assistant": "Asistente",
     "assistant_peer": "Preguntar al Ollie de un compañero",
-    "app_help": "Preguntas sobre opendesk",
+    "app_help": "Preguntas sobre PerfNext Desk",
     "procedure": "Procedimientos que ejecutan las automatizaciones",
     "wiki_write": "Escritura en el wiki",
     "other": "Otro"

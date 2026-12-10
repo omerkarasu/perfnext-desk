@@ -67,12 +67,12 @@
     "helpDomain": "Help domain"
   },
   "update": {
-    "available": "opendesk {{version}} is available",
+    "available": "PerfNext Desk {{version}} is available",
     "releaseNotes": "Release notes",
     "auto": "This instance runs {{current}}. It installs at the next automatic update, after a backup.",
     "major": "A new major version, so automatic updates leave it to you: read the release notes first.",
     "runs": "This instance runs {{current}}.",
-    "both": "opendesk {{inMajor}} and {{latest}} are available",
+    "both": "PerfNext Desk {{inMajor}} and {{latest}} are available",
     "inMajorAuto": "This instance runs {{current}}. {{version}}, the newest {{series}} release, installs at the next automatic update, after a backup.",
     "inMajorRuns": "This instance runs {{current}}. {{version}} is the newest {{series}} release. Upgrade on the server, which backs up first:",
     "majorLater": "{{version}} is a new major version, so automatic updates leave it to you. Read its release notes, then run:",

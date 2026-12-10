@@ -146,7 +146,7 @@
       "starredHint": "按 s 给会话加星，方便随时找到。"
     },
     "noAccounts": {
-      "title": "把邮件接入 opendesk",
+      "title": "把邮件接入 PerfNext Desk",
       "description": "连接你的 Google、Microsoft 或 IMAP 账户，在这里阅读和回复邮件，可设为私有或与团队共享。",
       "action": "连接账户",
       "tipPrivate": "私有账户只有你能看到",
@@ -269,7 +269,7 @@
     "cc": "抄送 {{list}}",
     "bcc": "密送 {{list}}",
     "replyTo": "回复至 {{list}}",
-    "sentBy": "由 {{name}} 从 opendesk 发送",
+    "sentBy": "由 {{name}} 从 PerfNext Desk 发送",
     "expand": "显示来自 {{name}} 的消息",
     "collapse": "收起",
     "older_other": "{{count}} 条更早的消息",
@@ -427,7 +427,7 @@
   },
   "accounts": {
     "title": "邮件账户",
-    "description": "你自己的邮件账户，在 opendesk 里像邮件客户端一样阅读和回复。每次改动也会同步到你的服务商。",
+    "description": "你自己的邮件账户，在 PerfNext Desk 里像邮件客户端一样阅读和回复。每次改动也会同步到你的服务商。",
     "connect": "连接账户",
     "yours": "你的",
     "sharedWithYou": "共享给你的",
@@ -458,7 +458,7 @@
     "connected": "{{email}} 已连接，邮件正在同步。",
     "error": {
       "oauth_state": "登录已过期，或来自其他浏览器。请重试。",
-      "access_denied": "登录被取消，或被 Google 阻止。在 Google Workspace 上，可能需要管理员先信任 opendesk：相关步骤见“连接账户”的 Google 部分。",
+      "access_denied": "登录被取消，或被 Google 阻止。在 Google Workspace 上，可能需要管理员先信任 PerfNext Desk：相关步骤见“连接账户”的 Google 部分。",
       "provider_error": "服务商拒绝了连接。请稍后重试。",
       "account_conflict": "此工作区里已有人连接了该地址。",
       "collab_required": "Pro 和 Premium 套餐包含 Collab。升级后即可使用。",
@@ -513,13 +513,13 @@
     "connectButton": "连接账户",
     "connecting": "正在登录两台服务器",
     "failed": "无法登录",
-    "nothingDeleted": "opendesk 从不会在你的服务商处删除邮件。",
+    "nothingDeleted": "PerfNext Desk 从不会在你的服务商处删除邮件。",
     "history": "更早的邮件",
     "historyHint": "最近 30 天的邮件会先同步，更早的邮件会在后台陆续同步，你可以在账户设置里更改。",
     "historyNone": "仅最近 30 天",
     "workspace": {
-      "title": "使用 Google Workspace？管理员只需信任 opendesk 一次",
-      "hint": "如果 Google 提示访问被阻止，可由 Workspace 管理员为你的域名把 opendesk 标记为可信。之后该域名下的每个账户都能连接。",
+      "title": "使用 Google Workspace？管理员只需信任 PerfNext Desk 一次",
+      "hint": "如果 Google 提示访问被阻止，可由 Workspace 管理员为你的域名把 PerfNext Desk 标记为可信。之后该域名下的每个账户都能连接。",
       "s1": "以管理员身份登录 <b>admin.google.com</b>。",
       "open": "打开 Google 管理控制台",
       "s2": "依次进入 <b>安全</b>、<b>API 控件</b>、<b>应用访问控制</b>，然后选择 <b>配置新应用</b>。",
@@ -528,12 +528,12 @@
       "s4": "范围选择 <b>你组织中的全部</b> 或包含这些账户的组织单位。访问权限选择 <b>可信</b>，然后点 <b>完成</b>。"
     },
     "personalGmail": "这是个人 Gmail 地址。个人 Gmail 使用应用专用密码连接，无需 Google 登录。",
-    "methodStep": "opendesk 该如何连接？",
+    "methodStep": "PerfNext Desk 该如何连接？",
     "method": {
       "workspace": "Google Workspace",
       "workspaceHint": "公司自有域名上的账户",
       "signin": "使用 Google 登录",
-      "signinHint": "Workspace 管理员把 opendesk 标记为可信应用一次后，每个账户都用 Google 登录。",
+      "signinHint": "Workspace 管理员把 PerfNext Desk 标记为可信应用一次后，每个账户都用 Google 登录。",
       "recommended": "推荐",
       "personal": "个人 Gmail",
       "personalHint": "@gmail.com 或 @googlemail.com 账户",
@@ -584,8 +584,8 @@
     "lastError": "最近的错误",
     "disconnect": "断开连接",
     "disconnectTitle": "断开 {{email}}？",
-    "disconnectText": "它的邮件、评论和共享会从 opendesk 中移除。服务商处不会删除任何内容：你的邮件仍保留在你的账户里。",
-    "disconnectHint": "从 opendesk 中移除此账户及其邮件。服务商处不会删除任何内容。",
+    "disconnectText": "它的邮件、评论和共享会从 PerfNext Desk 中移除。服务商处不会删除任何内容：你的邮件仍保留在你的账户里。",
+    "disconnectHint": "从 PerfNext Desk 中移除此账户及其邮件。服务商处不会删除任何内容。",
     "disconnected": "{{email}} 已断开连接",
     "danger": "断开账户连接",
     "readOnly": "只有连接此账户的人，或共享账户的工作区管理员，才能修改它。",
@@ -599,8 +599,8 @@
     "signatureSync": {
       "two_way": "已与 Gmail 同步。这里的改动会更新到 Gmail，Gmail 中的改动也会显示在这里。",
       "read_only": "从 Gmail 读取。重新连接账户后即可在这里编辑你的 Gmail 签名。",
-      "microsoft": "Outlook 不向应用共享签名，所以此签名保存在 opendesk 中。",
-      "imap": "此签名保存在 opendesk 中。"
+      "microsoft": "Outlook 不向应用共享签名，所以此签名保存在 PerfNext Desk 中。",
+      "imap": "此签名保存在 PerfNext Desk 中。"
     },
     "getFromGmail": "从 Gmail 获取",
     "syncedAt": "上次同步：{{when}}",
@@ -610,7 +610,7 @@
       "two_way": "已与 Gmail 同步：这里的改动也会同步到 Gmail。",
       "read_only": "从 Gmail 读取。重新连接账户后即可在这里修改 Gmail 中的名称。",
       "microsoft": "在你于此处修改之前，会跟随你的 Microsoft 个人资料。",
-      "none": "此名称保存在 opendesk 中。"
+      "none": "此名称保存在 PerfNext Desk 中。"
     },
     "ooo": {
       "title": "外出回复",
@@ -778,7 +778,7 @@
   "addresses": {
     "title": "地址",
     "hint_google": "Gmail 允许此账户使用的发件地址。在 Gmail 设置（Accounts、Send mail as）中添加或移除；更改会在 15 分钟内显示在这里，使用“检查 Gmail”可立即获取。",
-    "hint_microsoft": "此邮箱用来发送的别名。Microsoft 不会把它们共享给 opendesk，所以请在这里添加。其组织必须允许用别名发送，否则 Outlook 会拒收该邮件。",
+    "hint_microsoft": "此邮箱用来发送的别名。Microsoft 不会把它们共享给 PerfNext Desk，所以请在这里添加。其组织必须允许用别名发送，否则 Outlook 会拒收该邮件。",
     "hint_imap": "此账户用来发送的其他地址。是否接受由它的 SMTP 服务器决定。",
     "add": "添加地址",
     "check": "检查 Gmail",
@@ -804,14 +804,14 @@
     "pendingHint": "Gmail 正在等待此地址被确认。打开 Gmail 发给它的确认链接后即可发送。在此之前它会显示在这里，但无法选用。",
     "primaryHint": "它的发件人名称和签名沿用上方账户的设置。",
     "usesAccountName": "使用账户的发件人名称",
-    "sync_pull": "保存在 opendesk，跟随 Gmail 中的更改",
-    "sync_none": "仅在 opendesk 中",
-    "syncLine_pull": "Gmail 只允许其他应用更改主地址的签名和发件人名称，因此此地址的这些信息保存在 opendesk，并会在你从此地址发送时使用。在 Gmail 中所做的更改仍会同步过来。",
-    "syncLine_none": "保存在 opendesk，并在你从此地址发送时使用。",
+    "sync_pull": "保存在 PerfNext Desk，跟随 Gmail 中的更改",
+    "sync_none": "仅在 PerfNext Desk 中",
+    "syncLine_pull": "Gmail 只允许其他应用更改主地址的签名和发件人名称，因此此地址的这些信息保存在 PerfNext Desk，并会在你从此地址发送时使用。在 Gmail 中所做的更改仍会同步过来。",
+    "syncLine_none": "保存在 PerfNext Desk，并在你从此地址发送时使用。",
     "edit": "编辑",
     "remove": "移除",
     "removeTitle": "移除 {{email}}？",
-    "removeText": "你将无法再在 opendesk 中从此地址发送邮件。服务商那边不会有任何变化。",
+    "removeText": "你将无法再在 PerfNext Desk 中从此地址发送邮件。服务商那边不会有任何变化。",
     "removed": "已移除 {{email}}。",
     "added": "已添加 {{email}}。",
     "saved": "已保存 {{email}}。",
@@ -825,7 +825,7 @@
     "asYou": "已为你填好",
     "from": "发件人",
     "yourMail": "你的邮件",
-    "kept": "使用了变量，因此保存在 opendesk；Gmail 保留它自己的设置。",
+    "kept": "使用了变量，因此保存在 PerfNext Desk；Gmail 保留它自己的设置。",
     "namePulled": "发件人名称已从 Gmail 更新",
     "varsHint": "点击变量来指定发件人：在共享账户中，每个人发出的邮件都带有自己的名字。",
     "vars": {
@@ -847,13 +847,13 @@
     "allMail": "全部邮件",
     "conversations": "会话",
     "since": "起始时间",
-    "sinceHint": "在 opendesk 已同步的邮件中对方最早的一条消息",
+    "sinceHint": "在 PerfNext Desk 已同步的邮件中对方最早的一条消息",
     "other": "其他会话",
     "noOther": "你能看到的邮件中没有与 {{name}} 的其他会话。",
     "showAll_other": "在邮件中显示全部 {{count}} 个",
     "files": "来自 {{name}} 的文件",
     "file": "文件",
-    "scope": "统计 opendesk 已同步且你能看到的邮件。垃圾箱和垃圾邮件不计入。",
+    "scope": "统计 PerfNext Desk 已同步且你能看到的邮件。垃圾箱和垃圾邮件不计入。",
     "error": "对方的会话没有加载出来。"
   },
   "history": {
@@ -864,10 +864,10 @@
       "microsoft": "Outlook",
       "imap": "你的邮件服务器"
     },
-    "coverage": "在 opendesk 中",
-    "coverageSince": "{{date}} 起的邮件在 opendesk 中。更早的邮件仍留在 {{provider}}。",
-    "coverageAll": "此账户的全部邮件都在 opendesk 中，最早可到 {{date}}。",
-    "coverageNone": "此账户的邮件还没有进入 opendesk。",
+    "coverage": "在 PerfNext Desk 中",
+    "coverageSince": "{{date}} 起的邮件在 PerfNext Desk 中。更早的邮件仍留在 {{provider}}。",
+    "coverageAll": "此账户的全部邮件都在 PerfNext Desk 中，最早可到 {{date}}。",
+    "coverageNone": "此账户的邮件还没有进入 PerfNext Desk。",
     "scope": "时间范围",
     "scopeHint": "导入期间新邮件仍会照常到达。",
     "scopes": {

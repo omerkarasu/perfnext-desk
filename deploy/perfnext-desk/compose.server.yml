@@ -1,0 +1,73 @@
+name: perfnext-desk
+
+services:
+  opendesk:
+    image: perfnext-desk/app:v0.4.23-perfnext.1
+    build:
+      args:
+        VERSION: v0.4.23-perfnext.1
+    environment:
+      UPDATE_CHECK: "false"
+      STORAGE_DRIVER: local
+      TRUSTED_PROXY_HOPS: "2"
+      MAIL_DRIVER: smtp
+      MAIL_FROM: ${MAIL_FROM:-PerfNext Desk <noreply@perfnext.com>}
+      SMTP_HOST: ${SMTP_HOST:-mail.perfnext.com}
+      SMTP_PORT: ${SMTP_PORT:-465}
+      SMTP_TLS: ${SMTP_TLS:-tls}
+      SMTP_USERNAME: ${SMTP_USERNAME:-noreply@perfnext.com}
+      SMTP_PASSWORD: ${SMTP_PASSWORD:?set SMTP_PASSWORD in .env}
+      MAILBOX_IMAP: "true"
+      MAILBOX_SYSTEM_SEND: "true"
+
+  realtime:
+    image: ghcr.io/useopendesk/realtime:v0.4.23
+    environment:
+      TRUSTED_PROXY_HOPS: "2"
+    networks:
+      internal:
+        aliases:
+          - perfnext-desk-gateway
+
+  caddy:
+    ports: !reset []
+    environment:
+      PERFNEXT_DESK_PROXY_SUBNET: ${PERFNEXT_DESK_PROXY_SUBNET:-10.0.1.0/24}
+    volumes: !override
+      - ./deploy/perfnext-desk/Caddyfile.server:/etc/caddy/Caddyfile:ro
+    networks: !override [internal, dokploy-network]
+    labels:
+      - traefik.enable=true
+      - traefik.docker.network=dokploy-network
+      - traefik.http.routers.perfnext-desk.rule=Host(`desk.perfnext.com`)
+      - traefik.http.routers.perfnext-desk.entrypoints=websecure
+      - traefik.http.routers.perfnext-desk.tls=true
+      - traefik.http.routers.perfnext-desk.tls.certresolver=letsencrypt
+      - traefik.http.routers.perfnext-desk.middlewares=perfnext-hsts-300@file
+      - traefik.http.routers.perfnext-desk.observability.accesslogs=false
+      - traefik.http.routers.perfnext-desk.service=perfnext-desk
+      - traefik.http.routers.perfnext-desk-http.rule=Host(`desk.perfnext.com`)
+      - traefik.http.routers.perfnext-desk-http.entrypoints=web
+      - traefik.http.routers.perfnext-desk-http.middlewares=perfnext-desk-https
+      - traefik.http.routers.perfnext-desk-http.observability.accesslogs=false
+      - traefik.http.routers.perfnext-desk-http.service=perfnext-desk
+      - traefik.http.middlewares.perfnext-desk-https.redirectscheme.scheme=https
+      - traefik.http.middlewares.perfnext-desk-https.redirectscheme.permanent=true
+      - traefik.http.services.perfnext-desk.loadbalancer.server.port=80
+    depends_on:
+      opendesk:
+        condition: service_healthy
+      realtime:
+        condition: service_healthy
+
+networks:
+  internal:
+    ipam:
+      config:
+        - subnet: 10.235.249.0/27
+  edge:
+    ipam:
+      config:
+        - subnet: 10.235.249.32/27
+  dokploy-network:
+    external: true

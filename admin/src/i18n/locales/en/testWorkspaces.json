@@ -6,7 +6,7 @@
   "actionsFor": "Actions for {{name}}",
   "empty": {
     "title": "No test workspaces",
-    "hint": "Make one to demo opendesk with realistic data, or to try something without touching a customer's workspace. It is deleted on the day you choose.",
+    "hint": "Make one to demo PerfNext Desk with realistic data, or to try something without touching a customer's workspace. It is deleted on the day you choose.",
     "tipPassword": "Owners get a test account with a password that expires",
     "tipCounts": "Test workspaces stay out of the overview's counts"
   },

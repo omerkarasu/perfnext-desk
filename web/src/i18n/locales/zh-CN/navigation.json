@@ -238,7 +238,7 @@
     "closeTicket": "关闭",
     "markTicket": "标记为 {{status}}",
     "send": "发送",
-    "description": "opendesk 里的大部分操作都能不用鼠标完成。",
+    "description": "PerfNext Desk 里的大部分操作都能不用鼠标完成。",
     "draftWithOllie": "在回复框里用 Ollie 起草回复"
   },
   "navigation": "导航"

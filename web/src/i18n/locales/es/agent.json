@@ -359,7 +359,7 @@
     "autoWarning": "Esta herramienta hace cambios y se ejecuta sin preguntar al visitante.",
     "addTitle": "Conectar un servidor MCP",
     "editTitle": "Editar conexión",
-    "addDescription": "Un servidor MCP remoto por HTTPS. opendesk lista sus herramientas y envía quién es el visitante en cada llamada.",
+    "addDescription": "Un servidor MCP remoto por HTTPS. PerfNext Desk lista sus herramientas y envía quién es el visitante en cada llamada.",
     "addSubmit": "Conectar",
     "addAndConnect": "Añadir e iniciar sesión",
     "name": "Nombre",
@@ -411,8 +411,8 @@
       "destructiveNote": "Esto se ejecuta de verdad, sea cual sea la política."
     },
     "clients": {
-      "title": "Conectar clientes de IA a opendesk",
-      "description": "opendesk también es un servidor MCP. Claude, Cursor, VS Code o cualquier cliente MCP puede buscar tickets, responder y actualizarlos, con los alcances de una clave de API.",
+      "title": "Conectar clientes de IA a PerfNext Desk",
+      "description": "PerfNext Desk también es un servidor MCP. Claude, Cursor, VS Code o cualquier cliente MCP puede buscar tickets, responder y actualizarlos, con los alcances de una clave de API.",
       "keys": "Crear una clave de API",
       "docs": "Guía de configuración",
       "scopes": "Envía la clave como Authorization: Bearer. El cliente obtiene exactamente los alcances de la clave."

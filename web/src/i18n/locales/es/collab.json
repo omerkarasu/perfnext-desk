@@ -152,7 +152,7 @@
       "starredHint": "Destaca una conversación con s para tenerla cerca."
     },
     "noAccounts": {
-      "title": "Trae tu correo a opendesk",
+      "title": "Trae tu correo a PerfNext Desk",
       "description": "Conecta tu cuenta de Google, Microsoft o IMAP para leerlo y responderlo aquí, mantenerlo privado o compartirlo con tu equipo.",
       "action": "Conectar una cuenta",
       "tipPrivate": "Las cuentas privadas las ves solo tú",
@@ -314,7 +314,7 @@
     "cc": "cc {{list}}",
     "bcc": "cco {{list}}",
     "replyTo": "Responder a {{list}}",
-    "sentBy": "Enviado por {{name}} desde opendesk",
+    "sentBy": "Enviado por {{name}} desde PerfNext Desk",
     "expand": "Mostrar el mensaje de {{name}}",
     "collapse": "Contraer",
     "older_one": "{{count}} mensaje anterior",
@@ -480,7 +480,7 @@
   },
   "accounts": {
     "title": "Cuentas de correo",
-    "description": "Tus propias cuentas de correo, que lees y respondes en opendesk como en un cliente de correo. Cada cambio también ocurre en tu proveedor.",
+    "description": "Tus propias cuentas de correo, que lees y respondes en PerfNext Desk como en un cliente de correo. Cada cambio también ocurre en tu proveedor.",
     "connect": "Conectar una cuenta",
     "yours": "Tuyas",
     "sharedWithYou": "Compartidas contigo",
@@ -511,7 +511,7 @@
     "connected": "{{email}} está conectada. Su correo se está sincronizando.",
     "error": {
       "oauth_state": "El inicio de sesión caducó o vino de otro navegador. Inténtalo de nuevo.",
-      "access_denied": "Se canceló el inicio de sesión o Google lo bloqueó. En Google Workspace, puede que un administrador tenga que confiar en opendesk primero: los pasos están en Conectar cuenta, Google.",
+      "access_denied": "Se canceló el inicio de sesión o Google lo bloqueó. En Google Workspace, puede que un administrador tenga que confiar en PerfNext Desk primero: los pasos están en Conectar cuenta, Google.",
       "provider_error": "El proveedor rechazó la conexión. Inténtalo de nuevo en un momento.",
       "account_conflict": "Alguien de este espacio de trabajo ya conectó esa dirección.",
       "collab_required": "Collab está en los planes Pro y Premium. Mejora tu plan para usarlo.",
@@ -566,13 +566,13 @@
     "connectButton": "Conectar cuenta",
     "connecting": "Iniciando sesión en los dos servidores",
     "failed": "No se pudo iniciar sesión",
-    "nothingDeleted": "opendesk nunca elimina correo en tu proveedor.",
+    "nothingDeleted": "PerfNext Desk nunca elimina correo en tu proveedor.",
     "history": "Correo anterior",
     "historyHint": "Primero llegan los últimos 30 días. El correo anterior sigue en segundo plano, y puedes cambiar esto en los ajustes de la cuenta.",
     "historyNone": "Solo los últimos 30 días",
     "workspace": {
-      "title": "¿Usas Google Workspace? Tu administrador confía en opendesk una sola vez",
-      "hint": "Si Google dice que el acceso está bloqueado, un administrador de Workspace marca opendesk como de confianza para tu dominio. Después, todas las cuentas de ese dominio pueden conectarse.",
+      "title": "¿Usas Google Workspace? Tu administrador confía en PerfNext Desk una sola vez",
+      "hint": "Si Google dice que el acceso está bloqueado, un administrador de Workspace marca PerfNext Desk como de confianza para tu dominio. Después, todas las cuentas de ese dominio pueden conectarse.",
       "s1": "Inicia sesión en <b>admin.google.com</b> como administrador.",
       "open": "Abrir Google Admin",
       "s2": "Ve a <b>Seguridad</b>, <b>Controles de API</b>, <b>Control de acceso de aplicaciones</b> y elige <b>Configurar nueva aplicación</b>.",
@@ -581,12 +581,12 @@
       "s4": "En el alcance, elige <b>Toda tu organización</b> o las unidades organizativas con las cuentas. En el acceso, elige <b>De confianza</b> y luego <b>Finalizar</b>."
     },
     "personalGmail": "Esta es una dirección de Gmail personal. El Gmail personal se conecta con una contraseña de aplicación, sin iniciar sesión con Google.",
-    "methodStep": "¿Cómo debe conectarse opendesk?",
+    "methodStep": "¿Cómo debe conectarse PerfNext Desk?",
     "method": {
       "workspace": "Google Workspace",
       "workspaceHint": "Una cuenta del dominio de tu empresa",
       "signin": "Iniciar sesión con Google",
-      "signinHint": "El administrador de Workspace marca opendesk como aplicación de confianza una sola vez y después cada cuenta inicia sesión con Google.",
+      "signinHint": "El administrador de Workspace marca PerfNext Desk como aplicación de confianza una sola vez y después cada cuenta inicia sesión con Google.",
       "recommended": "Recomendado",
       "personal": "Gmail personal",
       "personalHint": "Una cuenta @gmail.com o @googlemail.com",
@@ -638,8 +638,8 @@
     "lastError": "Último error",
     "disconnect": "Desconectar",
     "disconnectTitle": "¿Desconectar {{email}}?",
-    "disconnectText": "Su correo, sus comentarios y lo compartido salen de opendesk. No se elimina nada en el proveedor: tu correo sigue en tu cuenta.",
-    "disconnectHint": "Quita la cuenta y su correo de opendesk. No se elimina nada en el proveedor.",
+    "disconnectText": "Su correo, sus comentarios y lo compartido salen de PerfNext Desk. No se elimina nada en el proveedor: tu correo sigue en tu cuenta.",
+    "disconnectHint": "Quita la cuenta y su correo de PerfNext Desk. No se elimina nada en el proveedor.",
     "disconnected": "Se desconectó {{email}}",
     "danger": "Desconectar cuenta",
     "readOnly": "Solo quien la conectó, o un administrador del espacio de trabajo si es compartida, puede cambiarla.",
@@ -653,8 +653,8 @@
     "signatureSync": {
       "two_way": "Sincronizada con Gmail. Los cambios aquí también actualizan Gmail, y los cambios en Gmail aparecen aquí.",
       "read_only": "Se lee desde Gmail. Reconecta la cuenta para editar tu firma de Gmail desde aquí.",
-      "microsoft": "Outlook no comparte las firmas con las aplicaciones, así que esta firma vive en opendesk.",
-      "imap": "Esta firma vive en opendesk."
+      "microsoft": "Outlook no comparte las firmas con las aplicaciones, así que esta firma vive en PerfNext Desk.",
+      "imap": "Esta firma vive en PerfNext Desk."
     },
     "getFromGmail": "Traer de Gmail",
     "syncedAt": "Última sincronización {{when}}",
@@ -664,7 +664,7 @@
       "two_way": "Sincronizado con Gmail: un cambio aquí también lo cambia en Gmail.",
       "read_only": "Se lee desde Gmail. Reconecta la cuenta para cambiarlo en Gmail desde aquí.",
       "microsoft": "Sigue tu perfil de Microsoft hasta que lo cambies aquí.",
-      "none": "Este nombre vive en opendesk."
+      "none": "Este nombre vive en PerfNext Desk."
     },
     "ooo": {
       "title": "Fuera de la oficina",
@@ -837,7 +837,7 @@
   "addresses": {
     "title": "Direcciones",
     "hint_google": "Las direcciones con las que Gmail deja enviar a esta cuenta. Agrégalas o quítalas en los ajustes de Gmail (Cuentas, Enviar correo como). Los cambios aparecen aquí en 15 minutos, o ahora con Revisar Gmail.",
-    "hint_microsoft": "Alias desde los que envía este buzón. Microsoft no los comparte con opendesk, así que añádelos aquí. Su organización tiene que permitir enviar desde alias, o Outlook rechaza el mensaje.",
+    "hint_microsoft": "Alias desde los que envía este buzón. Microsoft no los comparte con PerfNext Desk, así que añádelos aquí. Su organización tiene que permitir enviar desde alias, o Outlook rechaza el mensaje.",
     "hint_imap": "Otras direcciones desde las que envía esta cuenta. Su servidor SMTP decide si las acepta.",
     "add": "Añadir dirección",
     "check": "Revisar Gmail",
@@ -865,14 +865,14 @@
     "pendingHint": "Gmail espera la confirmación de esta dirección. Abre el enlace que Gmail le envió y entonces podrá enviar. Hasta entonces aparece aquí, pero no se puede elegir.",
     "primaryHint": "Su nombre del remitente y su firma son los de la cuenta, más arriba.",
     "usesAccountName": "Usa el nombre del remitente de la cuenta",
-    "sync_pull": "Se guarda en opendesk y sigue los cambios de Gmail",
-    "sync_none": "Solo en opendesk",
-    "syncLine_pull": "Gmail solo deja que otras aplicaciones cambien la firma y el nombre del remitente de la dirección principal, así que los de esta dirección se guardan en opendesk y se usan cuando envías desde ella. Los cambios hechos en Gmail siguen llegando.",
-    "syncLine_none": "Se guarda en opendesk y se usa cuando envías desde esta dirección.",
+    "sync_pull": "Se guarda en PerfNext Desk y sigue los cambios de Gmail",
+    "sync_none": "Solo en PerfNext Desk",
+    "syncLine_pull": "Gmail solo deja que otras aplicaciones cambien la firma y el nombre del remitente de la dirección principal, así que los de esta dirección se guardan en PerfNext Desk y se usan cuando envías desde ella. Los cambios hechos en Gmail siguen llegando.",
+    "syncLine_none": "Se guarda en PerfNext Desk y se usa cuando envías desde esta dirección.",
     "edit": "Editar",
     "remove": "Quitar",
     "removeTitle": "¿Quitar {{email}}?",
-    "removeText": "Ya no podrás enviar desde esta dirección en opendesk. No cambia nada en el proveedor.",
+    "removeText": "Ya no podrás enviar desde esta dirección en PerfNext Desk. No cambia nada en el proveedor.",
     "removed": "Se quitó {{email}}.",
     "added": "Se añadió {{email}}.",
     "saved": "Se guardó {{email}}.",
@@ -886,7 +886,7 @@
     "asYou": "Completado para ti",
     "from": "De",
     "yourMail": "Tu correo",
-    "kept": "Usa variables, así que se guarda en opendesk. Gmail conserva la suya.",
+    "kept": "Usa variables, así que se guarda en PerfNext Desk. Gmail conserva la suya.",
     "namePulled": "Nombre del remitente actualizado desde Gmail",
     "varsHint": "Haz clic en una variable para nombrar a quien envía: en una cuenta compartida, el correo de cada persona lleva su propio nombre.",
     "vars": {
@@ -910,7 +910,7 @@
     "allMail": "Todo el correo",
     "conversations": "Conversaciones",
     "since": "Desde",
-    "sinceHint": "Su mensaje más antiguo dentro del correo que opendesk sincronizó",
+    "sinceHint": "Su mensaje más antiguo dentro del correo que PerfNext Desk sincronizó",
     "other": "Otras conversaciones",
     "noOther": "No hay otras conversaciones con {{name}} en el correo que puedes ver.",
     "showAll_one": "Mostrar {{count}} conversación en Correo",
@@ -918,7 +918,7 @@
     "showAll_many": "Mostrar todas las {{count}} en Correo",
     "files": "Archivos de {{name}}",
     "file": "Archivo",
-    "scope": "Cuenta el correo que opendesk sincronizó y que puedes ver. Quedan fuera la papelera y el spam.",
+    "scope": "Cuenta el correo que PerfNext Desk sincronizó y que puedes ver. Quedan fuera la papelera y el spam.",
     "error": "No se cargaron sus conversaciones."
   },
   "history": {
@@ -929,10 +929,10 @@
       "microsoft": "Outlook",
       "imap": "tu servidor de correo"
     },
-    "coverage": "En opendesk",
-    "coverageSince": "El correo desde {{date}} está en opendesk. El correo anterior se queda en {{provider}}.",
-    "coverageAll": "Todo el correo de esta cuenta está en opendesk, desde {{date}}.",
-    "coverageNone": "Todavía no hay correo de esta cuenta en opendesk.",
+    "coverage": "En PerfNext Desk",
+    "coverageSince": "El correo desde {{date}} está en PerfNext Desk. El correo anterior se queda en {{provider}}.",
+    "coverageAll": "Todo el correo de esta cuenta está en PerfNext Desk, desde {{date}}.",
+    "coverageNone": "Todavía no hay correo de esta cuenta en PerfNext Desk.",
     "scope": "Qué tan atrás",
     "scopeHint": "El correo nuevo sigue llegando mientras corre.",
     "scopes": {

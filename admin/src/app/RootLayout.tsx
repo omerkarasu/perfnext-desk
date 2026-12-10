@@ -7,7 +7,7 @@ import { Toaster } from "@/components/ui/toast";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { queryClient } from "@/lib/queryClient";
 
-export const TITLE_SUFFIX = "opendesk admin";
+export const TITLE_SUFFIX = "PerfNext Desk Admin";
 
 export function pageTitle(title: string | null | undefined) {
   return title ? `${title} · ${TITLE_SUFFIX}` : TITLE_SUFFIX;

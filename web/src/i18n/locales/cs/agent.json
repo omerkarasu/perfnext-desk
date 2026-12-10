@@ -366,7 +366,7 @@
     "autoWarning": "Tento nástroj provádí změny a spouští se bez dotazu návštěvníkovi.",
     "addTitle": "Připojit MCP server",
     "editTitle": "Upravit připojení",
-    "addDescription": "Vzdálený MCP server přes HTTPS. opendesk vypíše jeho nástroje a při každém volání odesílá identitu návštěvníka.",
+    "addDescription": "Vzdálený MCP server přes HTTPS. PerfNext Desk vypíše jeho nástroje a při každém volání odesílá identitu návštěvníka.",
     "addSubmit": "Připojit",
     "addAndConnect": "Přidat a přihlásit se",
     "name": "Název",
@@ -418,8 +418,8 @@
       "destructiveNote": "Toto je skutečné spuštění bez ohledu na nastavená pravidla."
     },
     "clients": {
-      "title": "Připojit AI klienty k opendesk",
-      "description": "opendesk je také MCP server. Claude, Cursor, VS Code nebo libovolný MCP klient může hledat tikety, odpovídat na ně a aktualizovat je v rozsahu oprávnění klíče API.",
+      "title": "Připojit AI klienty k PerfNext Desk",
+      "description": "PerfNext Desk je také MCP server. Claude, Cursor, VS Code nebo libovolný MCP klient může hledat tikety, odpovídat na ně a aktualizovat je v rozsahu oprávnění klíče API.",
       "keys": "Vytvořit klíč API",
       "docs": "Průvodce nastavením",
       "scopes": "Odešlete klíč jako Authorization: Bearer. Klient získá přesně rozsahy oprávnění daného klíče."

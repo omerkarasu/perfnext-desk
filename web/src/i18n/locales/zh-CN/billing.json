@@ -43,9 +43,9 @@
     "readOnly": "只有所有者和管理员可以更改套餐。",
     "premiumSummary": "空间更大的 Pro：每个席位每月 $15 的 AI 用量，Collab 邮件和导入的存储空间也更多。",
     "complimentary": "赠送",
-    "complimentaryUntil": "一位 opendesk 管理员为这个工作区赠送了 {{plan}}，有效期至 {{date}}。想在之后继续使用付费套餐，请订阅。",
-    "complimentaryUntilPaid": "一位 opendesk 管理员为这个工作区赠送了 {{plan}}，有效期至 {{date}}。之后你的订阅会继续生效。",
-    "complimentaryForever": "一位 opendesk 管理员为这个工作区赠送了 {{plan}}，没有结束日期。"
+    "complimentaryUntil": "一位 PerfNext Desk 管理员为这个工作区赠送了 {{plan}}，有效期至 {{date}}。想在之后继续使用付费套餐，请订阅。",
+    "complimentaryUntilPaid": "一位 PerfNext Desk 管理员为这个工作区赠送了 {{plan}}，有效期至 {{date}}。之后你的订阅会继续生效。",
+    "complimentaryForever": "一位 PerfNext Desk 管理员为这个工作区赠送了 {{plan}}，没有结束日期。"
   },
   "notice": {
     "pastDueTitle": "上一笔付款没有成功",
@@ -225,7 +225,7 @@
     "kb_draft": "文章草稿",
     "assistant": "助手",
     "assistant_peer": "向同事的 Ollie 提问",
-    "app_help": "关于 opendesk 的问题",
+    "app_help": "关于 PerfNext Desk 的问题",
     "procedure": "自动化执行的流程",
     "wiki_write": "Wiki 写作",
     "other": "其他"

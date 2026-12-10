@@ -51,7 +51,7 @@
   },
   "suspended": {
     "title": "Cet espace de travail est suspendu",
-    "body": "Un administrateur de cette instance opendesk a suspendu {{name}}. Sa boîte de réception, son chat en direct et son centre d’aide sont en pause. Aucune donnée n’a été supprimée.",
+    "body": "Un administrateur de cette instance PerfNext Desk a suspendu {{name}}. Sa boîte de réception, son chat en direct et son centre d’aide sont en pause. Aucune donnée n’a été supprimée.",
     "contact": "Contactez l’assistance pour le rétablir.",
     "open": "Ouvrir {{name}}",
     "signOut": "Se déconnecter"
@@ -70,7 +70,11 @@
     "logoutAll": "Se déconnecter de tous les comptes"
   },
   "breadcrumb": "Fil d’Ariane",
-  "crumbs": { "more_one": "{{count}} autre page dans le chemin", "more_many": "{{count}} autres pages dans le chemin", "more_other": "{{count}} autres pages dans le chemin" },
+  "crumbs": {
+    "more_one": "{{count}} autre page dans le chemin",
+    "more_many": "{{count}} autres pages dans le chemin",
+    "more_other": "{{count}} autres pages dans le chemin"
+  },
   "search": {
     "open": "Recherche et commandes",
     "label": "Rechercher"
@@ -87,7 +91,7 @@
       "title": "Soyez prévenu des nouveaux tickets et des réponses.",
       "titleMail": "Soyez prévenu des nouveaux e-mails et des réponses.",
       "titleBoth": "Soyez prévenu des nouveaux tickets, des e-mails et des réponses.",
-      "hint": "Autorisez les notifications pour qu’elles vous parviennent quand opendesk est en arrière-plan.",
+      "hint": "Autorisez les notifications pour qu’elles vous parviennent quand PerfNext Desk est en arrière-plan.",
       "allow": "Autoriser les notifications",
       "later": "Plus tard"
     },
@@ -203,9 +207,9 @@
     "inBrowserBody": "La connexion ouvre cette page dans votre navigateur pour terminer l’authentification auprès de {{name}}. La connexion apparaîtra ici une fois terminée.",
     "inBrowserOpened": "Ouvert dans votre navigateur. Terminez la procédure là-bas pour voir la connexion ici.",
     "continueInBrowser": "Continuer dans le navigateur",
-    "updateReady": "opendesk {{version}} est prêt.",
+    "updateReady": "PerfNext Desk {{version}} est prêt.",
     "updateReadyHint": "Redémarrez pour mettre à jour.",
-    "updateDownloading": "Téléchargement d’opendesk {{version}}",
+    "updateDownloading": "Téléchargement d’PerfNext Desk {{version}}",
     "updateDownloadingPlain": "Téléchargement d’une mise à jour",
     "updateRestart": "Redémarrer",
     "updateNotes": "Nouveautés",
@@ -214,10 +218,10 @@
   "accounts": {
     "ended": "Votre session pour {{email}} a expiré. Ajoutez à nouveau le compte pour y accéder.",
     "addTitle": "Ajouter un compte",
-    "addSubtitle": "Connectez-vous à un autre compte opendesk. Vous restez connecté à {{email}}.",
-    "addSubtitleMany": "Connectez-vous à un autre compte opendesk. Vous restez connecté à vos {{count}} comptes ici.",
+    "addSubtitle": "Connectez-vous à un autre compte PerfNext Desk. Vous restez connecté à {{email}}.",
+    "addSubtitleMany": "Connectez-vous à un autre compte PerfNext Desk. Vous restez connecté à vos {{count}} comptes ici.",
     "back": "Retour à {{name}}",
-    "backPlain": "Retour à opendesk",
+    "backPlain": "Retour à PerfNext Desk",
     "limit": "Ce navigateur est connecté à {{count}} comptes, sa capacité maximale. Déconnectez-vous d’un compte pour en ajouter un autre.",
     "switching": "Passage à {{email}}",
     "paletteSwitch": "Passer à {{workspace}} avec {{email}}",

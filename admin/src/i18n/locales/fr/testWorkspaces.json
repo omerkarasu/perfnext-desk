@@ -6,7 +6,7 @@
   "actionsFor": "Actions pour {{name}}",
   "empty": {
     "title": "Aucun espace de test",
-    "hint": "Créez-en un pour faire une démo d’opendesk avec des données réalistes, ou pour essayer quelque chose sans toucher à l’espace d’un client. Il est supprimé le jour que vous choisissez.",
+    "hint": "Créez-en un pour faire une démo d’PerfNext Desk avec des données réalistes, ou pour essayer quelque chose sans toucher à l’espace d’un client. Il est supprimé le jour que vous choisissez.",
     "tipPassword": "Les propriétaires reçoivent un compte de test dont le mot de passe expire",
     "tipCounts": "Les espaces de test ne sont pas comptés dans la vue d’ensemble"
   },

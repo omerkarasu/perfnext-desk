@@ -54,7 +54,7 @@
   },
   "suspended": {
     "title": "Tento workspace je pozastavený",
-    "body": "Workspace {{name}} byl pozastaven administrátorem této instance opendesk. Jeho schránka, živý chat a centrum nápovědy jsou pozastavené a nic nebylo smazáno.",
+    "body": "Workspace {{name}} byl pozastaven administrátorem této instance PerfNext Desk. Jeho schránka, živý chat a centrum nápovědy jsou pozastavené a nic nebylo smazáno.",
     "contact": "Pro obnovení kontaktujte podporu.",
     "open": "Otevřít {{name}}",
     "signOut": "Odhlásit se"
@@ -95,7 +95,7 @@
       "title": "Dostávejte oznámení o nových tiketech a odpovědích.",
       "titleMail": "Dostávejte oznámení o nových e-mailech a odpovědích.",
       "titleBoth": "Dostávejte oznámení o nových tiketech, e-mailech a odpovědích.",
-      "hint": "Povolte oznámení, aby k vám dorazila, i když je opendesk na pozadí.",
+      "hint": "Povolte oznámení, aby k vám dorazila, i když je PerfNext Desk na pozadí.",
       "allow": "Povolit oznámení",
       "later": "Teď ne"
     },
@@ -213,9 +213,9 @@
     "inBrowserBody": "Při připojení se tato stránka otevře v prohlížeči, kde dokončíte přihlášení ke službě {{name}}. Po dokončení se zobrazí zde.",
     "inBrowserOpened": "Otevřeno v prohlížeči. Dokončete postup tam a výsledek se zobrazí zde.",
     "continueInBrowser": "Pokračovat v prohlížeči",
-    "updateReady": "opendesk {{version}} je připravený.",
+    "updateReady": "PerfNext Desk {{version}} je připravený.",
     "updateReadyHint": "Aktualizaci dokončíte restartováním.",
-    "updateDownloading": "Stahování opendesk {{version}}",
+    "updateDownloading": "Stahování PerfNext Desk {{version}}",
     "updateDownloadingPlain": "Stahování aktualizace",
     "updateRestart": "Restartovat",
     "updateNotes": "Co je nového",
@@ -224,10 +224,10 @@
   "accounts": {
     "ended": "Platnost vaší relace pro {{email}} vypršela. Chcete-li na tento účet přepnout, přidejte ho znovu.",
     "addTitle": "Přidat účet",
-    "addSubtitle": "Přihlaste se k dalšímu účtu opendesk. K účtu {{email}} zůstanete přihlášeni.",
-    "addSubtitleMany": "Přihlaste se k dalšímu účtu opendesk. Ke stávajícím účtům ({{count}}) zůstanete přihlášeni.",
+    "addSubtitle": "Přihlaste se k dalšímu účtu PerfNext Desk. K účtu {{email}} zůstanete přihlášeni.",
+    "addSubtitleMany": "Přihlaste se k dalšímu účtu PerfNext Desk. Ke stávajícím účtům ({{count}}) zůstanete přihlášeni.",
     "back": "Zpět na {{name}}",
-    "backPlain": "Zpět do opendesk",
+    "backPlain": "Zpět do PerfNext Desk",
     "limit": "V tomto prohlížeči jste přihlášeni k maximálnímu počtu účtů ({{count}}). Pro přidání dalšího se z jednoho odhlaste.",
     "switching": "Přepínání na {{email}}",
     "paletteSwitch": "Přepnout na workspace {{workspace}} jako {{email}}",

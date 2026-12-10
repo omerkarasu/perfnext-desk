@@ -238,7 +238,7 @@
     "closeTicket": "Cerrar",
     "markTicket": "Marcar como {{status}}",
     "send": "Enviar",
-    "description": "Casi todo en opendesk funciona sin ratón.",
+    "description": "Casi todo en PerfNext Desk funciona sin ratón.",
     "draftWithOllie": "Redactar una respuesta con Ollie, en el cuadro de respuesta"
   },
   "navigation": "Navegación"

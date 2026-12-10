@@ -352,7 +352,7 @@
     "autoWarning": "This tool makes changes and runs without asking the visitor.",
     "addTitle": "Connect an MCP server",
     "editTitle": "Edit connection",
-    "addDescription": "A remote MCP server over HTTPS. opendesk lists its tools and sends who the visitor is with every call.",
+    "addDescription": "A remote MCP server over HTTPS. PerfNext Desk lists its tools and sends who the visitor is with every call.",
     "addSubmit": "Connect",
     "addAndConnect": "Add and sign in",
     "name": "Name",
@@ -404,8 +404,8 @@
       "destructiveNote": "This runs for real, whatever the policy."
     },
     "clients": {
-      "title": "Connect AI clients to opendesk",
-      "description": "opendesk is an MCP server too. Claude, Cursor, VS Code or any MCP client can search tickets, reply and update them, with the scopes of an API key.",
+      "title": "Connect AI clients to PerfNext Desk",
+      "description": "PerfNext Desk is an MCP server too. Claude, Cursor, VS Code or any MCP client can search tickets, reply and update them, with the scopes of an API key.",
       "keys": "Create an API key",
       "docs": "Setup guide",
       "scopes": "Send the key as Authorization: Bearer. The client gets exactly the key's scopes."

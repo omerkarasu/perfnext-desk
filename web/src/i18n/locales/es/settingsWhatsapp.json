@@ -23,7 +23,7 @@
     "testedAttention": "Meta no aceptó estas credenciales.",
     "testError": "No se pudo probar esta conexión",
     "subscribeLabel": "Suscribir {{name}} a los webhooks de Meta",
-    "subscribed": "Meta ahora envía los mensajes de este número a opendesk.",
+    "subscribed": "Meta ahora envía los mensajes de este número a PerfNext Desk.",
     "subscribeError": "No se pudo suscribir el webhook",
     "disconnect": "Desconectar",
     "disconnectTitle": "¿Desconectar este número?",

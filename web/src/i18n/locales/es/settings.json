@@ -455,7 +455,7 @@
     "subjectNumberOff": "Los asuntos se envían sin el número de ticket, y las respuestas se asocian a su ticket por el hilo. Un correo que inicia la conversación, como el primero de un ticket que abrió un agente, conserva el número cuando el buzón envía de una forma que cambia el ID del correo (Microsoft, algunas conexiones de Google, Amazon SES), para que la respuesta del cliente siempre encuentre su ticket.",
     "reports": "Reportes",
     "onlineTime": "Tiempo en línea de los agentes",
-    "onlineTimeOn": "Registra el tiempo que cada miembro tiene opendesk abierto con el estado En línea, para Reportes → Agentes. Desactívalo donde registrarlo necesite el consentimiento de tu equipo o el acuerdo de un comité de empresa.",
+    "onlineTimeOn": "Registra el tiempo que cada miembro tiene PerfNext Desk abierto con el estado En línea, para Reportes → Agentes. Desactívalo donde registrarlo necesite el consentimiento de tu equipo o el acuerdo de un comité de empresa.",
     "onlineTimeOff": "No se registra ni se muestra el tiempo en línea en Reportes. Si guardas con esto desactivado, se elimina el tiempo en línea registrado hasta ahora.",
     "teamMembers": "Contar un equipo por sus personas",
     "teamMembersOn": "Las cifras de un equipo en Reportes también cuentan los tickets asignados a sus líderes y miembros, y Reportes → Agentes solo los muestra a ellos, cada uno con todo su trabajo. Para equipos que agrupan personas en lugar de recibir tickets enrutados.",
@@ -621,7 +621,7 @@
       "digestAt": "Enviar el resumen a las",
       "digestAtHint": "En tu zona horaria. Cada espacio de trabajo envía su propio resumen.",
       "timezone": "Zona horaria",
-      "limits": "Nunca más de {{perHour}} correos por hora ni {{perDay}} al día. No se envía correo mientras usas opendesk en este espacio de trabajo, y lo que lees en la app nunca se envía por correo. Varias notificaciones llegan juntas en un solo correo.",
+      "limits": "Nunca más de {{perHour}} correos por hora ni {{perDay}} al día. No se envía correo mientras usas PerfNext Desk en este espacio de trabajo, y lo que lees en la app nunca se envía por correo. Varias notificaciones llegan juntas en un solo correo.",
       "sentTo": "Enviado a",
       "confirmed": "Confirmado",
       "notConfirmed": "Sin confirmar",
@@ -683,8 +683,8 @@
       "alwaysOn": "Siempre activo en la app",
       "emailOffShort": "desactivado",
       "emailOff": "Los correos de notificación están desactivados. Elige un horario arriba para volver a enviarlos. Tus opciones de aquí se conservan.",
-      "phoneHint": "Teléfono: la app de opendesk para iPhone. Cada teléfono también puede silenciar tipos por su cuenta, en los ajustes de la app.",
-      "desktopHint": "Escritorio: en la app de escritorio de opendesk, o en este navegador cuando permitas las notificaciones, mientras opendesk está en segundo plano o cerrado.",
+      "phoneHint": "Teléfono: la app de PerfNext Desk para iPhone. Cada teléfono también puede silenciar tipos por su cuenta, en los ajustes de la app.",
+      "desktopHint": "Escritorio: en la app de escritorio de PerfNext Desk, o en este navegador cuando permitas las notificaciones, mientras PerfNext Desk está en segundo plano o cerrado.",
       "urgent": "Urgente",
       "urgentHint": "Se puede enviar por correo antes, como máximo cada {{gap}}"
     },
@@ -800,10 +800,10 @@
       "emailOffHint": "Igual ves todo en la app. Volver a activar el correo lo envía de inmediato, con un ritmo para que no llene tu bandeja."
     },
     "desktop": {
-      "blocked": "Las notificaciones de opendesk están bloqueadas en esta computadora. Permítelas en los ajustes del sistema: en una Mac, Ajustes del Sistema, Notificaciones, opendesk; en Windows, Configuración, Sistema, Notificaciones.",
-      "blockedBrowser": "Las notificaciones de opendesk están bloqueadas en este navegador. Permítelas en los ajustes del sitio, junto a la barra de direcciones.",
-      "ask": "opendesk todavía no le ha pedido permiso a esta computadora para mostrar notificaciones.",
-      "askBrowser": "opendesk todavía no le ha pedido permiso a este navegador para mostrar notificaciones.",
+      "blocked": "Las notificaciones de PerfNext Desk están bloqueadas en esta computadora. Permítelas en los ajustes del sistema: en una Mac, Ajustes del Sistema, Notificaciones, PerfNext Desk; en Windows, Configuración, Sistema, Notificaciones.",
+      "blockedBrowser": "Las notificaciones de PerfNext Desk están bloqueadas en este navegador. Permítelas en los ajustes del sitio, junto a la barra de direcciones.",
+      "ask": "PerfNext Desk todavía no le ha pedido permiso a esta computadora para mostrar notificaciones.",
+      "askBrowser": "PerfNext Desk todavía no le ha pedido permiso a este navegador para mostrar notificaciones.",
       "allow": "Permitir notificaciones"
     }
   },

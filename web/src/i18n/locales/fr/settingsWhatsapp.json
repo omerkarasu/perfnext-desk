@@ -23,7 +23,7 @@
     "testedAttention": "Meta n’a pas accepté ces identifiants.",
     "testError": "Impossible de tester cette connexion",
     "subscribeLabel": "Abonner {{name}} aux webhooks de Meta",
-    "subscribed": "Meta envoie désormais les messages de ce numéro à opendesk.",
+    "subscribed": "Meta envoie désormais les messages de ce numéro à PerfNext Desk.",
     "subscribeError": "Impossible d’abonner le webhook",
     "disconnect": "Déconnecter",
     "disconnectTitle": "Déconnecter ce numéro ?",

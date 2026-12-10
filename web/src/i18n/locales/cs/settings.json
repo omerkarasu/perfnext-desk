@@ -464,7 +464,7 @@
     "subjectNumberOff": "Předměty se odesílají bez čísla tiketu a odpovědi se k tiketu přiřazují podle vlákna. E-mail zahajující konverzaci, například první zpráva tiketu založeného agentem, si číslo ponechá, pokud schránka odesílá způsobem, který mění ID e-mailu (Microsoft, některá připojení Google, Amazon SES). Odpověď zákazníka tak vždy najde svůj tiket.",
     "reports": "Přehledy",
     "onlineTime": "Čas agentů online",
-    "onlineTimeOn": "Zaznamenává dobu, po kterou má každý člen otevřený opendesk se stavem „Online“, pro sekci „Přehledy“ → „Agenti“. Vypněte, pokud záznam vyžaduje souhlas týmu nebo rady zaměstnanců.",
+    "onlineTimeOn": "Zaznamenává dobu, po kterou má každý člen otevřený PerfNext Desk se stavem „Online“, pro sekci „Přehledy“ → „Agenti“. Vypněte, pokud záznam vyžaduje souhlas týmu nebo rady zaměstnanců.",
     "onlineTimeOff": "Čas online se nezaznamenává ani nezobrazuje v přehledech. Uložením s vypnutou volbou se dosud zaznamenaný čas online smaže.",
     "teamMembers": "Počítat tým podle jeho lidí",
     "teamMembersOn": "Čísla týmu v přehledech zahrnují i tikety přiřazené jeho vedoucím a členům a Přehledy → Agenti uvádí jen je, každého s veškerou jeho prací. Pro týmy, které sdružují lidi, místo aby přijímaly směrované tikety.",
@@ -631,7 +631,7 @@
       "digestAt": "Odesílat souhrn v",
       "digestAtHint": "Ve vašem časovém pásmu. Každý workspace posílá vlastní souhrn.",
       "timezone": "Časové pásmo",
-      "limits": "Nejvýše {{perHour}} e-mailů za hodinu nebo {{perDay}} za den. Při používání opendesk v tomto workspace se nic neposílá. Co si přečtete v aplikaci, se e-mailem nikdy neodesílá. Více oznámení se slučuje do jednoho e-mailu.",
+      "limits": "Nejvýše {{perHour}} e-mailů za hodinu nebo {{perDay}} za den. Při používání PerfNext Desk v tomto workspace se nic neposílá. Co si přečtete v aplikaci, se e-mailem nikdy neodesílá. Více oznámení se slučuje do jednoho e-mailu.",
       "sentTo": "Odesílá se na",
       "confirmed": "Potvrzeno",
       "notConfirmed": "Nepotvrzeno",
@@ -695,8 +695,8 @@
       "alwaysOn": "V aplikaci vždy zapnuto",
       "emailOffShort": "vypnuto",
       "emailOff": "E-maily s oznámeními jsou vypnuté. Pro obnovení odesílání zvolte výše rozvrh. Zdejší volby zůstanou zachované.",
-      "phoneHint": "Telefon: aplikace opendesk pro iPhone. V nastavení aplikace lze na každém telefonu také ztlumit jednotlivé typy oznámení.",
-      "desktopHint": "Počítač: v počítačové aplikaci opendesk nebo v tomto prohlížeči po povolení oznámení, když je opendesk na pozadí nebo zavřený.",
+      "phoneHint": "Telefon: aplikace PerfNext Desk pro iPhone. V nastavení aplikace lze na každém telefonu také ztlumit jednotlivé typy oznámení.",
+      "desktopHint": "Počítač: v počítačové aplikaci PerfNext Desk nebo v tomto prohlížeči po povolení oznámení, když je PerfNext Desk na pozadí nebo zavřený.",
       "urgent": "Naléhavé",
       "urgentHint": "Lze odeslat e-mailem dříve, nejvýše jednou za interval {{gap}}"
     },
@@ -814,10 +814,10 @@
       "emailOffHint": "V aplikaci stále uvidíte vše. Po opětovném zapnutí se oznámení budou odesílat ihned, s rozestupy, aby nezaplnila vaši schránku."
     },
     "desktop": {
-      "blocked": "Oznámení pro opendesk jsou na tomto počítači zablokovaná. Povolte je v systémovém nastavení: na Macu v části „Nastavení systému“, „Oznámení“, „opendesk“; ve Windows v části „Nastavení“, „Systém“, „Oznámení“.",
-      "blockedBrowser": "Oznámení pro opendesk jsou v tomto prohlížeči zablokovaná. Povolte je v nastavení webu vedle adresního řádku.",
-      "ask": "opendesk zatím tento počítač nepožádal o povolení zobrazovat oznámení.",
-      "askBrowser": "opendesk zatím tento prohlížeč nepožádal o povolení zobrazovat oznámení.",
+      "blocked": "Oznámení pro PerfNext Desk jsou na tomto počítači zablokovaná. Povolte je v systémovém nastavení: na Macu v části „Nastavení systému“, „Oznámení“, „PerfNext Desk“; ve Windows v části „Nastavení“, „Systém“, „Oznámení“.",
+      "blockedBrowser": "Oznámení pro PerfNext Desk jsou v tomto prohlížeči zablokovaná. Povolte je v nastavení webu vedle adresního řádku.",
+      "ask": "PerfNext Desk zatím tento počítač nepožádal o povolení zobrazovat oznámení.",
+      "askBrowser": "PerfNext Desk zatím tento prohlížeč nepožádal o povolení zobrazovat oznámení.",
       "allow": "Povolit oznámení"
     }
   },

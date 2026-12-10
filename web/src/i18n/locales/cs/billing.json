@@ -49,9 +49,9 @@
     "readOnly": "Tarif mohou měnit pouze vlastníci a administrátoři.",
     "premiumSummary": "Pro s větší rezervou: využití AI v hodnotě 15 $ na licenci každý měsíc a více úložiště pro poštu v Collab a importy.",
     "complimentary": "Darem",
-    "complimentaryUntil": "Administrátor opendesk dal tomuto workspace tarif {{plan}} zdarma do {{date}}. Předplaťte si tarif, abyste pak měli placený tarif i nadále.",
-    "complimentaryUntilPaid": "Administrátor opendesk dal tomuto workspace tarif {{plan}} zdarma do {{date}}. Potom pokračuje vaše předplatné.",
-    "complimentaryForever": "Administrátor opendesk dal tomuto workspace tarif {{plan}} zdarma, bez data ukončení."
+    "complimentaryUntil": "Administrátor PerfNext Desk dal tomuto workspace tarif {{plan}} zdarma do {{date}}. Předplaťte si tarif, abyste pak měli placený tarif i nadále.",
+    "complimentaryUntilPaid": "Administrátor PerfNext Desk dal tomuto workspace tarif {{plan}} zdarma do {{date}}. Potom pokračuje vaše předplatné.",
+    "complimentaryForever": "Administrátor PerfNext Desk dal tomuto workspace tarif {{plan}} zdarma, bez data ukončení."
   },
   "notice": {
     "pastDueTitle": "Vaše poslední platba neproběhla",

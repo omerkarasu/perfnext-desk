@@ -14,7 +14,7 @@ import (
 )
 
 // Contact is opendesk's one contact address, shown in Cloud emails.
-const Contact = "team@opendesk.sh"
+const Contact = "info@perfnext.com"
 
 // Site is what emails need from the instance.
 type Site struct {
@@ -65,13 +65,13 @@ func (s Site) build(e mailer.Email) mailer.Mail {
 func VerifyEmail(s Site, link string) mailer.Mail {
 	return s.build(mailer.Email{
 		Subject:   "Confirm your email",
-		Preheader: "One click to finish setting up your opendesk account.",
+		Preheader: "One click to finish setting up your PerfNext Desk account.",
 		Heading:   "Confirm your email",
-		Intro:     []string{"Confirm this address to finish setting up your opendesk account. It is where opendesk sends sign-in help and notification emails."},
+		Intro:     []string{"Confirm this address to finish setting up your PerfNext Desk account. It is where PerfNext Desk sends sign-in help and notification emails."},
 		Button:    &mailer.Button{Label: "Confirm email", URL: link},
 		Outro:     []string{"The link works for 48 hours."},
 		Footer: mailer.Footer{
-			Reason:  "You get this email because this address was used to sign up for opendesk. If that was not you, ignore it and nothing happens.",
+			Reason:  "You get this email because this address was used to sign up for PerfNext Desk. If that was not you, ignore it and nothing happens.",
 			Contact: s.Contact,
 		},
 	})
@@ -80,10 +80,10 @@ func VerifyEmail(s Site, link string) mailer.Mail {
 // ResetPassword sends a password reset link.
 func ResetPassword(s Site, link string) mailer.Mail {
 	return s.build(mailer.Email{
-		Subject:   "Reset your opendesk password",
+		Subject:   "Reset your PerfNext Desk password",
 		Preheader: "Choose a new password with the link inside. It works for one hour.",
 		Heading:   "Reset your password",
-		Intro:     []string{"Someone asked to reset the password for your opendesk account. Choose a new one with the button below."},
+		Intro:     []string{"Someone asked to reset the password for your PerfNext Desk account. Choose a new one with the button below."},
 		Button:    &mailer.Button{Label: "Choose a new password", URL: link},
 		Outro:     []string{"The link works for one hour and only once. Choosing a new password signs you out on your other devices."},
 		Footer: mailer.Footer{
@@ -109,11 +109,11 @@ func Invitation(s Site, in Invite) mailer.Mail {
 	}
 	role := roleLabel(in.Role)
 	return s.build(mailer.Email{
-		Subject:   "You are invited to " + in.Workspace + " on opendesk",
+		Subject:   "You are invited to " + in.Workspace + " on PerfNext Desk",
 		Preheader: inviter + " invited you to answer customers together in " + in.Workspace + ".",
 		Eyebrow:   in.Workspace,
-		Heading:   "Join " + in.Workspace + " on opendesk",
-		Intro:     []string{fmt.Sprintf("%s invited you to the %s workspace as %s. opendesk is where the team answers customers together: shared inboxes, live chat and a help center.", inviter, in.Workspace, article(role))},
+		Heading:   "Join " + in.Workspace + " on PerfNext Desk",
+		Intro:     []string{fmt.Sprintf("%s invited you to the %s workspace as %s. PerfNext Desk is where the team answers customers together: shared inboxes, live chat and a help center.", inviter, in.Workspace, article(role))},
 		Facts:     []mailer.Fact{{Label: "Workspace", Value: in.Workspace}, {Label: "Role", Value: capitalize(role)}, {Label: "Invited by", Value: inviter}},
 		Button:    &mailer.Button{Label: "Accept invitation", URL: in.Link},
 		Outro:     []string{"The invitation works for 7 days. Sign in or create an account with this email address to accept it."},
@@ -129,13 +129,13 @@ func Invitation(s Site, in Invite) mailer.Mail {
 func TwoFactorDisabled(s Site) mailer.Mail {
 	return s.build(mailer.Email{
 		Subject:   "Two-factor authentication was turned off",
-		Preheader: "An administrator turned it off for your opendesk account. Turn it back on in your security settings.",
+		Preheader: "An administrator turned it off for your PerfNext Desk account. Turn it back on in your security settings.",
 		Heading:   "Two-factor authentication is off",
-		Intro: []string{"An administrator of this opendesk instance turned off two-factor authentication for your account and signed you out everywhere.",
+		Intro: []string{"An administrator of this PerfNext Desk instance turned off two-factor authentication for your account and signed you out everywhere.",
 			"This usually happens after you lost your authenticator and asked for help. Sign in and turn it back on to keep your account protected."},
 		Button: &mailer.Button{Label: "Open security settings", URL: s.App("/settings/security")},
 		Footer: mailer.Footer{
-			Reason:  "You get this email because the security settings of your opendesk account changed. If you did not ask for this, change your password and contact support.",
+			Reason:  "You get this email because the security settings of your PerfNext Desk account changed. If you did not ask for this, change your password and contact support.",
 			Contact: s.Contact,
 		},
 	})
@@ -158,14 +158,14 @@ const (
 
 // securityChanges are each change's subject and first line.
 var securityChanges = map[SecurityChange][2]string{
-	PasswordChanged:    {"Your password was changed", "The password of your opendesk account was changed, and every other session was signed out."},
-	PasswordReset:      {"Your password was reset", "The password of your opendesk account was reset from a link sent to this address, and every session was signed out."},
-	TwoFactorEnabled:   {"Two-factor authentication was turned on", "Two-factor authentication was turned on for your opendesk account. Signing in now also asks for a code from your authenticator app."},
-	TwoFactorTurnedOff: {"Two-factor authentication was turned off", "Two-factor authentication was turned off for your opendesk account. Signing in now asks for your password only."},
-	RecoveryCodesNew:   {"New recovery codes were made", "New two-factor recovery codes were made for your opendesk account. The old ones no longer work."},
-	PasskeyAdded:       {"A passkey was added", "A passkey was added to your opendesk account. It can now be used to sign in."},
-	PasskeyRemoved:     {"A passkey was removed", "A passkey was removed from your opendesk account. It can no longer be used to sign in."},
-	ProviderLinked:     {"A sign-in method was added", "A new way to sign in was linked to your opendesk account."},
+	PasswordChanged:    {"Your password was changed", "The password of your PerfNext Desk account was changed, and every other session was signed out."},
+	PasswordReset:      {"Your password was reset", "The password of your PerfNext Desk account was reset from a link sent to this address, and every session was signed out."},
+	TwoFactorEnabled:   {"Two-factor authentication was turned on", "Two-factor authentication was turned on for your PerfNext Desk account. Signing in now also asks for a code from your authenticator app."},
+	TwoFactorTurnedOff: {"Two-factor authentication was turned off", "Two-factor authentication was turned off for your PerfNext Desk account. Signing in now asks for your password only."},
+	RecoveryCodesNew:   {"New recovery codes were made", "New two-factor recovery codes were made for your PerfNext Desk account. The old ones no longer work."},
+	PasskeyAdded:       {"A passkey was added", "A passkey was added to your PerfNext Desk account. It can now be used to sign in."},
+	PasskeyRemoved:     {"A passkey was removed", "A passkey was removed from your PerfNext Desk account. It can no longer be used to sign in."},
+	ProviderLinked:     {"A sign-in method was added", "A new way to sign in was linked to your PerfNext Desk account."},
 }
 
 // SecurityNotice tells a person their sign-in settings changed. detail names what changed
@@ -173,7 +173,7 @@ var securityChanges = map[SecurityChange][2]string{
 func SecurityNotice(s Site, change SecurityChange, detail string) mailer.Mail {
 	text, ok := securityChanges[change]
 	if !ok {
-		text = [2]string{"Your account's security settings changed", "The security settings of your opendesk account changed."}
+		text = [2]string{"Your account's security settings changed", "The security settings of your PerfNext Desk account changed."}
 	}
 	intro := []string{text[1]}
 	if detail != "" {
@@ -188,7 +188,7 @@ func SecurityNotice(s Site, change SecurityChange, detail string) mailer.Mail {
 		Button:    &mailer.Button{Label: "Open security settings", URL: s.App("/settings/security")},
 		Outro:     []string{"Not you? Reset your password at " + s.App("/forgot") + "."},
 		Footer: mailer.Footer{
-			Reason:  "You get this email because the security settings of your opendesk account changed. We always send it, so you know about every change.",
+			Reason:  "You get this email because the security settings of your PerfNext Desk account changed. We always send it, so you know about every change.",
 			Contact: s.Contact,
 		},
 	})
@@ -199,14 +199,14 @@ func SecurityNotice(s Site, change SecurityChange, detail string) mailer.Mail {
 func SignupAttempt(s Site) mailer.Mail {
 	return s.build(mailer.Email{
 		Subject:   "Someone tried to sign up with your email",
-		Preheader: "Your opendesk account already uses this address, so no new account was made.",
+		Preheader: "Your PerfNext Desk account already uses this address, so no new account was made.",
 		Heading:   "You already have an account",
-		Intro: []string{"Someone tried to create an opendesk account with this email address. You already have one, so nothing changed.",
+		Intro: []string{"Someone tried to create a PerfNext Desk account with this email address. You already have one, so nothing changed.",
 			"If it was you, sign in instead, or reset your password if you forgot it. If it was not, there is nothing to do."},
 		Button: &mailer.Button{Label: "Sign in", URL: s.App("/login")},
 		Outro:  []string{"Forgot your password? Reset it at " + s.App("/forgot") + "."},
 		Footer: mailer.Footer{
-			Reason:  "You get this email because someone entered this address to create an opendesk account.",
+			Reason:  "You get this email because someone entered this address to create a PerfNext Desk account.",
 			Contact: s.Contact,
 		},
 	})

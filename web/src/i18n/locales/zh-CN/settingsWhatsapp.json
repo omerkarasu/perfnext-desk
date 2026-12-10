@@ -23,7 +23,7 @@
     "testedAttention": "Meta 未接受这些凭据。",
     "testError": "无法测试这个连接",
     "subscribeLabel": "让 {{name}} 订阅 Meta 的 Webhook",
-    "subscribed": "Meta 现在会把这个号码的消息发送到 opendesk。",
+    "subscribed": "Meta 现在会把这个号码的消息发送到 PerfNext Desk。",
     "subscribeError": "无法订阅 Webhook",
     "disconnect": "断开连接",
     "disconnectTitle": "断开这个号码？",

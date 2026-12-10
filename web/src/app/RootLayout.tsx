@@ -11,7 +11,7 @@ import { onAccountFallback } from "@/lib/session";
 import { useDesktopNavigation } from "./useDesktopBridge";
 
 // A page-specific title takes precedence while translated route titles refresh.
-let routeTitle = "opendesk";
+let routeTitle = "PerfNext Desk";
 let pageTitle: string | null = null;
 
 function useRouteTitle() {
@@ -20,7 +20,7 @@ function useRouteTitle() {
   const title = [...matches].reverse().find((m) => m.staticData?.title)?.staticData.title;
   const translatedTitle = title ? t(`titles.${title}`) : null;
   useEffect(() => {
-    routeTitle = translatedTitle ? `${translatedTitle} · opendesk` : "opendesk";
+    routeTitle = translatedTitle ? `${translatedTitle} · PerfNext Desk` : "PerfNext Desk";
     if (pageTitle === null) document.title = routeTitle;
   }, [translatedTitle]);
 }
@@ -72,7 +72,7 @@ export function useDocumentTitle(title: string | null | undefined, { bare = fals
   useEffect(() => {
     if (!title) return;
     pageTitle = title;
-    document.title = bare ? title : `${title} · opendesk`;
+    document.title = bare ? title : `${title} · PerfNext Desk`;
     return () => {
       pageTitle = null;
       document.title = routeTitle;

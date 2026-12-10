@@ -45,7 +45,7 @@
     "footerHint": "Les petites mentions sous chaque e-mail, comme votre adresse ou un lien vers le centre d’aide. Accepte les variables.",
     "footerPlaceholder": "Acme Inc, 1 Market Street, San Francisco",
     "customHtml": "HTML de la mise en page",
-    "customHint": "Tout le corps de l’e-mail. opendesk insère le message à l’emplacement de {{content}}, la signature à {{signature}} et les messages précédents à {{history}}.",
+    "customHint": "Tout le corps de l’e-mail. PerfNext Desk insère le message à l’emplacement de {{content}}, la signature à {{signature}} et les messages précédents à {{history}}.",
     "history": "Messages précédents",
     "historyHint": "Cités sous chaque réponse pour que les clients gardent le contexte. Les notes ne sont jamais incluses.",
     "historyNone": "Ne pas citer",

@@ -45,7 +45,7 @@
     "footerHint": "Small print under each email, like your address or a link to the help center. Takes variables.",
     "footerPlaceholder": "Acme Inc, 1 Market Street, San Francisco",
     "customHtml": "Layout HTML",
-    "customHint": "The whole email body. opendesk puts the message where you write {{content}}, the signature at {{signature}} and earlier messages at {{history}}.",
+    "customHint": "The whole email body. PerfNext Desk puts the message where you write {{content}}, the signature at {{signature}} and earlier messages at {{history}}.",
     "history": "Earlier messages",
     "historyHint": "Quoted under each reply so customers keep the context. Notes are never included.",
     "historyNone": "Don't quote",

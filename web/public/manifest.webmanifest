@@ -1,6 +1,6 @@
 {
-  "name": "opendesk",
-  "short_name": "opendesk",
+  "name": "PerfNext Desk",
+  "short_name": "PerfNext Desk",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",

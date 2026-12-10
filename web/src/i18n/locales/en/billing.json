@@ -45,9 +45,9 @@
     "readOnly": "Only owners and admins can change the plan.",
     "premiumSummary": "Pro with more room: $15 of AI usage per seat each month and more storage for Collab mail and imports.",
     "complimentary": "Complimentary",
-    "complimentaryUntil": "An opendesk admin gave this workspace {{plan}} until {{date}}. Subscribe to keep a paid plan after that.",
-    "complimentaryUntilPaid": "An opendesk admin gave this workspace {{plan}} until {{date}}. Your subscription carries on after that.",
-    "complimentaryForever": "An opendesk admin gave this workspace {{plan}}, with no end date."
+    "complimentaryUntil": "An PerfNext Desk admin gave this workspace {{plan}} until {{date}}. Subscribe to keep a paid plan after that.",
+    "complimentaryUntilPaid": "An PerfNext Desk admin gave this workspace {{plan}} until {{date}}. Your subscription carries on after that.",
+    "complimentaryForever": "An PerfNext Desk admin gave this workspace {{plan}}, with no end date."
   },
   "notice": {
     "pastDueTitle": "Your last payment didn't go through",
@@ -232,7 +232,7 @@
     "kb_draft": "Article drafts",
     "assistant": "Assistant",
     "assistant_peer": "Asking a teammate's Ollie",
-    "app_help": "Questions about opendesk",
+    "app_help": "Questions about PerfNext Desk",
     "procedure": "Procedures run by automations",
     "wiki_write": "Wiki writing",
     "other": "Other"

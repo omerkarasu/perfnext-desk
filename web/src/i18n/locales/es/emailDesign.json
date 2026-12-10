@@ -45,7 +45,7 @@
     "footerHint": "Texto pequeño bajo cada correo, como tu dirección o un enlace al centro de ayuda. Acepta variables.",
     "footerPlaceholder": "Acme Inc, Av. Principal 1, Ciudad de México",
     "customHtml": "HTML de la estructura",
-    "customHint": "Todo el cuerpo del correo. opendesk pone el mensaje donde escribas {{content}}, la firma en {{signature}} y los mensajes anteriores en {{history}}.",
+    "customHint": "Todo el cuerpo del correo. PerfNext Desk pone el mensaje donde escribas {{content}}, la firma en {{signature}} y los mensajes anteriores en {{history}}.",
     "history": "Mensajes anteriores",
     "historyHint": "Citados bajo cada respuesta para que los clientes conserven el contexto. Las notas nunca se incluyen.",
     "historyNone": "No citar",

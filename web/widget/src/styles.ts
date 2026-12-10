@@ -110,6 +110,7 @@ img { display: block; }
   transform-origin: bottom right; animation: panel-in .24s var(--ease) both;
 }
 .pos-left .panel { right: auto; left: var(--ox, 20px); transform-origin: bottom left; }
+.root.no-launcher .panel { bottom: var(--oy, 20px); height: min(640px, calc(100vh - var(--oy, 20px) - 24px)); }
 .preview .panel { height: min(640px, calc(100% - var(--gap-launcher) - 16px)); max-width: calc(100% - 2 * var(--ox, 20px)); }
 .panel.leaving { animation: panel-out .16s cubic-bezier(.4, 0, 1, 1) both; pointer-events: none; }
 @keyframes panel-in { from { opacity: 0; transform: translateY(12px) scale(.96); } to { opacity: 1; transform: none; } }

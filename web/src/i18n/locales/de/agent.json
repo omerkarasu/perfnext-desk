@@ -352,7 +352,7 @@
     "autoWarning": "Dieses Tool ändert Daten und läuft, ohne den Besucher zu fragen.",
     "addTitle": "MCP-Server verbinden",
     "editTitle": "Verbindung bearbeiten",
-    "addDescription": "Ein entfernter MCP-Server über HTTPS. opendesk listet seine Tools auf und sendet bei jedem Aufruf mit, wer der Besucher ist.",
+    "addDescription": "Ein entfernter MCP-Server über HTTPS. PerfNext Desk listet seine Tools auf und sendet bei jedem Aufruf mit, wer der Besucher ist.",
     "addSubmit": "Verbinden",
     "addAndConnect": "Hinzufügen und anmelden",
     "name": "Name",
@@ -404,8 +404,8 @@
       "destructiveNote": "Das wird wirklich ausgeführt, unabhängig von der Richtlinie."
     },
     "clients": {
-      "title": "KI-Clients mit opendesk verbinden",
-      "description": "opendesk ist auch ein MCP-Server. Claude, Cursor, VS Code oder jeder MCP-Client kann Tickets suchen, beantworten und aktualisieren, mit den Berechtigungen eines API-Schlüssels.",
+      "title": "KI-Clients mit PerfNext Desk verbinden",
+      "description": "PerfNext Desk ist auch ein MCP-Server. Claude, Cursor, VS Code oder jeder MCP-Client kann Tickets suchen, beantworten und aktualisieren, mit den Berechtigungen eines API-Schlüssels.",
       "keys": "API-Schlüssel erstellen",
       "docs": "Einrichtungsanleitung",
       "scopes": "Sende den Schlüssel als Authorization: Bearer. Der Client erhält genau die Berechtigungen des Schlüssels."

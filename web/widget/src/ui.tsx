@@ -48,7 +48,7 @@ function themeOf(s: State): "light" | "dark" | "auto" {
 
 // ── Root ─────────────────────────────────────────────────────────────────────
 
-export function App({ c }: { c: Controller }) {
+export function App({ c, hideLauncher = false }: { c: Controller; hideLauncher?: boolean }) {
   const s = useStore(c.store);
   const panel = useRef<HTMLDivElement>(null);
   const launcher = useRef<HTMLButtonElement>(null);
@@ -144,6 +144,7 @@ export function App({ c }: { c: Controller }) {
     cfg?.position === "left" ? "pos-left" : "pos-right",
     `radius-${cfg?.radius ?? "soft"}`,
     s.preview ? "preview" : "",
+    hideLauncher ? "no-launcher" : "",
     cfg ? "" : "pending",
   ]
     .filter(Boolean)
@@ -181,8 +182,8 @@ export function App({ c }: { c: Controller }) {
           {drag && <div class="drop">{t("dropFiles")}</div>}
         </div>
       )}
-      {cfg && !s.open && s.teaser && <Teaser c={c} s={s} />}
-      {cfg && (
+      {cfg && !hideLauncher && !s.open && s.teaser && <Teaser c={c} s={s} />}
+      {cfg && !hideLauncher && (
         <button
           ref={launcher}
           class={`launcher${label ? " pill" : ""}${s.open ? " hide-mobile" : ""}`}
@@ -360,7 +361,7 @@ function Home({ c }: { c: Controller }) {
           )}
         </div>
       </div>
-      <a class="foot" href="https://opendesk.sh" target="_blank" rel="noopener noreferrer">
+      <a class="foot" href="https://perfnext.com" target="_blank" rel="noopener noreferrer">
         <OdMark />
         {t("poweredBy")}
       </a>

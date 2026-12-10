@@ -71,7 +71,7 @@
     "disable": "Désactiver",
     "remove": "Retirer",
     "connected": "Boîte mail connectée",
-    "connectedForward": "Connectée. Transférez le courrier de la boîte mail vers opendesk pour terminer.",
+    "connectedForward": "Connectée. Transférez le courrier de la boîte mail vers PerfNext Desk pour terminer.",
     "connectFailed": "La boîte mail n’a pas pu être connectée.",
     "noTeam": "Aucune équipe",
     "colAddress": "Adresse",
@@ -101,10 +101,10 @@
   },
   "actions": {
     "removeTitle": "Retirer la boîte mail ?",
-    "removeBody": "Les e-mails envoyés à {{email}} n’arriveront plus dans opendesk. Les tickets existants sont conservés.",
-    "removeBodyTickets_one": "Les e-mails envoyés à {{email}} n’arriveront plus dans opendesk. Le ticket qui répond depuis cette adresse est conservé ({{open}} ouvert), mais ses réponses ne partiront plus depuis {{email}}.",
-    "removeBodyTickets_many": "Les e-mails envoyés à {{email}} n’arriveront plus dans opendesk. Les {{count}} tickets qui répondent depuis cette adresse sont conservés ({{open}} ouverts), mais leurs réponses ne partiront plus depuis {{email}}.",
-    "removeBodyTickets_other": "Les e-mails envoyés à {{email}} n’arriveront plus dans opendesk. Les {{count}} tickets qui répondent depuis cette adresse sont conservés ({{open}} ouverts), mais leurs réponses ne partiront plus depuis {{email}}.",
+    "removeBody": "Les e-mails envoyés à {{email}} n’arriveront plus dans PerfNext Desk. Les tickets existants sont conservés.",
+    "removeBodyTickets_one": "Les e-mails envoyés à {{email}} n’arriveront plus dans PerfNext Desk. Le ticket qui répond depuis cette adresse est conservé ({{open}} ouvert), mais ses réponses ne partiront plus depuis {{email}}.",
+    "removeBodyTickets_many": "Les e-mails envoyés à {{email}} n’arriveront plus dans PerfNext Desk. Les {{count}} tickets qui répondent depuis cette adresse sont conservés ({{open}} ouverts), mais leurs réponses ne partiront plus depuis {{email}}.",
+    "removeBodyTickets_other": "Les e-mails envoyés à {{email}} n’arriveront plus dans PerfNext Desk. Les {{count}} tickets qui répondent depuis cette adresse sont conservés ({{open}} ouverts), mais leurs réponses ne partiront plus depuis {{email}}.",
     "removeConfirm": "Retirer",
     "removed": "Boîte mail retirée",
     "testTitle": "Test de connexion",
@@ -122,14 +122,14 @@
     "pill": "Ne reçoit pas",
     "pillHint": "La réception par IMAP est désactivée sur cette instance. Passez la boîte mail au transfert.",
     "offTitle": "Cette boîte mail ne reçoit pas de courrier",
-    "offBody": "La réception par IMAP est désactivée sur cette instance. opendesk ne récupère donc plus le courrier de {{email}}. Passez au transfert pour continuer à le recevoir. L’envoi des réponses reste identique.",
+    "offBody": "La réception par IMAP est désactivée sur cette instance. PerfNext Desk ne récupère donc plus le courrier de {{email}}. Passez au transfert pour continuer à le recevoir. L’envoi des réponses reste identique.",
     "switch": "Passer au transfert",
     "confirmTitle": "Passer au transfert ?",
-    "confirmBody": "opendesk cesse de se connecter à {{email}} pour récupérer le courrier et fournit une adresse de transfert. Les nouveaux e-mails arriveront une fois le transfert configuré. L’envoi des réponses reste identique.",
+    "confirmBody": "PerfNext Desk cesse de se connecter à {{email}} pour récupérer le courrier et fournit une adresse de transfert. Les nouveaux e-mails arriveront une fois le transfert configuré. L’envoi des réponses reste identique.",
     "switched": "Passage au transfert effectué. Configurez le transfert ci-dessous.",
     "title": "Réception",
-    "imapHint": "opendesk se connecte à la boîte mail pour récupérer les nouveaux e-mails. Le transfert fonctionne sans connexion.",
-    "apiHint": "opendesk lit les nouveaux e-mails via {{provider}}. Le transfert fonctionne sans ce service."
+    "imapHint": "PerfNext Desk se connecte à la boîte mail pour récupérer les nouveaux e-mails. Le transfert fonctionne sans connexion.",
+    "apiHint": "PerfNext Desk lit les nouveaux e-mails via {{provider}}. Le transfert fonctionne sans ce service."
   },
   "sendingOff": {
     "pill": "N’envoie pas",
@@ -175,13 +175,13 @@
     "account": "Compte",
     "accountHint": "Connecté avec {{provider}}. Reconnectez-le si l’accès a été révoqué ou le mot de passe modifié.",
     "accountHintNoImap": "Connecté avec {{provider}}. Une reconnexion autorise uniquement l’envoi ; le courrier arrivera ensuite par transfert.",
-    "accountSendOnly": "Connecté avec {{provider}} pour l’envoi uniquement. opendesk ne peut pas lire la boîte mail. Reconnectez-le si l’accès a été révoqué.",
+    "accountSendOnly": "Connecté avec {{provider}} pour l’envoi uniquement. PerfNext Desk ne peut pas lire la boîte mail. Reconnectez-le si l’accès a été révoqué.",
     "accountDirect": "Lit directement la boîte de réception via {{provider}}. Les nouveaux e-mails deviennent automatiquement des tickets. Reconnectez-le si l’accès a été révoqué.",
     "directTitle": "Lire directement la boîte de réception",
     "directHint": "Les nouveaux e-mails deviennent automatiquement des tickets. Aucun transfert à configurer. Vous vous connecterez avec {{provider}} pour l’autoriser.",
     "directButton": "Lire directement la boîte de réception",
     "syncTitle": "Lire la boîte de réception par IMAP",
-    "syncHint": "opendesk récupère lui-même les nouveaux e-mails de {{email}}, au lieu d’attendre le courrier transféré. La boîte mail et ses tickets restent tels quels. Vous vous connecterez avec {{provider}} pour l’autoriser à lire la boîte.",
+    "syncHint": "PerfNext Desk récupère lui-même les nouveaux e-mails de {{email}}, au lieu d’attendre le courrier transféré. La boîte mail et ses tickets restent tels quels. Vous vous connecterez avec {{provider}} pour l’autoriser à lire la boîte.",
     "syncButton": "Connecter {{provider}}",
     "reconnect": "Reconnecter",
     "incoming": "Réception (IMAP)",
@@ -197,7 +197,7 @@
       "providerBody": "Depuis {{email}} même, via {{provider}}.",
       "with": "Avec {{provider}}",
       "connectTitle": "Envoyer avec {{provider}}",
-      "connectHint": "Les réponses partent de {{email}} même. La connexion autorise uniquement opendesk à envoyer depuis cette adresse, sans lire la boîte mail.",
+      "connectHint": "Les réponses partent de {{email}} même. La connexion autorise uniquement PerfNext Desk à envoyer depuis cette adresse, sans lire la boîte mail.",
       "connect": "Connecter {{provider}}"
     },
     "sending": "Nom et adresses",
@@ -245,7 +245,7 @@
   },
   "new": {
     "title": "Ajouter une boîte mail",
-    "description": "Choisissez comment le courrier arrive dans opendesk. Vous pourrez modifier les détails plus tard.",
+    "description": "Choisissez comment le courrier arrive dans PerfNext Desk. Vous pourrez modifier les détails plus tard.",
     "limitTitle": "Vous avez atteint une limite de l’offre Free",
     "upgrade": "Passer à Pro"
   },
@@ -272,7 +272,7 @@
     "senderName": "Nom de l’expéditeur",
     "senderNameHint": "Renseigne {mailbox} dans le nom d’expéditeur. Vide, utilise le nom.",
     "senderPlaceholder": "Support de l’entreprise",
-    "oauthNote": "Vous serez redirigé vers {{provider}} pour autoriser l’accès, puis reviendrez ici. opendesk lit et envoie les e-mails uniquement pour cette adresse. Vous pouvez la déconnecter à tout moment.",
+    "oauthNote": "Vous serez redirigé vers {{provider}} pour autoriser l’accès, puis reviendrez ici. PerfNext Desk lit et envoie les e-mails uniquement pour cette adresse. Vous pouvez la déconnecter à tout moment.",
     "incoming": "Courrier entrant (IMAP)",
     "outgoing": "Courrier sortant (SMTP)",
     "sameCredentials": "Utiliser les mêmes nom d’utilisateur et mot de passe que pour IMAP",
@@ -329,14 +329,14 @@
       "outlookCom": "Ouvrir les paramètres de transfert Outlook.com"
     },
     "help": "Guide de {{provider}}",
-    "docs": "Guide complet dans la documentation opendesk",
+    "docs": "Guide complet dans la documentation PerfNext Desk",
     "sendTest": "Rédiger un e-mail de test",
-    "testSubject": "Test d’opendesk",
+    "testSubject": "Test d’PerfNext Desk",
     "steps": {
       "gmail": {
         "s1": "Ouvrez les paramètres <b>Transfert et POP/IMAP</b> de Gmail en vous connectant avec cette adresse.",
         "s2": "Choisissez <b>Ajouter une adresse de transfert</b> et collez l’adresse ci-dessus.",
-        "s3": "Gmail envoie un e-mail de confirmation. Il arrive dans opendesk sous forme de ticket : ouvrez-le et cliquez sur le lien, ou copiez le code dans Gmail.",
+        "s3": "Gmail envoie un e-mail de confirmation. Il arrive dans PerfNext Desk sous forme de ticket : ouvrez-le et cliquez sur le lien, ou copiez le code dans Gmail.",
         "s4": "De retour dans Gmail, sélectionnez <b>Transférer une copie des messages reçus à</b> la nouvelle adresse et enregistrez."
       },
       "workspace": {
@@ -421,18 +421,18 @@
       "noneForward": "Nous n’avons pas pu identifier l’hébergeur de {{domain}}. Le transfert fonctionne avec tous les fournisseurs."
     },
     "detectFailed": "Impossible de rechercher {{domain}}. Vous pouvez quand même choisir comment vous connecter.",
-    "howTitle": "Comment le courrier doit-il arriver dans opendesk ?",
+    "howTitle": "Comment le courrier doit-il arriver dans PerfNext Desk ?",
     "forwardingOnly": "Le courrier arrive par transfert",
-    "forwardingOnlyBody": "Vous transférez {{email}} vers une adresse privée fournie par opendesk. Cela fonctionne avec tous les fournisseurs et opendesk ne lit jamais la boîte mail.",
+    "forwardingOnlyBody": "Vous transférez {{email}} vers une adresse privée fournie par PerfNext Desk. Cela fonctionne avec tous les fournisseurs et PerfNext Desk ne lit jamais la boîte mail.",
     "anotherWay": "Choisir une autre méthode",
     "suggestedWays": "Afficher les méthodes suggérées",
     "recommended": "Recommandé",
     "advanced": "Avancé",
     "method": {
       "google": "Recevoir par synchronisation de la boîte mail (IMAP)",
-      "googleBody": "Connectez-vous avec Google. opendesk récupère les nouveaux e-mails par IMAP et répond depuis votre adresse.",
+      "googleBody": "Connectez-vous avec Google. PerfNext Desk récupère les nouveaux e-mails par IMAP et répond depuis votre adresse.",
       "microsoft": "Recevoir par synchronisation de la boîte mail (IMAP)",
-      "microsoftBody": "Connectez-vous avec Microsoft. opendesk récupère les nouveaux e-mails par IMAP et répond depuis votre adresse.",
+      "microsoftBody": "Connectez-vous avec Microsoft. PerfNext Desk récupère les nouveaux e-mails par IMAP et répond depuis votre adresse.",
       "google_api": "Lire directement la boîte de réception",
       "google_apiBody": "Connectez-vous avec Google. Les nouveaux e-mails deviennent automatiquement des tickets. Aucun transfert à configurer.",
       "microsoft_api": "Lire directement la boîte de réception",
@@ -441,16 +441,16 @@
       "app_passwordBody": "Créez un mot de passe d’application dans {{host}} et collez-le ici. Les serveurs sont préconfigurés.",
       "password": "Mot de passe de messagerie",
       "passwordBody": "Connectez-vous avec le mot de passe de la boîte mail. Les serveurs sont préconfigurés.",
-      "forwarding": "Transférer le courrier vers opendesk",
-      "forwardingBody": "Transférez le courrier vers une adresse fournie par opendesk. Cela fonctionne avec tous les fournisseurs et opendesk ne lit jamais la boîte mail.",
+      "forwarding": "Transférer le courrier vers PerfNext Desk",
+      "forwardingBody": "Transférez le courrier vers une adresse fournie par PerfNext Desk. Cela fonctionne avec tous les fournisseurs et PerfNext Desk ne lit jamais la boîte mail.",
       "imap": "Autre IMAP et SMTP",
       "imapBody": "Saisissez vous-même les paramètres du serveur."
     },
     "microsoftNoPassword": "Microsoft a désactivé la connexion par mot de passe sur IMAP. Sans connexion Microsoft, cette boîte mail reçoit donc son courrier par transfert.",
-    "protonNoImap": "Proton Mail propose IMAP uniquement via Proton Mail Bridge, une application sur votre ordinateur qu’opendesk ne peut pas joindre. Transférez plutôt le courrier depuis Proton (les offres payantes de Proton permettent le transfert).",
+    "protonNoImap": "Proton Mail propose IMAP uniquement via Proton Mail Bridge, une application sur votre ordinateur qu’PerfNext Desk ne peut pas joindre. Transférez plutôt le courrier depuis Proton (les offres payantes de Proton permettent le transfert).",
     "notConfigured": {
       "title": "La connexion {{provider}} n’est pas configurée sur ce serveur",
-      "body": "La connexion des boîtes mail via {{provider}} nécessite un client OAuth. Ajoutez ces éléments à l’environnement opendesk et redémarrez :",
+      "body": "La connexion des boîtes mail via {{provider}} nécessite un client OAuth. Ajoutez ces éléments à l’environnement PerfNext Desk et redémarrez :",
       "docs": "Guide de configuration",
       "alternatives": "Les méthodes ci-dessous ne nécessitent aucune configuration."
     },
@@ -469,22 +469,22 @@
     "zohoTwoFactor": "L’authentification à deux facteurs est activée ? Zoho exige un mot de passe d’application à la place de votre mot de passe.",
     "checking": "Vérification de la connexion à {{host}}",
     "checkingGeneric": "Vérification de la connexion au serveur",
-    "verifiedNote": "opendesk se connecte aux deux serveurs avant d’enregistrer quoi que ce soit.",
+    "verifiedNote": "PerfNext Desk se connecte aux deux serveurs avant d’enregistrer quoi que ce soit.",
     "addressing": "Équipe, marque et nom d’expéditeur",
     "addressingHint": "Facultatif. Vous pourrez les modifier plus tard.",
     "sending": "Comment les réponses sont envoyées",
     "send": {
       "google": "Connecter Google",
-      "googleBody": "Les réponses partent de {{email}} même. Cela autorise uniquement opendesk à envoyer depuis cette adresse, sans lire la boîte mail.",
+      "googleBody": "Les réponses partent de {{email}} même. Cela autorise uniquement PerfNext Desk à envoyer depuis cette adresse, sans lire la boîte mail.",
       "microsoft": "Connecter Microsoft",
-      "microsoftBody": "Les réponses partent de {{email}} même. Cela autorise uniquement opendesk à envoyer depuis cette adresse, sans lire la boîte mail.",
+      "microsoftBody": "Les réponses partent de {{email}} même. Cela autorise uniquement PerfNext Desk à envoyer depuis cette adresse, sans lire la boîte mail.",
       "smtp": "Votre serveur SMTP",
       "smtpBody": "Les réponses partent de {{email}} via votre serveur de messagerie ou un service d’envoi comme Resend ou Postmark.",
-      "system": "Via opendesk",
+      "system": "Via PerfNext Desk",
       "systemBody": "Depuis {{sender}} avec le nom de votre boîte mail. Les réponses des clients reviennent à {{email}}."
     },
-    "sendOnlyNote": "Vous serez redirigé vers {{provider}} pour autoriser l’envoi, puis reviendrez configurer le transfert. opendesk demande uniquement l’autorisation d’envoyer.",
-    "sendSystem": "Via opendesk",
+    "sendOnlyNote": "Vous serez redirigé vers {{provider}} pour autoriser l’envoi, puis reviendrez configurer le transfert. PerfNext Desk demande uniquement l’autorisation d’envoyer.",
+    "sendSystem": "Via PerfNext Desk",
     "sendSystemBody": "Depuis {{sender}} avec le nom de votre boîte mail. Les réponses du client reviennent à {{email}}.",
     "sendSmtp": "Via votre serveur SMTP",
     "sendSmtpBody": "Depuis {{email}} même.",
@@ -506,9 +506,9 @@
       "s1Already": "Déjà activée ? Continuez simplement.",
       "s1Next": "Elle est activée, continuer",
       "s2Title": "Créer un mot de passe d’application",
-      "s2Sub": "Un mot de passe de 16 lettres créé par Google pour une application. opendesk le stocke chiffré.",
+      "s2Sub": "Un mot de passe de 16 lettres créé par Google pour une application. PerfNext Desk le stocke chiffré.",
       "s2a": "Ouvrez la page des mots de passe d’application. Google peut vous demander de vous reconnecter.",
-      "s2b": "Saisissez <b>opendesk</b> comme nom d’application et choisissez <b>Créer</b>.",
+      "s2b": "Saisissez <b>PerfNext Desk</b> comme nom d’application et choisissez <b>Créer</b>.",
       "s2c": "Copiez les 16 lettres affichées. Les espaces n’ont pas d’importance.",
       "s2Open": "Ouvrir les mots de passe d’application",
       "s2Note": "La page des mots de passe d’application est absente ? La validation en deux étapes est encore désactivée ou votre administrateur Google Workspace a désactivé ces mots de passe pour l’organisation. Demandez-lui de les autoriser pour votre compte.",
@@ -522,37 +522,37 @@
       "title": "Créer un mot de passe d’application",
       "yahoo": {
         "s1": "Connectez-vous à Yahoo et ouvrez <b>Sécurité du compte</b>.",
-        "s2": "Choisissez <b>Générer un mot de passe d’application</b>, nommez-le <b>opendesk</b> et choisissez <b>Générer un mot de passe</b>.",
+        "s2": "Choisissez <b>Générer un mot de passe d’application</b>, nommez-le <b>PerfNext Desk</b> et choisissez <b>Générer un mot de passe</b>.",
         "s3": "Copiez le mot de passe et collez-le ci-dessous.",
         "open": "Ouvrir la sécurité du compte Yahoo"
       },
       "aol": {
         "s1": "Connectez-vous à AOL et ouvrez <b>Sécurité du compte</b>.",
-        "s2": "Choisissez <b>Générer un mot de passe d’application</b>, nommez-le <b>opendesk</b> et choisissez <b>Générer un mot de passe</b>.",
+        "s2": "Choisissez <b>Générer un mot de passe d’application</b>, nommez-le <b>PerfNext Desk</b> et choisissez <b>Générer un mot de passe</b>.",
         "s3": "Copiez le mot de passe et collez-le ci-dessous.",
         "open": "Ouvrir la sécurité du compte AOL"
       },
       "icloud": {
         "s1": "Connectez-vous sur account.apple.com et ouvrez <b>Connexion et sécurité</b>. L’authentification à deux facteurs doit être activée.",
-        "s2": "Choisissez <b>Mots de passe pour applications</b> et ajoutez-en un nommé <b>opendesk</b>.",
+        "s2": "Choisissez <b>Mots de passe pour applications</b> et ajoutez-en un nommé <b>PerfNext Desk</b>.",
         "s3": "Copiez le mot de passe et collez-le ci-dessous. L’adresse doit être votre adresse iCloud, pas un alias.",
         "open": "Ouvrir votre compte Apple"
       },
       "fastmail": {
         "s1": "Dans Fastmail, ouvrez <b>Paramètres</b>, <b>Confidentialité et sécurité</b>, puis <b>Gérer les mots de passe d’application</b>.",
-        "s2": "Créez-en un nommé <b>opendesk</b> avec un accès à IMAP et SMTP.",
+        "s2": "Créez-en un nommé <b>PerfNext Desk</b> avec un accès à IMAP et SMTP.",
         "s3": "Copiez le mot de passe et collez-le ci-dessous.",
         "open": "Ouvrir les mots de passe d’application Fastmail"
       },
       "zoho": {
         "s1": "Dans Zoho Accounts, ouvrez <b>Sécurité</b>, puis <b>Mots de passe d’application</b>.",
-        "s2": "Générez-en un nommé <b>opendesk</b>.",
+        "s2": "Générez-en un nommé <b>PerfNext Desk</b>.",
         "s3": "Copiez-le et collez-le ci-dessous. Vérifiez aussi que l’accès IMAP est activé dans les paramètres Zoho Mail, sous Comptes de messagerie.",
         "open": "Ouvrir les mots de passe d’application Zoho"
       },
       "yandex": {
         "s1": "Ouvrez Yandex ID, puis <b>Sécurité</b> et <b>Mots de passe d’application</b>.",
-        "s2": "Créez un mot de passe pour <b>Mail</b> nommé <b>opendesk</b>.",
+        "s2": "Créez un mot de passe pour <b>Mail</b> nommé <b>PerfNext Desk</b>.",
         "s3": "Copiez-le et collez-le ci-dessous. Autorisez aussi IMAP dans les paramètres Yandex Mail, sous Clients de messagerie.",
         "open": "Ouvrir les mots de passe d’application Yandex"
       }
@@ -565,15 +565,15 @@
       "sendsWith": "Envoie avec {{provider}}",
       "direct": "Lit directement la boîte de réception via {{provider}}"
     },
-    "forwardingIntro": "Vous recevez une adresse privée vers laquelle transférer le courrier de cette boîte mail. opendesk ne voit que le courrier transféré.",
-    "directNote": "opendesk lit les nouveaux e-mails dans la boîte de réception via {{provider}} et répond depuis votre adresse. Les nouveaux e-mails deviennent automatiquement des tickets. Aucun transfert à configurer."
+    "forwardingIntro": "Vous recevez une adresse privée vers laquelle transférer le courrier de cette boîte mail. PerfNext Desk ne voit que le courrier transféré.",
+    "directNote": "PerfNext Desk lit les nouveaux e-mails dans la boîte de réception via {{provider}} et répond depuis votre adresse. Les nouveaux e-mails deviennent automatiquement des tickets. Aucun transfert à configurer."
   },
   "provider": {
     "title": "Dans {{app}}",
     "replies": "Les réponses apparaissent dans la même conversation {{app}} que l’e-mail du client, ainsi que dans les messages envoyés.",
     "markRead": "Marquer les e-mails comme lus dans {{app}} une fois devenus des tickets",
     "archive": "Archiver dans {{app}} lorsque le ticket est résolu",
-    "label": "Attribuer l’étiquette \"opendesk\" aux e-mails dans {{app}}",
+    "label": "Attribuer l’étiquette \"PerfNext Desk\" aux e-mails dans {{app}}",
     "labelOutlook": "Outlook l’affiche comme une catégorie."
   },
   "supportChannels": {
@@ -583,12 +583,12 @@
     "linkError": "Impossible de créer un code de liaison.",
     "link": {
       "title": "Lier votre compte de chat",
-      "description": "Envoyez ce code au bot depuis votre compte de chat : /opendesk link {{code}} dans Slack ou Google Chat, ou /link {{code}} dans Discord et Telegram. Il est utilisable une seule fois et expire dans 10 minutes.",
+      "description": "Envoyez ce code au bot depuis votre compte de chat : /PerfNext Desk link {{code}} dans Slack ou Google Chat, ou /link {{code}} dans Discord et Telegram. Il est utilisable une seule fois et expire dans 10 minutes.",
       "done": "Terminé"
     },
     "connections": {
       "title": "Connexions",
-      "description": "Les identifiants du bot sont stockés chiffrés. opendesk configure Discord et Telegram pour vous ; Slack et Google Chat nécessitent quelques étapes dans leurs paramètres.",
+      "description": "Les identifiants du bot sont stockés chiffrés. PerfNext Desk configure Discord et Telegram pour vous ; Slack et Google Chat nécessitent quelques étapes dans leurs paramètres.",
       "webhook": "Adresse des événements"
     },
     "operations": {
@@ -722,23 +722,23 @@
     "provider": {
       "slack": {
         "description": "Reproduisez les tickets par e-mail dans des fils Slack et traitez-les en parlant à Ollie.",
-        "setup": "Créez une application Slack avec les autorisations de bot chat:write, app_mentions:read, channels:read, groups:read, channels:history, groups:history et files:read, installez-la, puis collez son jeton de bot et son secret de signature. Après la connexion, opendesk affiche les réglages à terminer dans Slack.",
+        "setup": "Créez une application Slack avec les autorisations de bot chat:write, app_mentions:read, channels:read, groups:read, channels:history, groups:history et files:read, installez-la, puis collez son jeton de bot et son secret de signature. Après la connexion, PerfNext Desk affiche les réglages à terminer dans Slack.",
         "steps": {
           "0": "Dans votre application Slack, ouvrez Event Subscriptions, activez-le et collez l’adresse ci-dessus comme Request URL.",
           "1": "Dans Subscribe to bot events, ajoutez app_mention, message.channels et message.groups, puis enregistrez.",
-          "2": "Ouvrez Slash Commands, créez /opendesk et utilisez la même adresse comme Request URL.",
+          "2": "Ouvrez Slash Commands, créez /PerfNext Desk et utilisez la même adresse comme Request URL.",
           "3": "Invitez le bot dans chaque canal où vous acheminez des tickets : /invite @your-bot."
         },
         "noChannels": "Le bot n’est encore dans aucun canal. Invitez-le avec /invite @your-bot dans Slack, puis actualisez."
       },
       "discord": {
         "description": "Reproduisez les tickets par e-mail dans des fils Discord et traitez-les en parlant à Ollie.",
-        "setup": "Créez un bot Discord, activez son intention Message Content et copiez son jeton et sa clé publique. opendesk trouve ses serveurs et enregistre le point de terminaison des interactions et les commandes.",
+        "setup": "Créez un bot Discord, activez son intention Message Content et copiez son jeton et sa clé publique. PerfNext Desk trouve ses serveurs et enregistre le point de terminaison des interactions et les commandes.",
         "noChannels": "Aucun canal textuel trouvé. Donnez au bot accès à un canal textuel de ce serveur, puis actualisez."
       },
       "telegram": {
         "description": "Reproduisez les tickets par e-mail dans des sujets de forum Telegram et traitez-les en parlant à Ollie.",
-        "setup": "Créez un bot avec BotFather, désactivez son mode de confidentialité (/setprivacy) et collez son jeton. opendesk configure le webhook. Rendez ensuite le bot administrateur d’un groupe de forum.",
+        "setup": "Créez un bot avec BotFather, désactivez son mode de confidentialité (/setprivacy) et collez son jeton. PerfNext Desk configure le webhook. Rendez ensuite le bot administrateur d’un groupe de forum.",
         "noChannels": "Aucun groupe de forum pour le moment. Rendez le bot administrateur d’un groupe avec les sujets activés, ou envoyez un message dans un groupe dont il fait déjà partie, puis actualisez."
       },
       "google_chat": {
@@ -747,18 +747,18 @@
         "steps": [
           "Dans Google Cloud Console, activez l’API Google Chat et configurez une application Chat standard, et non un module complémentaire Google Workspace, pour le projet de ce compte de service.",
           "Définissez l’URL de connexion et l’audience d’authentification sur l’adresse du webhook ci-dessus. Choisissez URL du point de terminaison HTTP comme audience.",
-          "Ajoutez la commande /opendesk et abonnez l’application aux événements de message, modification, suppression, clic sur une carte, ajout et retrait de l’application.",
+          "Ajoutez la commande /PerfNext Desk et abonnez l’application aux événements de message, modification, suppression, clic sur une carte, ajout et retrait de l’application.",
           "Ajoutez l’application Chat à chaque espace de discussion souhaité, puis actualisez la liste des espaces."
         ],
         "noChannels": "Aucun espace avec fils de discussion n’est disponible. Ajoutez l’application Chat à un espace nommé, puis actualisez."
       },
       "mattermost": {
         "description": "Reflétez les tickets e-mail dans des fils Mattermost et traitez-les en parlant à Ollie.",
-        "setup": "Créez un compte de bot dans Mattermost (Intégrations, Comptes de bot), copiez son jeton d’accès et collez-le avec l’adresse de votre serveur. opendesk trouve les équipes du bot. Ajoutez le bot aux canaux où vont les tickets.",
+        "setup": "Créez un compte de bot dans Mattermost (Intégrations, Comptes de bot), copiez son jeton d’accès et collez-le avec l’adresse de votre serveur. PerfNext Desk trouve les équipes du bot. Ajoutez le bot aux canaux où vont les tickets.",
         "steps": [
           "Dans Mattermost, ajoutez le bot à l’équipe et à chaque canal où vont les tickets.",
           "Parlez-lui dans le fil d’un ticket : mentionnez-le pour Ollie, ou commencez un message par !reply, !note, !assign, !status ou !priority.",
-          "Les boutons du message d’un ticket appellent opendesk depuis votre serveur Mattermost. Si opendesk est sur une adresse privée, autorisez-le dans Console système, Développeur, Autoriser les connexions internes non fiables."
+          "Les boutons du message d’un ticket appellent PerfNext Desk depuis votre serveur Mattermost. Si PerfNext Desk est sur une adresse privée, autorisez-le dans Console système, Développeur, Autoriser les connexions internes non fiables."
         ],
         "noChannels": "Le bot n’est encore dans aucun canal. Ajoutez-le à un canal dans Mattermost, puis actualisez.",
         "findAccounts": "Trouver les équipes",
@@ -823,7 +823,7 @@
       "notes": "Inclure les notes internes",
       "notesHint": "Désactivé par défaut. Si activé, les notes sont publiées dans ce canal et Ollie peut les utiliser dans ses réponses.",
       "messageLimit": "Longueur du message",
-      "messageLimitHint": "Les messages plus longs sont raccourcis avec un lien Voir dans opendesk. Certains fournisseurs peuvent appliquer une limite inférieure.",
+      "messageLimitHint": "Les messages plus longs sont raccourcis avec un lien Voir dans PerfNext Desk. Certains fournisseurs peuvent appliquer une limite inférieure.",
       "messageLimitValue": "{{count}} caractères",
       "submit": "Ajouter une destination",
       "cancel": "Annuler",
@@ -970,15 +970,15 @@
       "waiting": "En attente du premier appel"
     },
     "healthCode": {
-      "receiving": "Les appels sont envoyés à opendesk.",
-      "webhook_missing": "La téléphonie n’envoie pas les appels à opendesk. Testez la connexion pour la configurer à nouveau.",
+      "receiving": "Les appels sont envoyés à PerfNext Desk.",
+      "webhook_missing": "La téléphonie n’envoie pas les appels à PerfNext Desk. Testez la connexion pour la configurer à nouveau.",
       "credentials_refused": "La téléphonie a refusé les identifiants. Remplacez-les par des identifiants valides.",
       "provider_unreachable": "Impossible de joindre la téléphonie. Réessayez dans un instant.",
       "webhookManual": "Aucun appel n’est encore arrivé. Ajoutez l’adresse du webhook ci-dessous dans {{name}}, puis passez un appel de test."
     },
     "lastEvent": "Dernier événement d’appel {{when}}",
     "noEventYet": "Aucun appel pour l’instant. Les appels apparaissent sur les tickets dès qu’ils sonnent.",
-    "webhook": "Adresse du webhook, enregistrée dans votre compte par opendesk",
+    "webhook": "Adresse du webhook, enregistrée dans votre compte par PerfNext Desk",
     "rotate": {
       "label": "Remplacer les identifiants de {{name}}",
       "title": "Remplacer les identifiants de {{name}}",
@@ -987,7 +987,7 @@
     },
     "disconnectLabel": "Déconnecter {{name}}",
     "disconnectTitle": "Déconnecter la téléphonie ?",
-    "disconnectBody": "opendesk retire son propre webhook de {{name}} et ne consigne plus les nouveaux appels. Les appels déjà sur les tickets restent.",
+    "disconnectBody": "PerfNext Desk retire son propre webhook de {{name}} et ne consigne plus les nouveaux appels. Les appels déjà sur les tickets restent.",
     "disconnect": "Déconnecter",
     "disconnected": "Téléphonie déconnectée.",
     "disconnectError": "Impossible de déconnecter la téléphonie.",
@@ -1005,7 +1005,7 @@
       "assignHint": "Un ticket sans responsable va au collègue qui a pris l’appel. Les collègues sont reconnus par leur e-mail.",
       "cards": "Afficher l’appelant dans Aircall",
       "cardsHint": "Pendant qu’un appel sonne, Aircall affiche l’appelant, le ticket de l’appel et ses derniers tickets.",
-      "dial": "Appeler depuis opendesk",
+      "dial": "Appeler depuis PerfNext Desk",
       "dialHint": "Les numéros des contacts et des tickets ouvrent votre application de téléphone. Choisissez {{name}} comme application par défaut pour les liens téléphoniques pour passer vos appels avec."
     },
     "automations": {
@@ -1038,17 +1038,17 @@
     },
     "connect": {
       "title": "Connecter {{name}}",
-      "aircallSetup": "Dans Aircall, ouvrez Intégrations et API, puis Clés d’API, et créez une clé. Collez ici son ID et son jeton : opendesk enregistre son propre webhook dans votre compte et ne touche pas aux autres.",
+      "aircallSetup": "Dans Aircall, ouvrez Intégrations et API, puis Clés d’API, et créez une clé. Collez ici son ID et son jeton : PerfNext Desk enregistre son propre webhook dans votre compte et ne touche pas aux autres.",
       "cancel": "Annuler",
       "submit": "Connecter",
       "connected": "{{name}} connecté.",
       "error": "Impossible de connecter {{name}}.",
-      "voysSetup": "Dans Voys Freedom, ouvrez vos paramètres personnels et copiez votre jeton d’API. Utilisez le jeton d’un administrateur qui a accès aux enregistrements d’appels, pour recevoir aussi les transcriptions et les résumés. Ensuite, vous ajoutez l’adresse du webhook d’opendesk dans Voys."
+      "voysSetup": "Dans Voys Freedom, ouvrez vos paramètres personnels et copiez votre jeton d’API. Utilisez le jeton d’un administrateur qui a accès aux enregistrements d’appels, pour recevoir aussi les transcriptions et les résumés. Ensuite, vous ajoutez l’adresse du webhook d’PerfNext Desk dans Voys."
     },
     "webhookManual": "Adresse du webhook, à ajouter dans {{name}} comme notification d’appel",
-    "disconnectBodyManual": "opendesk ne consigne plus les nouveaux appels de {{name}}. Retirez aussi la notification d’appel dans {{name}}. Les appels déjà sur les tickets restent.",
+    "disconnectBodyManual": "PerfNext Desk ne consigne plus les nouveaux appels de {{name}}. Retirez aussi la notification d’appel dans {{name}}. Les appels déjà sur les tickets restent.",
     "hook": {
-      "title": "Ajouter opendesk dans {{name}}",
+      "title": "Ajouter PerfNext Desk dans {{name}}",
       "description": "{{name}} envoie les appels à cette adresse dès que vous l’ajoutez comme notification d’appel.",
       "done": "Terminé",
       "rotate": "Créer une nouvelle adresse",
@@ -1059,7 +1059,7 @@
     },
     "voys": {
       "step1": "Dans Voys Freedom, ouvrez Integratie, puis Gespreksnotificaties, et cliquez sur Toevoegen.",
-      "step2": "Saisissez une description comme opendesk et choisissez Custom comme service.",
+      "step2": "Saisissez une description comme PerfNext Desk et choisissez Custom comme service.",
       "step3": "Collez l’adresse du webhook comme Web hook URL.",
       "step4": "Cochez les événements de résumé et de transcription (ils demandent Voys Intelligence), puis cliquez sur Opslaan.",
       "step5": "Passez un appel de test : la connexion indique Reçoit les appels dès qu’il arrive."
@@ -1067,7 +1067,7 @@
   },
   "folders": {
     "title": "Dossiers",
-    "description": "opendesk récupère les e-mails de ces dossiers sur votre serveur IMAP. Choisissez les dossiers où les règles de votre serveur classent les e-mails du support, par exemple ceux envoyés à un alias. Un message présent dans plusieurs d’entre eux devient un seul message de ticket.",
+    "description": "PerfNext Desk récupère les e-mails de ces dossiers sur votre serveur IMAP. Choisissez les dossiers où les règles de votre serveur classent les e-mails du support, par exemple ceux envoyés à un alias. Un message présent dans plusieurs d’entre eux devient un seul message de ticket.",
     "inbox": "Boîte de réception",
     "choose": "Choisir les dossiers",
     "done": "Terminé",

@@ -59,7 +59,7 @@
   },
   "clients": {
     "title": "Clients IA",
-    "description": "Utilisez opendesk depuis Claude, ChatGPT, Cursor, VS Code et d’autres clients MCP. Ils gèrent vos tickets, contacts et articles d’aide avec les accès que vous leur accordez.",
+    "description": "Utilisez PerfNext Desk depuis Claude, ChatGPT, Cursor, VS Code et d’autres clients MCP. Ils gèrent vos tickets, contacts et articles d’aide avec les accès que vous leur accordez.",
     "server": "URL du serveur MCP",
     "serverHint": "Les clients qui se connectent avec OAuth n’ont besoin que de cette adresse.",
     "setupTitle": "Connecter un client",
@@ -68,9 +68,9 @@
     "keyBadge": "Clé API",
     "keyPlaceholder": "od_live_...",
     "steps": {
-      "claude": "Dans Claude, ouvrez les paramètres (Settings), puis les connecteurs (Connectors), et choisissez l’ajout d’un connecteur personnalisé (Add custom connector). Collez l’URL et sélectionnez Connect. Connectez-vous à opendesk et approuvez.",
-      "chatgpt": "Dans ChatGPT, ajoutez un connecteur en mode développeur avec cette URL et l’authentification OAuth. Connectez-vous à opendesk et approuvez.",
-      "claudeCode": "Exécutez ceci dans votre terminal. Claude Code ouvre opendesk pour vous connecter lors de votre première utilisation du serveur.",
+      "claude": "Dans Claude, ouvrez les paramètres (Settings), puis les connecteurs (Connectors), et choisissez l’ajout d’un connecteur personnalisé (Add custom connector). Collez l’URL et sélectionnez Connect. Connectez-vous à PerfNext Desk et approuvez.",
+      "chatgpt": "Dans ChatGPT, ajoutez un connecteur en mode développeur avec cette URL et l’authentification OAuth. Connectez-vous à PerfNext Desk et approuvez.",
+      "claudeCode": "Exécutez ceci dans votre terminal. Claude Code ouvre PerfNext Desk pour vous connecter lors de votre première utilisation du serveur.",
       "claudeCodeKey": "Vous pouvez aussi envoyer une clé API dans un en-tête au lieu de vous connecter :",
       "claudeDesktop": "Privilégiez un connecteur avec connexion (voir Claude). Pour utiliser une clé API, ouvrez Settings, puis Developer, puis Edit config, ajoutez ceci et redémarrez Claude Desktop. Node.js est nécessaire.",
       "cursor": "Ajoutez ceci dans ~/.cursor/mcp.json pour tous les projets, ou dans .cursor/mcp.json pour un seul. Vérifiez ensuite Cursor Settings, MCP.",
@@ -116,7 +116,7 @@
     "revokeBody": "Le client cesse immédiatement de fonctionner et doit s’authentifier à nouveau pour se reconnecter.",
     "revokeError": "Impossible de déconnecter le client.",
     "emptyTitle": "Aucun client connecté pour le moment",
-    "emptyBody": "Ajoutez opendesk comme connecteur dans Claude ou ChatGPT avec l’URL ci-dessus. Il apparaîtra ici après votre approbation.",
+    "emptyBody": "Ajoutez PerfNext Desk comme connecteur dans Claude ou ChatGPT avec l’URL ci-dessus. Il apparaîtra ici après votre approbation.",
     "emptyTipSignIn": "Connectez-vous, sans clé à copier",
     "emptyTipRole": "Jamais plus que ce que votre rôle autorise",
     "error": "Impossible de charger les clients connectés.",
@@ -134,8 +134,8 @@
     "settings:read": "Lire les collègues, les équipes et les rapports"
   },
   "consent": {
-    "title": "Connecter {{name}} à opendesk",
-    "subtitle": "{{name}} souhaite agir dans opendesk en votre nom.",
+    "title": "Connecter {{name}} à PerfNext Desk",
+    "subtitle": "{{name}} souhaite agir dans PerfNext Desk en votre nom.",
     "workspace": "Espace de travail",
     "access": "L’application pourra",
     "notIncluded": "Non inclus : votre rôle dans cet espace de travail ne l’autorise pas",
@@ -154,6 +154,6 @@
     "noWorkspaceTitle": "Vous n’êtes pas encore dans un espace de travail",
     "noWorkspaceBody": "Créez ou rejoignez un espace de travail, puis reconnectez l’application.",
     "error": "Une erreur s’est produite. Réessayez.",
-    "goHome": "Aller sur opendesk"
+    "goHome": "Aller sur PerfNext Desk"
   }
 }
