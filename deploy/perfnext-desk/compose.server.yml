@@ -8,7 +8,7 @@ services:
         VERSION: v0.4.23-perfnext.1
     environment:
       UPDATE_CHECK: "false"
-      STORAGE_DRIVER: local
+      STORAGE_DRIVER: ${STORAGE_DRIVER:-local}
       TRUSTED_PROXY_HOPS: "2"
       MAIL_DRIVER: smtp
       MAIL_FROM: ${MAIL_FROM:-PerfNext Desk <noreply@perfnext.com>}
