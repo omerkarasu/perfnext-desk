@@ -663,8 +663,8 @@ func (s *service) setSyncOK(ctx context.Context, m *mailboxRow, validity, lastUI
 		var prevStatus, prevErr string
 		err := tx.QueryRow(ctx, `UPDATE mailboxes m SET status = CASE WHEN m.status = 'error' THEN 'active' ELSE m.status END,
 			last_error = $5, sync_failures = 0, next_sync_at = NULL, last_synced_at = now(),
-			imap_uid_validity = CASE WHEN `+readsInboxSQL+` THEN $3 ELSE 0 END,
-			imap_last_uid = CASE WHEN `+readsInboxSQL+` THEN $4 ELSE 0 END, updated_at = now()
+			imap_uid_validity = CASE WHEN `+readsInboxSQL+` THEN $3::bigint ELSE 0::bigint END,
+			imap_last_uid = CASE WHEN `+readsInboxSQL+` THEN $4::bigint ELSE 0::bigint END, updated_at = now()
 			FROM (SELECT status, last_error FROM mailboxes WHERE id = $2 FOR NO KEY UPDATE) old
 			WHERE m.workspace_id = $1 AND m.id = $2 RETURNING old.status, old.last_error`,
 			m.WorkspaceID, m.ID, validity, lastUID, warning).Scan(&prevStatus, &prevErr)
