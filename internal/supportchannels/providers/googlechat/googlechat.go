@@ -457,7 +457,7 @@ func richText(message channel.RichMessage) string {
 		text += fmt.Sprintf("\n%s · %d bytes: %s", attachment.Name, attachment.SizeBytes, attachment.URL)
 	}
 	if message.ViewURL != "" {
-		text += "\nView in opendesk: " + message.ViewURL
+		text += "\nView in PerfNext Desk: " + message.ViewURL
 	}
 	return text
 }

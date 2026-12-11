@@ -38,7 +38,7 @@ await Promise.all([
 
 for (const f of ["index.html", "offline.html", "picker.css"]) cpSync(join(root, "src/picker", f), join(out, "picker", f));
 cpSync(join(root, "..", "brand", "tokens.css"), join(out, "picker", "tokens.css"));
-cpSync(join(root, "..", "brand", "logo", "mark.svg"), join(out, "picker", "mark.svg"));
+cpSync(join(root, "..", "brand", "icons", "favicon.svg"), join(out, "picker", "mark.svg"));
 const geist = dirname(require.resolve("@fontsource-variable/geist/package.json"));
 cpSync(join(geist, "files", "geist-latin-wght-normal.woff2"), join(out, "picker", "fonts", "geist.woff2"));
 

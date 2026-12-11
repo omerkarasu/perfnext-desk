@@ -1,16 +1,16 @@
 {
-  "name": "@opendesk/desktop",
+  "name": "@perfnext/desk-desktop",
   "private": true,
-  "version": "0.1.0",
-  "description": "opendesk for macOS, Windows and Linux",
-  "homepage": "https://opendesk.sh",
+  "version": "0.4.23",
+  "description": "PerfNext Desk for Windows, macOS and Linux",
+  "homepage": "https://desk.perfnext.com",
   "type": "module",
   "author": {
-    "name": "opendesk",
-    "email": "team@opendesk.sh"
+    "name": "PerfNext",
+    "email": "info@perfnext.com"
   },
   "main": "dist/main.cjs",
-  "packageManager": "pnpm@12.10.1",
+  "packageManager": "pnpm@12.21.0",
   "scripts": {
     "build": "node scripts/build.mjs",
     "dev": "node scripts/build.mjs && electron . --dev",

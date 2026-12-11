@@ -1,5 +1,5 @@
-// The application menu: the standard edit, view and window menus, plus Switch
-// server, Check for updates and Get beta updates.
+// The application menu: edit, view, window menus, Windows auto-start toggle,
+// Switch server, Check for updates and Help links.
 
 import { app, Menu, shell } from "electron";
 import { isDev } from "./env";
@@ -8,6 +8,8 @@ import type { UpdateState } from "./updater";
 
 export type MenuActions = {
   switchServer: () => void;
+  autoStart: () => boolean;
+  setAutoStart: (enabled: boolean) => void;
   checkForUpdates: () => void;
   restartToUpdate: () => void;
   updateState: () => UpdateState;
@@ -33,6 +35,7 @@ function updateItem(a: MenuActions): Electron.MenuItemConstructorOptions {
 
 export function buildMenu(a: MenuActions) {
   const mac = process.platform === "darwin";
+  const win = process.platform === "win32";
   const updates: Electron.MenuItemConstructorOptions[] = [
     updateItem(a),
     {
@@ -43,6 +46,14 @@ export function buildMenu(a: MenuActions) {
     },
   ];
   const switchServer: Electron.MenuItemConstructorOptions = { label: "Switch server…", accelerator: "CmdOrCtrl+Shift+O", click: a.switchServer };
+  const autoStartItem: Electron.MenuItemConstructorOptions | null = win
+    ? {
+        label: "Start with Windows",
+        type: "checkbox",
+        checked: a.autoStart(),
+        click: (item) => a.setAutoStart(item.checked),
+      }
+    : null;
 
   const template: Electron.MenuItemConstructorOptions[] = [
     ...(mac
@@ -68,7 +79,14 @@ export function buildMenu(a: MenuActions) {
       : []),
     {
       label: "File",
-      submenu: mac ? [{ role: "close" }] : [switchServer, { type: "separator" }, { role: "quit" }],
+      submenu: mac
+        ? [{ role: "close" }]
+        : [
+            switchServer,
+            ...(autoStartItem ? [autoStartItem] : []),
+            { type: "separator" },
+            { role: "quit", label: "Quit PerfNext Desk" },
+          ],
     },
     { role: "editMenu" },
     {
@@ -88,9 +106,9 @@ export function buildMenu(a: MenuActions) {
     {
       role: "help",
       submenu: [
-        { label: "Documentation", click: () => void shell.openExternal("https://docs.opendesk.sh") },
-        { label: "Report an issue", click: () => void shell.openExternal("https://github.com/useopendesk/opendesk/issues") },
-        ...(mac ? [] : ([{ type: "separator" }, ...updates, { role: "about" }] as Electron.MenuItemConstructorOptions[])),
+        { label: "Open PerfNext Desk Web", click: () => void shell.openExternal("https://desk.perfnext.com") },
+        { label: "Visit PerfNext", click: () => void shell.openExternal("https://perfnext.com") },
+        ...(mac ? [] : ([{ type: "separator" }, ...updates, { role: "about", label: "About PerfNext Desk" }] as Electron.MenuItemConstructorOptions[])),
       ],
     },
   ];

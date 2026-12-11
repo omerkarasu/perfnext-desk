@@ -23,7 +23,7 @@ function errorCopy(code: string, host?: string): string {
     case "invalid":
       return "That doesn't look like a web address. Try something like support.example.com.";
     case "insecure":
-      return "opendesk connects over https only. Use an https:// address.";
+      return "PerfNext Desk connects over https only. Use an https:// address.";
     case "timeout":
       return `${h} took too long to answer. Try again in a moment.`;
     case "certificate":
@@ -31,7 +31,7 @@ function errorCopy(code: string, host?: string): string {
     case "redirected":
       return `${h} sends visitors to another address. Use that address instead.`;
     case "not_opendesk":
-      return `${h} doesn't look like an opendesk server. Use the address you open opendesk at in your browser.`;
+      return `${h} doesn't look like a PerfNext Desk server. Use the address you open PerfNext Desk at in your browser.`;
     default:
       return `Couldn't reach ${h}. Check the address and your connection, then try again.`;
   }

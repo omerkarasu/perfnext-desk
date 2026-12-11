@@ -2,6 +2,7 @@
 // window (vibrancy on macOS, mica on Windows 11, opaque on Linux).
 
 import { app, BrowserWindow, clipboard, Menu, nativeTheme, screen, shell, type WebContents } from "electron";
+import { existsSync } from "node:fs";
 import { join } from "node:path";
 import { devArg, isDev, sandboxDir } from "./env";
 import { appPath, externalUrl } from "./origins";
@@ -19,6 +20,26 @@ export type InstanceWindow = {
   /** Send an app path to the page (deep links, notification clicks); queued until the page loads. */
   navigate(path: string): void;
 };
+
+function resolveAsset(filename: string): string {
+  const candidates = [
+    join(app.getAppPath(), "build", filename),
+    join(__dirname, "..", "build", filename),
+  ];
+  for (const p of candidates) {
+    if (existsSync(p)) return p;
+  }
+  return candidates[0];
+}
+
+export function appIconPath(): string {
+  return resolveAsset("icon-win.png");
+}
+
+export function trayIconPath(): string {
+  const tray = resolveAsset("tray-icon.png");
+  return existsSync(tray) ? tray : appIconPath();
+}
 
 function dark() {
   return nativeTheme.shouldUseDarkColors;
@@ -112,14 +133,18 @@ function contextMenu(wc: WebContents, p: Electron.ContextMenuParams) {
   if (items.length) Menu.buildFromTemplate(items).popup();
 }
 
-export function createInstanceWindow(instance: Instance, opts: { onClosed: () => void }): InstanceWindow {
+export function createInstanceWindow(
+  instance: Instance,
+  opts: { startHidden?: boolean; isQuitting: () => boolean; onClosed: () => void },
+): InstanceWindow {
   const saved = restoreBounds(store.bounds(instance.appOrigin));
   const win = new BrowserWindow({
     ...saved,
     minWidth: 900,
     minHeight: 600,
     show: false,
-    title: "opendesk",
+    title: "PerfNext Desk",
+    icon: appIconPath(),
     ...chromeOptions(),
     webPreferences: {
       preload: join(__dirname, "preload.cjs"),
@@ -133,11 +158,11 @@ export function createInstanceWindow(instance: Instance, opts: { onClosed: () =>
       navigateOnDragDrop: false,
       spellcheck: true,
       safeDialogs: true,
-      // An invisible sandbox window still paints every frame for the recorder.
-      backgroundThrottling: !sandboxDir,
+      // Keep background realtime WebSocket & OS notifications active in Windows tray.
+      backgroundThrottling: false,
     },
   });
-  if (saved.maximized) win.maximize();
+  if (saved.maximized && !opts.startHidden) win.maximize();
 
   const wc = win.webContents;
   let loaded = false;
@@ -176,6 +201,16 @@ export function createInstanceWindow(instance: Instance, opts: { onClosed: () =>
   win.on("enter-full-screen", sendFullScreen);
   win.on("leave-full-screen", sendFullScreen);
 
+  if (process.platform === "win32") {
+    win.on("focus", () => win.flashFrame(false));
+    win.on("close", (e) => {
+      if (!opts.isQuitting()) {
+        e.preventDefault();
+        win.hide();
+      }
+    });
+  }
+
   wc.on("did-finish-load", () => {
     if (!wc.getURL().startsWith(instance.appOrigin)) return;
     loaded = true;
@@ -194,7 +229,9 @@ export function createInstanceWindow(instance: Instance, opts: { onClosed: () =>
     retry = setTimeout(() => !win.isDestroyed() && void win.loadURL(`${instance.appOrigin}/`), 8000);
   });
 
-  win.once("ready-to-show", () => present(win));
+  win.once("ready-to-show", () => {
+    if (!opts.startHidden) present(win);
+  });
 
   let saveTimer: NodeJS.Timeout | null = null;
   const saveBounds = () => {

@@ -61,7 +61,7 @@ func NewOpenRouter(base, key, model, appURL string) *TypeSafe {
 	c := NewTypeSafe(base, key, model)
 	c.path = "/alpha/decisions"
 	c.extra = map[string]any{"provider": map[string]any{"data_collection": "deny"}}
-	c.headers = map[string]string{"HTTP-Referer": appURL, "X-Title": "opendesk"}
+	c.headers = map[string]string{"HTTP-Referer": appURL, "X-Title": "PerfNext Desk"}
 	return c
 }
 

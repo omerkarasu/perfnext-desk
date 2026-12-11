@@ -40,7 +40,7 @@ func newWebAuthn(cfg *config.Config) *webauthn.WebAuthn {
 	timeout := webauthn.TimeoutConfig{Enforce: true, Timeout: auth.PasskeyTTL, TimeoutUVD: auth.PasskeyTTL}
 	w, err := webauthn.New(&webauthn.Config{
 		RPID:                  u.Hostname(),
-		RPDisplayName:         "opendesk",
+		RPDisplayName:         "PerfNext Desk",
 		RPOrigins:             []string{u.Scheme + "://" + u.Host},
 		AttestationPreference: protocol.PreferNoAttestation,
 		AuthenticatorSelection: protocol.AuthenticatorSelection{

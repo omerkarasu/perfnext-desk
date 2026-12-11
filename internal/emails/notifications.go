@@ -394,9 +394,9 @@ func list(s Site, b Batch) mailer.Email {
 
 	e.Preheader = clip(strings.Join(titles, ", "), 140)
 	if b.More > 0 {
-		e.More = fmt.Sprintf("And %d more in opendesk.", b.More)
+		e.More = fmt.Sprintf("And %d more in PerfNext Desk.", b.More)
 	}
-	e.Button = &mailer.Button{Label: "Open opendesk", URL: s.App("/", "ws", b.WorkspaceID.String())}
+	e.Button = &mailer.Button{Label: "Open PerfNext Desk", URL: s.App("/", "ws", b.WorkspaceID.String())}
 	return e
 }
 
@@ -501,7 +501,7 @@ func describe(n Note) copyOf {
 	case "scheduled_reply_failed":
 		return copyOf{title: "Your scheduled reply was not sent", subject: "Your scheduled reply was not sent on", heading: "Your scheduled reply was not sent",
 			intro: []string{scheduledReplyReason(str(n.Data, "reason")), "It is back in your reply box as a draft, with its words and files."},
-			meta:  "Kept as your draft", cta: "Open opendesk", subjectTail: true}
+			meta:  "Kept as your draft", cta: "Open PerfNext Desk", subjectTail: true}
 	case "ai_handoff":
 		if str(n.Data, "via") == "contact" {
 			who := or(contact, "A customer")
@@ -578,7 +578,7 @@ func describe(n Note) copyOf {
 			intro: []string{"The support channel connection" + provider + " has remained unhealthy for at least 15 minutes. Test the connection and check its provider setup."},
 			cta:   "Open support channels", subjectTail: true}
 	}
-	return copyOf{title: "New notification", heading: "You have a new notification", cta: "Open opendesk", subjectTail: true}
+	return copyOf{title: "New notification", heading: "You have a new notification", cta: "Open PerfNext Desk", subjectTail: true}
 }
 
 // TypeLabels name the notification types in plain words (also the settings page's labels).
@@ -817,12 +817,12 @@ func importCopy(d map[string]any) copyOf {
 	case "needs_credentials":
 		return copyOf{title: "Your " + src + " import needs new credentials", heading: "Your " + src + " import needs new credentials",
 			intro: []string{or(reason, src+" refused the credentials. Enter new ones to go on where it stopped."),
-				"Everything that came over so far stays in opendesk."},
+				"Everything that came over so far stays in PerfNext Desk."},
 			facts: facts, cta: "Enter new credentials", subjectTail: true}
 	}
 	return copyOf{title: "Your " + src + " import stopped", heading: "Your " + src + " import stopped",
 		intro: []string{or(reason, "Something went wrong. Resume the import to try again."),
-			"Everything that came over so far stays in opendesk, and resuming goes on where it stopped."},
+			"Everything that came over so far stays in PerfNext Desk, and resuming goes on where it stopped."},
 		facts: facts, cta: "Open import", subjectTail: true}
 }
 

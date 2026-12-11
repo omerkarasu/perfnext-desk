@@ -19,7 +19,7 @@ const (
 	// maxAllowed bounds a destination's list of chosen people.
 	maxAllowed = 100
 	// noAccess is what a person without access is told in the thread.
-	noAccess = "You can't use opendesk from this channel. Ask an admin for access."
+	noAccess = "You can't use PerfNext Desk from this channel. Ask an admin for access."
 )
 
 // AccessInput is who may act from a destination's threads, in its create or update body.

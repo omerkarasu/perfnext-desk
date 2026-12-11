@@ -55,7 +55,7 @@ func (e *imapError) Error() string { return e.msg }
 
 // errIMAPOff is what a mailbox that receives over IMAP reports while that is off for
 // its workspace (MAILBOX_IMAP, or Collab for generic IMAP).
-var errIMAPOff = &imapError{msg: "Receiving over IMAP is off on this instance. Forward the address to opendesk instead."}
+var errIMAPOff = &imapError{msg: "Receiving over IMAP is off on this instance. Forward the address to PerfNext Desk instead."}
 
 // dialIMAP connects with TLS (implicit or STARTTLS, verified, TLS 1.2+) and logs in
 // with the mailbox password or an OAuth token. It dials nothing while IMAP is off for

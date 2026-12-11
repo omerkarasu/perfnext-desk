@@ -2,6 +2,7 @@
 
 import { app, type BrowserWindow, nativeImage, Notification } from "electron";
 import { sandboxDir } from "./env";
+import { appIconPath } from "./window";
 
 // Shown notifications are kept referenced until clicked or closed, or Windows
 // may collect them before the click arrives.
@@ -9,12 +10,34 @@ const live = new Map<string, Notification>();
 
 export type NotifyInput = { id: string; title: string; body?: string; path?: string };
 
-export function showNotification(n: NotifyInput, onClick: (path: string | undefined) => void) {
+let notifIconCache: Electron.NativeImage | undefined;
+function getNotifIcon(): Electron.NativeImage | undefined {
+  if (notifIconCache) return notifIconCache;
+  if (typeof nativeImage?.createFromPath !== "function") return undefined;
+  try {
+    const img = nativeImage.createFromPath(appIconPath());
+    if (!img.isEmpty()) notifIconCache = img;
+  } catch {
+    // Ignore in unit tests
+  }
+  return notifIconCache;
+}
+
+export function showNotification(
+  n: NotifyInput,
+  onClick: (path: string | undefined) => void,
+  win?: BrowserWindow | null,
+) {
   if (sandboxDir) return console.log(`notification: ${n.title}${n.body ? `: ${n.body}` : ""}`);
   if (!Notification.isSupported()) return;
   live.get(n.id)?.close();
-  // Silent: the app plays its own sounds, each on a switch the person controls.
-  const note = new Notification({ title: n.title, body: n.body ?? "", silent: true });
+  const note = new Notification({
+    title: n.title,
+    body: n.body ?? "",
+    icon: getNotifIcon(),
+    // Windows toast sound ensures alerts are noticed even when running in tray.
+    silent: process.platform !== "win32",
+  });
   const forget = () => live.delete(n.id);
   note.on("click", () => {
     forget();
@@ -29,6 +52,9 @@ export function showNotification(n: NotifyInput, onClick: (path: string | undefi
     live.delete(first);
   }
   note.show();
+  if (process.platform === "win32" && win && !win.isDestroyed() && win.isVisible() && !win.isFocused()) {
+    win.flashFrame(true);
+  }
 }
 
 let overlay: Electron.NativeImage | null = null;
@@ -46,11 +72,11 @@ function overlayDot(): Electron.NativeImage {
       const a = Math.max(0, Math.min(1, r - d + 0.5));
       const ring = Math.max(0, Math.min(1, r - 3 - d + 0.5));
       const i = (y * size + x) * 4;
-      // BGRA: a white rim around the brand red, so it reads on any taskbar.
-      const red = ring;
-      buf[i] = Math.round(255 * (1 - red) + 0x31 * red);
-      buf[i + 1] = Math.round(255 * (1 - red) + 0x31 * red);
-      buf[i + 2] = Math.round(255 * (1 - red) + 0xe0 * red);
+      // BGRA: a white rim around PerfNext violet (#5438F4), crisp on any taskbar.
+      const accent = ring;
+      buf[i] = Math.round(255 * (1 - accent) + 0xf4 * accent);
+      buf[i + 1] = Math.round(255 * (1 - accent) + 0x38 * accent);
+      buf[i + 2] = Math.round(255 * (1 - accent) + 0x54 * accent);
       buf[i + 3] = Math.round(255 * a);
     }
   }
@@ -59,10 +85,16 @@ function overlayDot(): Electron.NativeImage {
 }
 
 let lastCount = -1;
+let badgeListener: ((count: number) => void) | null = null;
+
+export function setOnBadgeChange(cb: ((count: number) => void) | null) {
+  badgeListener = cb;
+}
 
 export function setBadge(count: number, win: BrowserWindow | null) {
   if (sandboxDir || count === lastCount) return;
   lastCount = count;
+  badgeListener?.(count);
   if (process.platform === "win32") {
     win?.setOverlayIcon(count > 0 ? overlayDot() : null, count > 0 ? `${count} unread` : "");
     return;

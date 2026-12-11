@@ -711,7 +711,7 @@ function isFieldValue(v: unknown) {
 
 /** A mistake in the host page's own call, for its developer. */
 function warn(text: string) {
-  if (typeof console !== "undefined") console.warn(`opendesk: ${text}`);
+  if (typeof console !== "undefined") console.warn(`PerfNext Desk: ${text}`);
 }
 
 function upsert(list: UiMessage[], m: Message): UiMessage[] {

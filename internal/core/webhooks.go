@@ -605,7 +605,7 @@ func (s *svc) registerWebhooks(api huma.API) {
 				if !hook.Verified {
 					return errWebhookUnverified()
 				}
-				data, _ := json.Marshal(map[string]any{"webhook_id": id, "message": "This is a test event from opendesk."})
+				data, _ := json.Marshal(map[string]any{"webhook_id": id, "message": "This is a test event from PerfNext Desk."})
 				pl := webhookPayload{ID: ids.New(), Seq: 0, WorkspaceID: p.WorkspaceID, Type: webhookTestEvent,
 					Visibility: events.VisibilityAgents, Data: data, OccurredAt: time.Now().UTC()}
 				did, err := s.createDelivery(ctx, tx, p.WorkspaceID, id, pl, nil)
@@ -698,7 +698,7 @@ func (s *svc) challengeWebhook(ctx context.Context, wid, id uuid.UUID) (CoreWebh
 			return CoreWebhook{}, err
 		}
 		data, _ := json.Marshal(map[string]any{"webhook_id": id, "challenge": code,
-			"message": "opendesk is checking that this address wants this workspace's webhooks. Answer 2xx with the challenge as the body, or enter it in opendesk."})
+			"message": "PerfNext Desk is checking that this address wants this workspace's webhooks. Answer 2xx with the challenge as the body, or enter it in PerfNext Desk."})
 		eventID := ids.New()
 		body, _ := json.Marshal(webhookPayload{ID: eventID, WorkspaceID: wid, Type: webhookVerifyEvent,
 			Visibility: events.VisibilityAgents, Data: data, OccurredAt: time.Now().UTC()})

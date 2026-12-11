@@ -4,14 +4,17 @@
 
 import { app } from "electron";
 
-export const APP_ID = "sh.opendesk.desktop";
-export const PROTOCOL = "opendesk";
-export const CLOUD_ORIGIN = "https://app.opendesk.sh";
-/** Addresses people type for Cloud. */
-export const CLOUD_HOSTS = new Set(["opendesk.sh", "www.opendesk.sh", "app.opendesk.sh"]);
+export const APP_ID = "com.perfnext.desk";
+export const PROTOCOL = "perfnext-desk";
+export const LEGACY_PROTOCOL = "opendesk";
+export const DEFAULT_INSTANCE_ORIGIN = "https://desk.perfnext.com";
+export const CLOUD_ORIGIN = "https://desk.perfnext.com";
+/** Addresses people type for PerfNext Desk. */
+export const CLOUD_HOSTS = new Set(["desk.perfnext.com", "perfnext.com", "www.perfnext.com"]);
 export const UPDATE_INTERVAL_MS = 6 * 60 * 60 * 1000;
+export const UPDATE_URL = process.env.PERFNEXT_UPDATE_URL || "";
 /** Each desktop release's notes, by version. */
-export const RELEASE_NOTES_URL = (version: string) => `https://github.com/useopendesk/opendesk/releases/tag/desktop-v${encodeURIComponent(version)}`;
+export const RELEASE_NOTES_URL = (_version: string) => "https://desk.perfnext.com";
 export const OAUTH_TIMEOUT_MS = 10 * 60 * 1000;
 
 export const isDev = !app.isPackaged;
@@ -26,14 +29,11 @@ export function devArg(name: string): string | undefined {
 
 /**
  * `OPENDESK_DESKTOP_SANDBOX=<dir>` (development builds): a throwaway run for automated testing.
- * Its settings live in <dir>, it registers no opendesk:// handler, shows no OS notification or
- * badge, takes no Dock icon or focus, and its windows are invisible to the person at the machine
- * (fully transparent, click-through) while still painting for the recorder.
  */
 export const sandboxDir = isDev ? process.env.OPENDESK_DESKTOP_SANDBOX || undefined : undefined;
 
-/** `OPENDESK_DESKTOP_URL`: open this instance directly, skipping the server picker (development builds). */
+/** `PERFNEXT_DESK_URL` / `OPENDESK_DESKTOP_URL`: open this instance directly, skipping the server picker (development builds). */
 export function devInstanceUrl(): string | undefined {
   if (!isDev) return undefined;
-  return process.env.OPENDESK_DESKTOP_URL || devArg("url");
+  return process.env.PERFNEXT_DESK_URL || process.env.OPENDESK_DESKTOP_URL || devArg("url");
 }

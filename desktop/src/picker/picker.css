@@ -108,11 +108,10 @@ html.opaque body {
 
 .mark {
   display: block;
-  width: 26px;
-  height: 26px;
-  background: var(--fg);
-  -webkit-mask: url(mark.svg) center / contain no-repeat;
-  mask: url(mark.svg) center / contain no-repeat;
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  background: url(mark.svg) center / contain no-repeat;
 }
 
 h1 {

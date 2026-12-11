@@ -141,7 +141,7 @@ type application struct {
 
 var commands = []map[string]any{
 	{"name": "ask", "description": "Ask Ollie about the ticket", "options": []map[string]any{{"name": "text", "description": "What would you like to know?", "type": 3, "required": true}}},
-	{"name": "link", "description": "Link your Discord account to opendesk", "options": []map[string]any{{"name": "text", "description": "The one-time link code", "type": 3, "required": true}}},
+	{"name": "link", "description": "Link your Discord account to PerfNext Desk", "options": []map[string]any{{"name": "text", "description": "The one-time link code", "type": 3, "required": true}}},
 	{"name": "reply", "description": "Reply to the customer", "options": []map[string]any{{"name": "text", "description": "Reply text", "type": 3}, {"name": "file", "description": "File to attach", "type": 11}}},
 	{"name": "note", "description": "Add an internal note", "options": []map[string]any{{"name": "text", "description": "Note text", "type": 3}, {"name": "file", "description": "File to attach", "type": 11}}},
 	{"name": "assign", "description": "Assign the ticket to yourself"},
@@ -217,7 +217,7 @@ func (a Adapter) Health(ctx context.Context, c *http.Client, cr map[string]strin
 		return channel.Health{}, err
 	}
 	if len(missing) > 0 {
-		return channel.Health{Status: "action_required", Detail: "Some opendesk commands are missing. Test the connection to register them."}, nil
+		return channel.Health{Status: "action_required", Detail: "Some PerfNext Desk commands are missing. Test the connection to register them."}, nil
 	}
 	return channel.Health{Status: "healthy", Detail: "Discord's interactions endpoint and commands are configured."}, nil
 }
@@ -419,7 +419,7 @@ func richPayload(message channel.RichMessage) map[string]any {
 	var embeds []any
 	view := ""
 	if message.ViewURL != "" {
-		view = "\nView in opendesk: " + message.ViewURL
+		view = "\nView in PerfNext Desk: " + message.ViewURL
 	}
 	for i, file := range message.Attachments {
 		line := fmt.Sprintf("\n%s · %d bytes: %s", file.Name, file.SizeBytes, file.URL)
@@ -506,7 +506,7 @@ func ticketPayload(t channel.Ticket) map[string]any {
 		"components": []any{
 			map[string]any{"type": 1, "components": []any{
 				map[string]any{"type": 2, "style": 1, "label": "Assign to me", "custom_id": "opendesk:assign_self"},
-				map[string]any{"type": 2, "style": 5, "label": "Open in opendesk", "url": t.URL},
+				map[string]any{"type": 2, "style": 5, "label": "Open in PerfNext Desk", "url": t.URL},
 			}},
 			map[string]any{"type": 1, "components": []any{discordSelect("Status", "opendesk:status", []string{"open", "pending", "on_hold", "solved", "closed"})}},
 			map[string]any{"type": 1, "components": []any{discordSelect("Priority", "opendesk:priority", []string{"low", "normal", "high", "urgent"})}},

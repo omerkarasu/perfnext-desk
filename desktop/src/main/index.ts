@@ -1,47 +1,110 @@
-// opendesk desktop: an Electron shell around the instance's own web app
-// (contracts/native.md, "Desktop shell").
+// PerfNext Desk desktop: Electron shell around https://desk.perfnext.com with native
+// Windows notifications, System Tray background persistence, and Windows login auto-start.
 
-import { app, BrowserWindow, ipcMain, session } from "electron";
+import { app, BrowserWindow, ipcMain, Menu, session, Tray } from "electron";
 import { join, resolve } from "node:path";
-import { APP_ID, devArg, devInstanceUrl, isDev, PROTOCOL, sandboxDir } from "./env";
+import { APP_ID, DEFAULT_INSTANCE_ORIGIN, devArg, devInstanceUrl, isDev, LEGACY_PROTOCOL, PROTOCOL, sandboxDir } from "./env";
 import { buildMenu } from "./menu";
 import { cancelOAuth, finishOAuth, startOAuth } from "./oauth";
 import { appPath, externalUrl, normalizeAddress, resolveInstance } from "./origins";
 import { pickerWindow, registerPickerIpc, showPicker } from "./picker";
-import { clearNotifications, setBadge, showNotification } from "./notify";
+import { clearNotifications, setBadge, setOnBadgeChange, showNotification } from "./notify";
 import { type Instance, store } from "./store";
 import { setupDevCapture } from "./devcapture";
 import { checkInBackground, checkNow, restartToUpdate, setUpdateChannel, startUpdater, updateChannel, type UpdateState, updateState } from "./updater";
-import { applyTheme, createInstanceWindow, type InstanceWindow, openOutside, reveal } from "./window";
+import { applyTheme, appIconPath, createInstanceWindow, type InstanceWindow, openOutside, reveal, trayIconPath } from "./window";
 
-app.setName("opendesk");
+app.setName("PerfNext Desk");
 if (process.platform === "win32") app.setAppUserModelId(APP_ID);
-if (isDev) app.setPath("userData", sandboxDir ?? join(app.getPath("appData"), "opendesk-dev"));
+if (isDev) app.setPath("userData", sandboxDir ?? join(app.getPath("appData"), "perfnext-desk-dev"));
 if (sandboxDir) app.dock?.hide();
 
-// One running copy: a second launch (or an opendesk:// link on Windows and
-// Linux) hands its arguments to this one.
+// One running copy: a second launch (or deep link) hands its arguments to this one.
 if (!app.requestSingleInstanceLock()) {
   app.quit();
   process.exit(0);
 }
 
-if (sandboxDir) {
-  // A recording never takes opendesk:// links from the copy people use.
-} else if (isDev && process.platform !== "darwin") {
-  app.setAsDefaultProtocolClient(PROTOCOL, process.execPath, [resolve(process.argv[1] ?? ".")]);
-} else {
-  app.setAsDefaultProtocolClient(PROTOCOL);
+if (!sandboxDir) {
+  if (isDev && process.platform !== "darwin") {
+    app.setAsDefaultProtocolClient(PROTOCOL, process.execPath, [resolve(process.argv[1] ?? ".")]);
+  } else {
+    app.setAsDefaultProtocolClient(PROTOCOL);
+    app.setAsDefaultProtocolClient(LEGACY_PROTOCOL);
+  }
 }
 
 let current: InstanceWindow | null = null;
+let tray: Tray | null = null;
 let pendingLinks: string[] = [];
 let quitting = false;
+let unreadCount = 0;
+
+function hasProtocolPrefix(raw: string): string | null {
+  const low = raw.toLowerCase();
+  if (low.startsWith(`${PROTOCOL}://`)) return `${PROTOCOL}://`;
+  if (low.startsWith(`${LEGACY_PROTOCOL}://`)) return `${LEGACY_PROTOCOL}://`;
+  return null;
+}
+
+function syncAutoStart(enabled: boolean) {
+  store.setAutoStart(enabled);
+  if (sandboxDir || !app.isPackaged) return;
+  if (process.platform === "win32" || process.platform === "darwin") {
+    app.setLoginItemSettings({
+      openAtLogin: enabled,
+      ...(process.platform === "win32" ? { path: process.execPath, args: ["--hidden"] } : { openAsHidden: true }),
+    });
+  }
+}
+
+function refreshTray() {
+  if (!tray || tray.isDestroyed()) return;
+  tray.setToolTip(unreadCount > 0 ? `PerfNext Desk (${unreadCount} unread)` : "PerfNext Desk");
+  tray.setContextMenu(
+    Menu.buildFromTemplate([
+      { label: "Open PerfNext Desk", click: () => revealOrStart() },
+      {
+        label: "Start with Windows",
+        type: "checkbox",
+        checked: store.autoStart(),
+        click: (item) => {
+          syncAutoStart(item.checked);
+          refreshTray();
+          rebuildMenu();
+        },
+      },
+      { label: "Switch server…", click: () => switchServer() },
+      { type: "separator" },
+      {
+        label: "Quit PerfNext Desk",
+        click: () => {
+          quitting = true;
+          app.quit();
+        },
+      },
+    ]),
+  );
+}
+
+function createTray() {
+  if (sandboxDir || process.platform !== "win32" || tray) return;
+  tray = new Tray(trayIconPath());
+  tray.on("click", () => revealOrStart());
+  tray.on("double-click", () => revealOrStart());
+  refreshTray();
+}
+
+function revealOrStart() {
+  if (current && !current.win.isDestroyed()) return reveal(current.win);
+  if (pickerWindow()) return reveal(pickerWindow());
+  void start(false);
+}
 
 // ─── Deep links ──────────────────────────────────────────────────────────────
 
 function handleLink(raw: string) {
-  if (typeof raw !== "string" || raw.length > 4096 || !raw.toLowerCase().startsWith(`${PROTOCOL}://`)) return;
+  if (typeof raw !== "string" || raw.length > 4096 || !hasProtocolPrefix(raw)) return;
   if (!app.isReady()) {
     pendingLinks.push(raw);
     return;
@@ -52,7 +115,6 @@ function handleLink(raw: string) {
   } catch {
     return;
   }
-  // opendesk://auth/callback?code=…  and  opendesk://open?path=/tickets/…
   const target = `${u.hostname}${u.pathname}`.replace(/\/+$/, "");
   if (target === "auth/callback") {
     finishOAuth(u);
@@ -74,9 +136,9 @@ app.on("open-url", (e, url) => {
 });
 
 app.on("second-instance", (_e, argv) => {
-  const link = argv.find((a) => a.toLowerCase().startsWith(`${PROTOCOL}://`));
+  const link = argv.find((a) => !!hasProtocolPrefix(a));
   if (link) handleLink(link);
-  else reveal(current?.win ?? pickerWindow());
+  else revealOrStart();
 });
 
 // ─── IPC from the instance page ──────────────────────────────────────────────
@@ -110,10 +172,14 @@ function registerIpc() {
     if (!id || !title) return;
     const body = typeof o.body === "string" ? o.body.slice(0, 1000) : undefined;
     const path = o.path === undefined ? undefined : appPath(o.path, c.instance.appOrigin) ?? undefined;
-    showNotification({ id, title, body, path }, (p) => {
-      reveal(c.win);
-      if (p && current === c) c.navigate(p);
-    });
+    showNotification(
+      { id, title, body, path },
+      (p) => {
+        reveal(c.win);
+        if (p && current === c) c.navigate(p);
+      },
+      c.win,
+    );
   });
 
   ipcMain.on("od:badge", (e, count: unknown) => {
@@ -140,8 +206,6 @@ function registerIpc() {
     if (fromInstance(e)) switchServer();
   });
 
-  // Updates: the state and channel are read synchronously by the preload; the
-  // page can ask for a check, a restart into a downloaded update, or a channel.
   ipcMain.on("od:update-info", (e) => {
     e.returnValue = fromInstance(e) ? { state: updateState(), channel: updateChannel() } : { state: { status: "idle" }, channel: "stable" };
   });
@@ -172,7 +236,7 @@ function registerIpc() {
 
 function hardenSession() {
   const ses = session.defaultSession;
-  ses.setUserAgent(`${ses.getUserAgent()} opendesk-desktop/${app.getVersion()}`);
+  ses.setUserAgent(`${ses.getUserAgent()} PerfNextDesk/${app.getVersion()} opendesk-desktop/${app.getVersion()}`);
 
   // Notifications and the clipboard, for the instance only. Nothing else.
   const allowed = new Set(["notifications", "clipboard-read", "clipboard-sanitized-write"]);
@@ -200,6 +264,12 @@ app.on("web-contents-created", (_e, wc) => {
 function rebuildMenu() {
   buildMenu({
     switchServer,
+    autoStart: () => store.autoStart(),
+    setAutoStart: (enabled) => {
+      syncAutoStart(enabled);
+      refreshTray();
+      rebuildMenu();
+    },
     checkForUpdates: () => void checkNow(current?.win ?? null),
     restartToUpdate,
     updateState,
@@ -214,18 +284,16 @@ function rebuildMenu() {
   });
 }
 
-/** Update state and channel go to the page (its update banner) and the menu. */
 function onUpdateState(state: UpdateState, statusChanged: boolean) {
   const c = current;
   if (c && !c.win.isDestroyed()) c.win.webContents.send("od:update", { state, channel: updateChannel() });
-  // Progress ticks only change the page; the menu follows the status.
   if (statusChanged || state.status !== "downloading") rebuildMenu();
 }
 
-function open(instance: Instance) {
+function open(instance: Instance, opts: { startHidden?: boolean } = {}) {
   if (current && !current.win.isDestroyed()) {
     if (current.instance.appOrigin === instance.appOrigin) {
-      reveal(current.win);
+      if (!opts.startHidden) reveal(current.win);
       return;
     }
     const old = current;
@@ -236,13 +304,14 @@ function open(instance: Instance) {
     old.win.destroy();
   }
   const opened: InstanceWindow = createInstanceWindow(instance, {
+    startHidden: opts.startHidden,
+    isQuitting: () => quitting,
     onClosed: () => {
       if (current === opened) current = null;
     },
   });
   current = opened;
   if (isDev) {
-    // The CGWindowID on macOS, for `screencapture -l<id>` while developing.
     opened.win.once("ready-to-show", () => console.log(`window id: ${opened.win.getMediaSourceId()}`));
     setupDevCapture(opened, () => app.quit());
   }
@@ -258,54 +327,67 @@ function switchServer() {
   });
 }
 
-async function start() {
+async function resolveDefaultInstance(): Promise<Instance> {
+  const r = await resolveInstance(DEFAULT_INSTANCE_ORIGIN, { lenient: true });
+  if ("instance" in r) return r.instance;
+  return { appOrigin: DEFAULT_INSTANCE_ORIGIN, apiOrigin: DEFAULT_INSTANCE_ORIGIN };
+}
+
+async function start(startHidden = false) {
   const dev = devInstanceUrl();
   if (dev) {
     const n = normalizeAddress(dev);
     if ("error" in n) {
-      console.error(`OPENDESK_DESKTOP_URL: ${n.error}`);
+      console.error(`PERFNEXT_DESK_URL: ${n.error}`);
     } else {
-      // A Vite dev server answers any path with the app, so a missing config.json is fine here.
       const r = await resolveInstance(n.origin, { lenient: true });
-      if ("instance" in r) return open(r.instance);
-      console.error(`OPENDESK_DESKTOP_URL: ${r.error}`);
+      if ("instance" in r) return open(r.instance, { startHidden });
+      console.error(`PERFNEXT_DESK_URL: ${r.error}`);
     }
   }
+  if (devArg("picker") === "1") {
+    showPicker({
+      onChosen: (i) => {
+        store.setInstance(i);
+        open(i, { startHidden });
+      },
+      onCancelled: () => {
+        if (!current && process.platform !== "darwin" && process.platform !== "win32") app.quit();
+      },
+    });
+    return;
+  }
   const saved = store.instance();
-  if (saved && devArg("picker") !== "1") return open(saved);
-  showPicker({
-    onChosen: (i) => {
-      store.setInstance(i);
-      open(i);
-    },
-    onCancelled: () => {
-      if (!current && process.platform !== "darwin") app.quit();
-    },
-  });
+  if (saved) return open(saved, { startHidden });
+
+  const def = await resolveDefaultInstance();
+  store.setInstance(def);
+  open(def, { startHidden });
 }
 
 app.whenReady().then(async () => {
+  const startHidden = process.argv.includes("--hidden") && !sandboxDir;
   applyTheme(store.theme(), null);
+  syncAutoStart(store.autoStart());
+  setOnBadgeChange((count) => {
+    unreadCount = count;
+    refreshTray();
+  });
   hardenSession();
   registerIpc();
+  createTray();
   rebuildMenu();
   startUpdater(onUpdateState);
-  await start();
+  await start(startHidden);
   const links = pendingLinks;
   pendingLinks = [];
   links.forEach(handleLink);
-  // Windows and Linux pass the link that launched the app on the command line.
-  const argLink = process.argv.find((a) => a.toLowerCase().startsWith(`${PROTOCOL}://`));
+  const argLink = process.argv.find((a) => !!hasProtocolPrefix(a));
   if (argLink) handleLink(argLink);
+  void appIconPath();
 });
 
-app.on("activate", () => {
-  if (current && !current.win.isDestroyed()) return reveal(current.win);
-  if (pickerWindow()) return reveal(pickerWindow());
-  const saved = store.instance();
-  if (saved) open(saved);
-  else void start();
-});
+app.on("activate", () => revealOrStart());
 
 app.on("before-quit", () => {
   quitting = true;
@@ -313,5 +395,5 @@ app.on("before-quit", () => {
 });
 
 app.on("window-all-closed", () => {
-  if (process.platform !== "darwin" || quitting) app.quit();
+  if ((process.platform !== "darwin" && process.platform !== "win32") || quitting) app.quit();
 });

@@ -27,7 +27,7 @@ export function httpAllowed(u: URL): boolean {
   return isDev && u.protocol === "http:" && isLocalHost(u.hostname);
 }
 
-/** Normalizes a typed address to an origin. `opendesk.sh` means Cloud. */
+/** Normalizes a typed address to an origin. `perfnext.com` / `desk.perfnext.com` means PerfNext Desk. */
 export function normalizeAddress(input: unknown): { origin: string } | { error: AddressError } {
   if (typeof input !== "string") return { error: "invalid" };
   let s = input.trim();

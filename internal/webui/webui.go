@@ -45,7 +45,7 @@ func Handler(rc RuntimeConfig, csp string) http.Handler {
 	configJS := []byte("window.__OPENDESK__=" + string(cfg) + ";")
 	index, err := fs.ReadFile(sub, "index.html")
 	if err != nil {
-		index = []byte(`<!doctype html><meta charset="utf-8"><title>opendesk</title><p>The web app is not built into this binary. Run <code>make web-embed</code>.</p>`)
+		index = []byte(`<!doctype html><meta charset="utf-8"><title>PerfNext Desk</title><p>The web app is not built into this binary. Run <code>make web-embed</code>.</p>`)
 	}
 
 	return http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {

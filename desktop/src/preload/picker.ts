@@ -7,7 +7,7 @@ const info = ipcRenderer.sendSync("picker:info") as { platform: string; cloudOri
 contextBridge.exposeInMainWorld(
   "picker",
   Object.freeze({
-    info: info ?? { platform: "linux", cloudOrigin: "https://app.opendesk.sh", current: null, canCancel: false },
+    info: info ?? { platform: "linux", cloudOrigin: "https://desk.perfnext.com", current: null, canCancel: false },
     choose: (address: string) => ipcRenderer.invoke("picker:choose", String(address ?? "").slice(0, 2048)),
     cancel: () => ipcRenderer.send("picker:cancel"),
   }),

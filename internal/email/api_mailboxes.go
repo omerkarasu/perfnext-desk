@@ -72,7 +72,7 @@ type mailboxConfigPatch struct {
 	// Tidy-up at the provider, for a mailbox that reads its inbox through Google or Microsoft.
 	ProviderMarkRead       *bool `json:"provider_mark_read,omitempty" doc:"Mark emails read in Gmail or Outlook once they become ticket messages"`
 	ProviderArchiveOnSolve *bool `json:"provider_archive_on_solve,omitempty" doc:"Archive a ticket's emails in Gmail or Outlook when it is solved or closed"`
-	ProviderLabel          *bool `json:"provider_label,omitempty" doc:"Label emails \"opendesk\" in Gmail (an Outlook category) once they become ticket messages"`
+	ProviderLabel          *bool `json:"provider_label,omitempty" doc:"Label emails \"PerfNext Desk\" in Gmail (an Outlook category) once they become ticket messages"`
 }
 
 // turnsTidyOn reports a patch that turns a provider tidy-up option on.
@@ -106,7 +106,7 @@ type updateMailboxInput struct {
 		BrandID        *string                        `json:"brand_id,omitempty" doc:"Move the address to another brand of the workspace"`
 		Aliases        *[]string                      `json:"aliases,omitempty" maxItems:"20" doc:"Replaces the aliases"`
 		IMAPFolders    *[]string                      `json:"imap_folders,omitempty" maxItems:"10" doc:"Replaces the IMAP folders the mailbox takes mail from (a mailbox that reads over IMAP); [] reads INBOX alone"`
-		IMAPSentFolder *string                        `json:"imap_sent_folder,omitempty" maxLength:"255" doc:"The IMAP folder a copy of each email the mailbox sends is kept in (a mailbox that reads over IMAP and sends over SMTP or through opendesk); \"\" keeps none"`
+		IMAPSentFolder *string                        `json:"imap_sent_folder,omitempty" maxLength:"255" doc:"The IMAP folder a copy of each email the mailbox sends is kept in (a mailbox that reads over IMAP and sends over SMTP or through PerfNext Desk); \"\" keeps none"`
 		AliasTeams     *map[string]uuid.UUID          `json:"alias_teams,omitempty" doc:"Replaces them: an alias to the team its new tickets go to. Removing an alias drops its entry"`
 		AliasSettings  *map[string]aliasSettingsInput `json:"alias_settings,omitempty" doc:"Replaces each alias's From name, signature and brand (an alias left out has none of its own); signature_html and send_as left out are kept. Removing an alias drops its entry"`
 		FromNameFormat *string                        `json:"from_name_format,omitempty" maxLength:"200" doc:"\"\" resets to \"{agent} at {mailbox}\""`
@@ -378,7 +378,7 @@ func (s *service) registerMailboxRoutes(api huma.API) {
 					}
 					if folder != m.IMAPSentFolder {
 						if folder != "" && !m.sentCopyPossible() {
-							return httpx.Validation("Only a mailbox that reads its inbox over IMAP and sends over SMTP or through opendesk keeps sent email in a folder.")
+							return httpx.Validation("Only a mailbox that reads its inbox over IMAP and sends over SMTP or through PerfNext Desk keeps sent email in a folder.")
 						}
 						m.IMAPSentFolder = folder
 						changes = append(changes, "imap_sent_folder")

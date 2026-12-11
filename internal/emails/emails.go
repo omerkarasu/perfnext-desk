@@ -219,7 +219,7 @@ func PaymentFailed(s Site, workspace string, workspaceID string) mailer.Mail {
 		Preheader: "Update the payment method to keep Pro. Stripe retries over the next few days.",
 		Eyebrow:   workspace,
 		Heading:   "We could not collect your payment",
-		Intro: []string{"The latest payment for the opendesk Pro subscription of " + workspace + " failed.",
+		Intro: []string{"The latest payment for the PerfNext Desk Pro subscription of " + workspace + " failed.",
 			"Stripe retries over the next few days and the workspace stays on Pro meanwhile. Update the payment method to keep it that way."},
 		Button: &mailer.Button{Label: "Update payment method", URL: s.App("/settings/billing", "ws", workspaceID)},
 		Footer: mailer.Footer{
@@ -268,16 +268,16 @@ func UpdateAvailable(s Site, adminLink string, u Update) mailer.Mail {
 	if u.Major {
 		how = "It is a new major version, so automatic updates leave it to you. Read the release notes, then upgrade on the server with: opendesk-ctl upgrade " + u.Latest + "."
 	}
-	subject := "opendesk " + u.Latest + " is available"
-	intro := []string{"A new opendesk release is out. This instance runs " + u.Current + ".", how}
+	subject := "PerfNext Desk " + u.Latest + " is available"
+	intro := []string{"A new PerfNext Desk release is out. This instance runs " + u.Current + ".", how}
 	facts := []mailer.Fact{{Label: "Running", Value: u.Current}, {Label: "Newest release", Value: u.Latest}}
 	if u.InMajor != "" {
 		first := u.InMajor + " is the newest " + u.Series + " release. Upgrade on the server with: opendesk-ctl upgrade " + u.InMajor + ". It backs up the instance first."
 		if u.Auto {
 			first = u.InMajor + ", the newest " + u.Series + " release, installs at the next automatic update, after a backup."
 		}
-		subject = "opendesk " + u.InMajor + " and " + u.Latest + " are available"
-		intro = []string{"New opendesk releases are out. This instance runs " + u.Current + ".", first,
+		subject = "PerfNext Desk " + u.InMajor + " and " + u.Latest + " are available"
+		intro = []string{"New PerfNext Desk releases are out. This instance runs " + u.Current + ".", first,
 			u.Latest + " is a new major version, so automatic updates leave it to you. Read its release notes, then upgrade on the server with: opendesk-ctl upgrade " + u.Latest + "."}
 		facts = []mailer.Fact{{Label: "Running", Value: u.Current}, {Label: "Newest " + u.Series + " release", Value: u.InMajor}, {Label: "Newest release", Value: u.Latest}}
 	}
@@ -290,7 +290,7 @@ func UpdateAvailable(s Site, adminLink string, u Update) mailer.Mail {
 		Button:    &mailer.Button{Label: "Read the release notes", URL: u.LatestURL},
 		Outro:     []string{"The admin panel shows the version and update status under Health: " + adminLink},
 		Footer: mailer.Footer{
-			Reason:  "You get this email because you are a super admin of this opendesk instance. Set UPDATE_CHECK=false to stop looking for releases.",
+			Reason:  "You get this email because you are a super admin of this PerfNext Desk instance. Set UPDATE_CHECK=false to stop looking for releases.",
 			Contact: s.Contact,
 		},
 	})
@@ -300,7 +300,7 @@ func UpdateAvailable(s Site, adminLink string, u Update) mailer.Mail {
 // the instance still runs the version it ran before. detail is opendesk-ctl's line about it.
 func AutoUpdateFailed(s Site, adminLink, detail string) mailer.Mail {
 	return s.build(mailer.Email{
-		Subject:   "An automatic opendesk update failed",
+		Subject:   "An automatic PerfNext Desk update failed",
 		Preheader: "The instance runs the version it ran before.",
 		Heading:   "An automatic update failed",
 		Intro: []string{"opendesk-ctl tried to install a new release on this instance and it did not finish, so the instance runs the version it ran before.",
@@ -308,7 +308,7 @@ func AutoUpdateFailed(s Site, adminLink, detail string) mailer.Mail {
 			"To see why, run opendesk-ctl auto-update status and opendesk-ctl logs opendesk on the server."},
 		Button: &mailer.Button{Label: "Open the admin panel", URL: adminLink},
 		Footer: mailer.Footer{
-			Reason:  "You get this email because you are a super admin of this opendesk instance.",
+			Reason:  "You get this email because you are a super admin of this PerfNext Desk instance.",
 			Contact: s.Contact,
 		},
 	})

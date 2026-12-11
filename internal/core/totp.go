@@ -25,7 +25,7 @@ import (
 const (
 	totpPeriod        = 30
 	totpSkew          = 1 // one step either side for clock drift
-	totpIssuer        = "opendesk"
+	totpIssuer        = "PerfNext Desk"
 	recoveryCodeCount = 10
 )
 

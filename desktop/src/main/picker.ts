@@ -1,6 +1,6 @@
-// The server picker: opendesk Cloud or your own server. Shown on first launch
-// and from "Switch server". The picker page has no network access of its own;
-// main checks the address (`<origin>/config.json`) and answers.
+// The server picker: PerfNext Desk (desk.perfnext.com) or another server. Shown
+// from "Switch server". The picker page has no network access of its own; main
+// checks `<origin>/config.json` and answers.
 
 import { app, BrowserWindow, ipcMain } from "electron";
 import { capturePicker } from "./devcapture";
@@ -8,7 +8,7 @@ import { join } from "node:path";
 import { CLOUD_ORIGIN, isDev } from "./env";
 import { normalizeAddress, resolveInstance } from "./origins";
 import type { Instance } from "./store";
-import { present } from "./window";
+import { appIconPath, present } from "./window";
 
 let picker: BrowserWindow | null = null;
 let onChosen: ((i: Instance) => void) | null = null;
@@ -75,7 +75,8 @@ export function showPicker(opts: { current?: Instance; parent?: BrowserWindow | 
     maximizable: false,
     fullscreenable: false,
     show: false,
-    title: "opendesk",
+    title: "PerfNext Desk",
+    icon: appIconPath(),
     ...(mac
       ? { titleBarStyle: "hiddenInset" as const, vibrancy: "under-window" as const, visualEffectState: "followWindow" as const, backgroundColor: "#00000000" }
       : process.platform === "win32"

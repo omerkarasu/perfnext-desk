@@ -44,7 +44,7 @@ const maxPost = 15000
 
 func (Adapter) Describe() channel.Descriptor {
 	return channel.Descriptor{Key: "mattermost", Name: "Mattermost", Description: "Mirror email tickets into Mattermost threads and work them by talking to Ollie.", Fields: []channel.Field{
-		{Name: "server_url", Label: "Server address", Help: "Where your Mattermost is, like https://chat.example.com. It must be reachable from opendesk, and Mattermost must be allowed to call opendesk (System Console, Developer, Allow untrusted internal connections) when opendesk runs on a private address."},
+		{Name: "server_url", Label: "Server address", Help: "Where your Mattermost is, like https://chat.example.com. It must be reachable from PerfNext Desk, and Mattermost must be allowed to call PerfNext Desk (System Console, Developer, Allow untrusted internal connections) when PerfNext Desk runs on a private address."},
 		{Name: "bot_token", Label: "Bot access token", Secret: true, Help: "Create a bot account (Integrations, Bot Accounts) and a token for it. Add the bot to the team and to the channels tickets go to."},
 		{Name: "team_id", Label: "Team", Discovered: true},
 		{Name: "webhook_token", Label: "Button token", Secret: true, Generated: true},
@@ -440,7 +440,7 @@ func richText(m channel.RichMessage) string {
 	text := quiet(m.Text)
 	view := ""
 	if m.ViewURL != "" {
-		view = "\n[View in opendesk](" + m.ViewURL + ")"
+		view = "\n[View in PerfNext Desk](" + m.ViewURL + ")"
 	}
 	for i, f := range m.Attachments {
 		name := quiet(strings.NewReplacer("[", "(", "]", ")").Replace(f.Name))

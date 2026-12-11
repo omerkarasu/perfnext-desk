@@ -448,7 +448,7 @@ func richPayload(channelID, thread, id string, message channel.RichMessage) map[
 	text := slackText(message.Text)
 	view := ""
 	if message.ViewURL != "" {
-		view = "\n<" + message.ViewURL + "|View in opendesk>"
+		view = "\n<" + message.ViewURL + "|View in PerfNext Desk>"
 	}
 	blocks := []any{}
 	for i, file := range message.Attachments {
@@ -549,7 +549,7 @@ func ticketPayload(channelID, root string, t channel.Ticket) map[string]any {
 				map[string]any{"type": "button", "text": map[string]string{"type": "plain_text", "text": "Assign to me"}, "action_id": "opendesk:assign_self"},
 				selectElement("Status", "opendesk:status", []string{"open", "pending", "on_hold", "solved", "closed"}),
 				selectElement("Priority", "opendesk:priority", []string{"low", "normal", "high", "urgent"}),
-				map[string]any{"type": "button", "text": map[string]string{"type": "plain_text", "text": "Open in opendesk"}, "url": t.URL, "action_id": "opendesk:open"},
+				map[string]any{"type": "button", "text": map[string]string{"type": "plain_text", "text": "Open in PerfNext Desk"}, "url": t.URL, "action_id": "opendesk:open"},
 			}},
 		},
 	}

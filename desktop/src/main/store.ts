@@ -1,13 +1,13 @@
 // A small JSON file in userData: the chosen server, window bounds per instance,
-// the last theme and the update channel. Nothing secret lives here; the session stays in the
-// browser cookie jar.
+// the last theme, Windows auto-start preference and the update channel. Nothing secret
+// lives here; the session stays in the browser cookie jar.
 
 import { app } from "electron";
 import { readFileSync, renameSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 export type Instance = {
-  /** The web app origin, e.g. https://app.opendesk.sh. */
+  /** The web app origin, e.g. https://desk.perfnext.com. */
   appOrigin: string;
   /** The API origin from the instance's config.json (often the app origin). */
   apiOrigin: string;
@@ -22,6 +22,7 @@ type Data = {
   bounds?: Record<string, Bounds>;
   theme?: ThemePref;
   updateChannel?: UpdateChannel;
+  autoStart?: boolean;
 };
 
 let data: Data | null = null;
@@ -87,6 +88,16 @@ export const store = {
   setTheme(t: ThemePref) {
     if (load().theme === t) return;
     load().theme = t;
+    save();
+  },
+  /** Launch at Windows login (enabled by default on Windows). */
+  autoStart(): boolean {
+    const v = load().autoStart;
+    return typeof v === "boolean" ? v : process.platform === "win32";
+  },
+  setAutoStart(enabled: boolean) {
+    if (load().autoStart === enabled) return;
+    load().autoStart = enabled;
     save();
   },
   /** Beta when chosen, or by default when this build is itself a prerelease. */

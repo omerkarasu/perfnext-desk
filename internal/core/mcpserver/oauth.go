@@ -105,7 +105,7 @@ func (o *oauth) resourceMetadata(w http.ResponseWriter, r *http.Request) {
 		"authorization_servers":    []string{o.issuer()},
 		"scopes_supported":         oauthgrant.Scopes,
 		"bearer_methods_supported": []string{"header"},
-		"resource_name":            "opendesk",
+		"resource_name":            "PerfNext Desk",
 		"resource_documentation":   "https://docs.opendesk.sh/api/mcp/",
 	})
 }

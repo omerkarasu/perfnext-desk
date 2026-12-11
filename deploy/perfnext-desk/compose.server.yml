@@ -2,10 +2,10 @@ name: perfnext-desk
 
 services:
   opendesk:
-    image: perfnext-desk/app:v0.4.23-perfnext.1
+    image: perfnext-desk/app:v0.4.23-perfnext.5
     build:
       args:
-        VERSION: v0.4.23-perfnext.1
+        VERSION: v0.4.23-perfnext.5
     environment:
       UPDATE_CHECK: "false"
       STORAGE_DRIVER: ${STORAGE_DRIVER:-local}
@@ -19,6 +19,24 @@ services:
       SMTP_PASSWORD: ${SMTP_PASSWORD:?set SMTP_PASSWORD in .env}
       MAILBOX_IMAP: "true"
       MAILBOX_SYSTEM_SEND: "true"
+      DATABASE_URL: postgres://opendesk:${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}@perfnext-desk-db:5432/opendesk?sslmode=disable
+      STALWART_URL: ${STALWART_URL:?set STALWART_URL in .env}
+      STALWART_ADMIN_USER: ${STALWART_ADMIN_USER:?set STALWART_ADMIN_USER in .env}
+      STALWART_ADMIN_PASSWORD: ${STALWART_ADMIN_PASSWORD:?set STALWART_ADMIN_PASSWORD in .env}
+      STALWART_DOMAIN: ${STALWART_DOMAIN:?set STALWART_DOMAIN in .env}
+      STALWART_DOMAIN_ID: ${STALWART_DOMAIN_ID:?set STALWART_DOMAIN_ID in .env}
+      STALWART_MAIL_HOST: ${STALWART_MAIL_HOST:?set STALWART_MAIL_HOST in .env}
+      STALWART_IMAP_PORT: ${STALWART_IMAP_PORT:-993}
+      STALWART_SMTP_PORT: ${STALWART_SMTP_PORT:-465}
+    networks:
+      - internal
+      - alusdoor-panel-test_backend
+
+  postgres:
+    networks:
+      internal:
+        aliases:
+          - perfnext-desk-db
 
   realtime:
     image: ghcr.io/useopendesk/realtime:v0.4.23
@@ -70,4 +88,6 @@ networks:
       config:
         - subnet: 10.235.249.32/27
   dokploy-network:
+    external: true
+  alusdoor-panel-test_backend:
     external: true

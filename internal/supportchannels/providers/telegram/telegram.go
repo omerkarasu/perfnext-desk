@@ -429,7 +429,7 @@ func richPayload(chatID, thread string, message channel.RichMessage) map[string]
 	previewURL := ""
 	view := ""
 	if message.ViewURL != "" {
-		view = "\nView in opendesk: " + message.ViewURL
+		view = "\nView in PerfNext Desk: " + message.ViewURL
 	}
 	for i, file := range message.Attachments {
 		line := fmt.Sprintf("\n%s · %d bytes\n%s", telegramText(file.Name), file.SizeBytes, file.URL)
@@ -502,7 +502,7 @@ func (a Adapter) Respond(ctx context.Context, c *http.Client, cr map[string]stri
 func ticketPayload(chatID, thread string, t channel.Ticket) map[string]any {
 	tid, _ := strconv.ParseInt(thread, 10, 64)
 	rows := []any{
-		[]any{callbackButton("Assign to me", "assign_self", ""), map[string]any{"text": "Open in opendesk", "url": t.URL}},
+		[]any{callbackButton("Assign to me", "assign_self", ""), map[string]any{"text": "Open in PerfNext Desk", "url": t.URL}},
 		[]any{callbackButton("Open", "status", "open"), callbackButton("Pending", "status", "pending"), callbackButton("On hold", "status", "on_hold")},
 		[]any{callbackButton("Solved", "status", "solved"), callbackButton("Closed", "status", "closed")},
 		[]any{callbackButton("Low", "priority", "low"), callbackButton("Normal", "priority", "normal"), callbackButton("High", "priority", "high"), callbackButton("Urgent", "priority", "urgent")},

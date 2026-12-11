@@ -96,15 +96,15 @@ func (s *service) apiReceives(provider string, a access) bool {
 
 // imapOff answers a request to receive over IMAP while that is off for the workspace.
 func imapOff() error {
-	return httpx.E(http.StatusUnprocessableEntity, "imap_off", "Receiving over IMAP is off on this instance. Forward the address to opendesk instead.")
+	return httpx.E(http.StatusUnprocessableEntity, "imap_off", "Receiving over IMAP is off on this instance. Forward the address to PerfNext Desk instead.")
 }
 
 // apiSyncUnavailable answers a request to read a Google or Microsoft inbox directly while
 // the workspace or instance cannot.
 func apiSyncUnavailable(provider string, a access) error {
-	detail := "Reading the inbox directly needs Collab on this workspace's plan. Forward its mail to opendesk instead."
+	detail := "Reading the inbox directly needs Collab on this workspace's plan. Forward its mail to PerfNext Desk instead."
 	if a.collab {
-		detail = "Reading the inbox directly through " + providerLabel(provider) + " is not set up on this instance. Forward its mail to opendesk instead."
+		detail = "Reading the inbox directly through " + providerLabel(provider) + " is not set up on this instance. Forward its mail to PerfNext Desk instead."
 	}
 	return httpx.E(http.StatusUnprocessableEntity, "api_sync_unavailable", detail)
 }

@@ -180,7 +180,7 @@ func renderText(e Email) string {
 	if e.Footer.Legal != "" {
 		line(e.Footer.Legal)
 	}
-	line("opendesk")
+	line("PerfNext Desk")
 	return t.String()
 }
 
@@ -283,17 +283,9 @@ a{text-decoration:none}
 <tr><td style="padding:0 4px 18px">
 <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>
 <td valign="middle" style="padding:0 9px 0 0">
-<table role="presentation" cellpadding="0" cellspacing="0" border="0" style="border-collapse:separate"><tr>
-<td class="od-mark" width="9" height="9" bgcolor="#0A0A0A" style="width:9px;height:9px;background:#0A0A0A;border-radius:2px;font-size:0;line-height:0">&nbsp;</td>
-<td width="2" style="width:2px;font-size:0;line-height:0">&nbsp;</td>
-<td class="od-mark" width="9" height="9" bgcolor="#0A0A0A" style="width:9px;height:9px;background:#0A0A0A;border-radius:50%;font-size:0;line-height:0">&nbsp;</td>
-</tr><tr><td colspan="3" height="2" style="height:2px;font-size:0;line-height:0">&nbsp;</td></tr><tr>
-<td class="od-mark" width="9" height="9" bgcolor="#0A0A0A" style="width:9px;height:9px;background:#0A0A0A;border-radius:2px;font-size:0;line-height:0">&nbsp;</td>
-<td width="2" style="width:2px;font-size:0;line-height:0">&nbsp;</td>
-<td class="od-mark" width="9" height="9" bgcolor="#0A0A0A" style="width:9px;height:9px;background:#0A0A0A;border-radius:2px;font-size:0;line-height:0">&nbsp;</td>
-</tr></table>
+<img src="https://desk.perfnext.com/icon-192.png" width="24" height="24" alt="PerfNext Desk" style="display:block;width:24px;height:24px;border-radius:6px;border:0">
 </td>
-<td valign="middle" class="od-ink" style="{{font}};font-size:16px;line-height:18px;font-weight:600;letter-spacing:-0.03em;color:#0A0A0A">opendesk</td>
+<td valign="middle" class="od-ink" style="{{font}};font-size:16px;line-height:18px;font-weight:600;letter-spacing:-0.03em;color:#0A0A0A">PerfNext Desk</td>
 </tr></table>
 </td></tr>
 <tr><td class="od-card" bgcolor="#FFFFFF" style="background:#FFFFFF;border:1px solid #E4E4E4;border-radius:10px;padding:36px 36px 32px">
@@ -350,7 +342,7 @@ a{text-decoration:none}
 {{if .Footer.Links}}<p class="od-muted" style="margin:0 0 8px;{{font}};font-size:12px;line-height:19px;color:#8A8A8A">{{range $i, $l := .Footer.Links}}{{if $i}}&nbsp;&nbsp;&middot;&nbsp;&nbsp;{{end}}<a class="od-muted od-link" href="{{url $l.URL}}" style="color:#8A8A8A;text-decoration:underline">{{$l.Label}}</a>{{end}}</p>{{end}}
 {{if .Footer.Contact}}<p class="od-muted" style="margin:0 0 8px;{{font}};font-size:12px;line-height:19px;color:#8A8A8A">Questions? Write to <a class="od-muted od-link" href="mailto:{{.Footer.Contact}}" style="color:#8A8A8A;text-decoration:underline">{{.Footer.Contact}}</a>.</p>{{end}}
 {{if .Footer.Legal}}<p class="od-muted" style="margin:0 0 8px;{{font}};font-size:11px;line-height:17px;color:#A3A3A3">{{.Footer.Legal}}</p>{{end}}
-<p class="od-muted" style="margin:14px 0 0;{{font}};font-size:12px;line-height:19px;font-weight:600;letter-spacing:-0.02em;color:#A3A3A3">opendesk</p>
+<p class="od-muted" style="margin:14px 0 0;{{font}};font-size:12px;line-height:19px;font-weight:600;letter-spacing:-0.02em;color:#A3A3A3">PerfNext Desk</p>
 </td></tr>
 </table>
 {{mso "close"}}

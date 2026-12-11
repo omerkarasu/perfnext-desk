@@ -613,7 +613,7 @@ func richText(message channel.RichMessage) string {
 		fmt.Fprintf(&out, "\n%s (%d bytes): %s", file.Name, file.SizeBytes, file.URL)
 	}
 	if message.ViewURL != "" {
-		fmt.Fprintf(&out, "\nView in opendesk: %s", message.ViewURL)
+		fmt.Fprintf(&out, "\nView in PerfNext Desk: %s", message.ViewURL)
 	}
 	return strings.TrimSpace(out.String())
 }
@@ -703,7 +703,7 @@ func (s *Service) handleInbound(ctx context.Context, c connection, r *reply) err
 			r.notice(ctx, "That link code is invalid or expired.")
 			return nil
 		}
-		r.notice(ctx, "Your account is linked to opendesk.")
+		r.notice(ctx, "Your account is linked to PerfNext Desk.")
 		return nil
 	}
 	var p *auth.Principal
@@ -713,7 +713,7 @@ func (s *Service) handleInbound(ctx context.Context, c connection, r *reply) err
 		// resolve a number, and it resolves to the ticket's mirrored thread on this
 		// connection, so the command then runs exactly as it would in the thread.
 		if p, err = s.externalPrincipal(ctx, c, in.ExternalUserID); err != nil {
-			r.notice(ctx, "Link your opendesk account before using this command.")
+			r.notice(ctx, "Link your PerfNext Desk account before using this command.")
 			return nil
 		}
 		err = s.d.DB.Pool.QueryRow(ctx, `SELECT t.external_channel_id,t.external_thread_id FROM support_channel_threads t
@@ -752,7 +752,7 @@ func (s *Service) handleInbound(ctx context.Context, c connection, r *reply) err
 				WHERE connection_id=$1 AND workspace_id=$2 AND external_channel_id=$3 AND enabled`, c.ID, c.WorkspaceID, in.ExternalChannelID).Scan(&destinationID, &teamID, &voice.Personality, &voice.Length)
 			if err == nil && p == nil {
 				if p, err = s.externalPrincipal(ctx, c, in.ExternalUserID); err != nil {
-					r.notice(ctx, "Link your opendesk account before asking Ollie to create a ticket.")
+					r.notice(ctx, "Link your PerfNext Desk account before asking Ollie to create a ticket.")
 					return nil
 				}
 			}
@@ -796,7 +796,7 @@ func (s *Service) handleInbound(ctx context.Context, c connection, r *reply) err
 			// Outside any thread (a slash command): the ticket number is the way in.
 			r.notice(ctx, "Start with the ticket number, like 123 status solved, or write inside the ticket's thread.")
 		case in.Command != "chat":
-			r.notice(ctx, "Run ticket commands inside an opendesk ticket thread.")
+			r.notice(ctx, "Run ticket commands inside a PerfNext Desk ticket thread.")
 		}
 		return nil
 	}
@@ -808,7 +808,7 @@ func (s *Service) handleInbound(ctx context.Context, c connection, r *reply) err
 			if in.Mutation != "" {
 				return nil
 			}
-			r.notice(ctx, "Link your opendesk account before using this command.")
+			r.notice(ctx, "Link your PerfNext Desk account before using this command.")
 			return nil
 		}
 	}
@@ -913,7 +913,7 @@ func (s *Service) handleInbound(ctx context.Context, c connection, r *reply) err
 	}
 	if !fromCard {
 		// A card's own edit is the answer to a control.
-		r.post(ctx, "Done in opendesk.")
+		r.post(ctx, "Done in PerfNext Desk.")
 	}
 	return nil
 }
@@ -1357,7 +1357,7 @@ func publicError(err error) string {
 	if db.IsNotFound(err) {
 		return "That ticket is not available."
 	}
-	return "Couldn't apply that change in opendesk."
+	return "Couldn't apply that change in PerfNext Desk."
 }
 func clip(s string, n int) string {
 	r := []rune(strings.TrimSpace(s))

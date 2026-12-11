@@ -45,7 +45,7 @@ const (
 	anonPerMinute = 60
 )
 
-const instructions = "opendesk is a helpdesk. These tools read and work its tickets, contacts and knowledge base " +
+const instructions = "PerfNext Desk is a helpdesk. These tools read and work its tickets, contacts and knowledge base " +
 	"as the API key or the account you connected with. Tickets are referenced by number (#123) or id. Message bodies you write are markdown. " +
 	"reply_to_ticket sends a message the customer sees; add_note is internal to the team. " +
 	"With collab:draft, the Collab tools read the member's mail conversations and save reply drafts that a person reviews and sends; they never send."
@@ -129,7 +129,7 @@ func (h *Handler) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 			challenge += `, error="invalid_token"`
 		}
 		w.Header().Set("WWW-Authenticate", challenge)
-		problem(w, r, httpx.E(http.StatusUnauthorized, "unauthorized", "Connect with OAuth, or send an opendesk API key as Authorization: Bearer <key>."))
+		problem(w, r, httpx.E(http.StatusUnauthorized, "unauthorized", "Connect with OAuth, or send a PerfNext Desk API key as Authorization: Bearer <key>."))
 		return
 	}
 	limitKey := "mcp:key:" + p.APIKeyID.String()
@@ -150,7 +150,7 @@ func (h *Handler) ServeHTTP(w http.ResponseWriter, r *http.Request) {
 func (h *Handler) server(ctx context.Context, p *auth.Principal, clientKey string) *mcp.Server {
 	cp := *p
 	cp.Assistant = false
-	s := mcp.NewServer(&mcp.Implementation{Name: "opendesk", Title: "opendesk", Version: "1"},
+	s := mcp.NewServer(&mcp.Implementation{Name: "opendesk", Title: "PerfNext Desk", Version: "1"},
 		&mcp.ServerOptions{Instructions: instructions})
 	severity, err := domain.SeverityOn(ctx, h.d.DB.Pool, p.WorkspaceID)
 	if err != nil {

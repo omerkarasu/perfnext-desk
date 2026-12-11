@@ -186,7 +186,7 @@ func (s *service) registerOAuthRoutes(api huma.API, r chi.Router) {
 // instance has it off.
 func systemSendOff() error {
 	return httpx.E(http.StatusUnprocessableEntity, "system_send_off",
-		"Sending through opendesk is off on this instance. Connect Google or Microsoft, or add SMTP.")
+		"Sending through PerfNext Desk is off on this instance. Connect Google or Microsoft, or add SMTP.")
 }
 
 // connectAllowed reports whether a new connection with provider's client for grant is
@@ -202,7 +202,7 @@ func (s *service) connectAllowed(provider, grant string) bool {
 // for mailboxes (GOOGLE_MAILBOX_OAUTH, MICROSOFT_MAILBOX_OAUTH).
 func oauthDisabled(provider string) error {
 	return httpx.E(http.StatusForbidden, "mailbox_oauth_disabled", "Connecting a new mailbox with "+providerLabel(provider)+
-		" sign-in is not available on this instance. Connect it with an app password over IMAP and SMTP, or forward its mail into opendesk.")
+		" sign-in is not available on this instance. Connect it with an app password over IMAP and SMTP, or forward its mail into PerfNext Desk.")
 }
 
 func (s *service) stateCookie(value string, maxAge int) http.Cookie {
