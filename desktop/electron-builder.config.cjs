@@ -27,6 +27,11 @@ module.exports = {
   copyright: "Copyright © PerfNext",
   directories: { output: "release", buildResources: "build" },
   files: ["dist/**", "!dist/**/*.map", "build/icon-win.png", "build/tray-icon.png", "package.json"],
+  extraResources: [
+    { from: "build/icon.ico", to: "icon.ico" },
+    { from: "build/icon-win.png", to: "icon-win.png" },
+    { from: "build/tray-icon.png", to: "tray-icon.png" },
+  ],
   asar: true,
   electronFuses: {
     runAsNode: false,

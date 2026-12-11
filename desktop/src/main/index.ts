@@ -1,7 +1,7 @@
 // PerfNext Desk desktop: Electron shell around https://desk.perfnext.com with native
 // Windows notifications, System Tray background persistence, and Windows login auto-start.
 
-import { app, BrowserWindow, ipcMain, Menu, session, Tray } from "electron";
+import { app, BrowserWindow, ipcMain, Menu, nativeImage, session, Tray } from "electron";
 import { join, resolve } from "node:path";
 import { APP_ID, DEFAULT_INSTANCE_ORIGIN, devArg, devInstanceUrl, isDev, LEGACY_PROTOCOL, PROTOCOL, sandboxDir } from "./env";
 import { buildMenu } from "./menu";
@@ -89,7 +89,8 @@ function refreshTray() {
 
 function createTray() {
   if (sandboxDir || process.platform !== "win32" || tray) return;
-  tray = new Tray(trayIconPath());
+  const icon = nativeImage.createFromPath(trayIconPath());
+  tray = new Tray(icon.isEmpty() ? trayIconPath() : icon);
   tray.on("click", () => revealOrStart());
   tray.on("double-click", () => revealOrStart());
   refreshTray();

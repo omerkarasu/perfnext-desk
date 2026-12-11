@@ -23,6 +23,7 @@ export type InstanceWindow = {
 
 function resolveAsset(filename: string): string {
   const candidates = [
+    ...(process.resourcesPath ? [join(process.resourcesPath, filename)] : []),
     join(app.getAppPath(), "build", filename),
     join(__dirname, "..", "build", filename),
   ];
@@ -37,6 +38,10 @@ export function appIconPath(): string {
 }
 
 export function trayIconPath(): string {
+  if (process.platform === "win32") {
+    const ico = resolveAsset("icon.ico");
+    if (existsSync(ico)) return ico;
+  }
   const tray = resolveAsset("tray-icon.png");
   return existsSync(tray) ? tray : appIconPath();
 }
